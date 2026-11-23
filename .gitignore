@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+.env
+.env.*
+!.env.example
+ml/data/*
+!ml/data/.gitkeep
+ml/models/*.joblib
+ml/reports/*.json
+ml/reports/*.csv
+*.log
+build/
