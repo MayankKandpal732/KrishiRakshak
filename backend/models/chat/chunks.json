@@ -1,0 +1,2278 @@
+[
+  {
+    "id": "msp:paddy_common",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Paddy (Common) / Rice",
+    "text": "MSP for Paddy (Common) / Rice (aliases: Rice, Paddy, Dhan). Season: Kharif. Official Minimum Support Price (2024-25): ₹2300 per quintal (increase of ₹117 over previous year).",
+    "metadata": {
+      "id": "paddy_common",
+      "crop_name": "Paddy (Common) / Rice",
+      "aliases": [
+        "Rice",
+        "Paddy",
+        "Dhan"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 2300,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 117
+    }
+  },
+  {
+    "id": "msp:paddy_grade_a",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Paddy (Grade A)",
+    "text": "MSP for Paddy (Grade A) (aliases: Paddy Grade A, Fine Rice). Season: Kharif. Official Minimum Support Price (2024-25): ₹2320 per quintal (increase of ₹117 over previous year).",
+    "metadata": {
+      "id": "paddy_grade_a",
+      "crop_name": "Paddy (Grade A)",
+      "aliases": [
+        "Paddy Grade A",
+        "Fine Rice"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 2320,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 117
+    }
+  },
+  {
+    "id": "msp:jowar_hybrid",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Jowar (Hybrid)",
+    "text": "MSP for Jowar (Hybrid) (aliases: Jowar, Sorghum). Season: Kharif. Official Minimum Support Price (2024-25): ₹3371 per quintal (increase of ₹191 over previous year).",
+    "metadata": {
+      "id": "jowar_hybrid",
+      "crop_name": "Jowar (Hybrid)",
+      "aliases": [
+        "Jowar",
+        "Sorghum"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 3371,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 191
+    }
+  },
+  {
+    "id": "msp:jowar_maldandi",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Jowar (Maldandi)",
+    "text": "MSP for Jowar (Maldandi) (aliases: Jowar Maldandi). Season: Kharif. Official Minimum Support Price (2024-25): ₹3421 per quintal (increase of ₹196 over previous year).",
+    "metadata": {
+      "id": "jowar_maldandi",
+      "crop_name": "Jowar (Maldandi)",
+      "aliases": [
+        "Jowar Maldandi"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 3421,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 196
+    }
+  },
+  {
+    "id": "msp:bajra",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Bajra (Pearl Millet)",
+    "text": "MSP for Bajra (Pearl Millet) (aliases: Bajra, Pearl Millet). Season: Kharif. Official Minimum Support Price (2024-25): ₹2625 per quintal (increase of ₹125 over previous year).",
+    "metadata": {
+      "id": "bajra",
+      "crop_name": "Bajra (Pearl Millet)",
+      "aliases": [
+        "Bajra",
+        "Pearl Millet"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 2625,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 125
+    }
+  },
+  {
+    "id": "msp:maize",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Maize (Corn)",
+    "text": "MSP for Maize (Corn) (aliases: Maize, Makka). Season: Kharif. Official Minimum Support Price (2024-25): ₹2225 per quintal (increase of ₹135 over previous year).",
+    "metadata": {
+      "id": "maize",
+      "crop_name": "Maize (Corn)",
+      "aliases": [
+        "Maize",
+        "Makka"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 2225,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 135
+    }
+  },
+  {
+    "id": "msp:ragi",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Ragi (Finger Millet)",
+    "text": "MSP for Ragi (Finger Millet) (aliases: Ragi, Finger Millet). Season: Kharif. Official Minimum Support Price (2024-25): ₹4290 per quintal (increase of ₹444 over previous year).",
+    "metadata": {
+      "id": "ragi",
+      "crop_name": "Ragi (Finger Millet)",
+      "aliases": [
+        "Ragi",
+        "Finger Millet"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 4290,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 444
+    }
+  },
+  {
+    "id": "msp:arhar_tur",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Arhar / Tur (Pigeon Pea)",
+    "text": "MSP for Arhar / Tur (Pigeon Pea) (aliases: Arhar/Tur, Arhar, Tur, Pigeon Pea). Season: Kharif. Official Minimum Support Price (2024-25): ₹7550 per quintal (increase of ₹550 over previous year).",
+    "metadata": {
+      "id": "arhar_tur",
+      "crop_name": "Arhar / Tur (Pigeon Pea)",
+      "aliases": [
+        "Arhar/Tur",
+        "Arhar",
+        "Tur",
+        "Pigeon Pea"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 7550,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 550
+    }
+  },
+  {
+    "id": "msp:moong",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Moong (Green Gram)",
+    "text": "MSP for Moong (Green Gram) (aliases: Moong(Green Gram), Moong, Green Gram). Season: Kharif. Official Minimum Support Price (2024-25): ₹8682 per quintal (increase of ₹124 over previous year).",
+    "metadata": {
+      "id": "moong",
+      "crop_name": "Moong (Green Gram)",
+      "aliases": [
+        "Moong(Green Gram)",
+        "Moong",
+        "Green Gram"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 8682,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 124
+    }
+  },
+  {
+    "id": "msp:urad",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Urad (Black Gram)",
+    "text": "MSP for Urad (Black Gram) (aliases: Urad, Black Gram). Season: Kharif. Official Minimum Support Price (2024-25): ₹7400 per quintal (increase of ₹450 over previous year).",
+    "metadata": {
+      "id": "urad",
+      "crop_name": "Urad (Black Gram)",
+      "aliases": [
+        "Urad",
+        "Black Gram"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 7400,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 450
+    }
+  },
+  {
+    "id": "msp:groundnut",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Groundnut",
+    "text": "MSP for Groundnut (aliases: Groundnut, Peanut). Season: Kharif. Official Minimum Support Price (2024-25): ₹6783 per quintal (increase of ₹406 over previous year).",
+    "metadata": {
+      "id": "groundnut",
+      "crop_name": "Groundnut",
+      "aliases": [
+        "Groundnut",
+        "Peanut"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 6783,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 406
+    }
+  },
+  {
+    "id": "msp:sunflower_seed",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Sunflower Seed",
+    "text": "MSP for Sunflower Seed (aliases: Sunflower). Season: Kharif. Official Minimum Support Price (2024-25): ₹7280 per quintal (increase of ₹520 over previous year).",
+    "metadata": {
+      "id": "sunflower_seed",
+      "crop_name": "Sunflower Seed",
+      "aliases": [
+        "Sunflower"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 7280,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 520
+    }
+  },
+  {
+    "id": "msp:soybean_yellow",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Soybean (Yellow)",
+    "text": "MSP for Soybean (Yellow) (aliases: Soyabean, Soybean). Season: Kharif. Official Minimum Support Price (2024-25): ₹4892 per quintal (increase of ₹292 over previous year).",
+    "metadata": {
+      "id": "soybean_yellow",
+      "crop_name": "Soybean (Yellow)",
+      "aliases": [
+        "Soyabean",
+        "Soybean"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 4892,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 292
+    }
+  },
+  {
+    "id": "msp:sesamum",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Sesamum (Til)",
+    "text": "MSP for Sesamum (Til) (aliases: Sesamum, Til). Season: Kharif. Official Minimum Support Price (2024-25): ₹9267 per quintal (increase of ₹632 over previous year).",
+    "metadata": {
+      "id": "sesamum",
+      "crop_name": "Sesamum (Til)",
+      "aliases": [
+        "Sesamum",
+        "Til"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 9267,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 632
+    }
+  },
+  {
+    "id": "msp:nigerseed",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Nigerseed",
+    "text": "MSP for Nigerseed (aliases: Niger seed, Nigerseed). Season: Kharif. Official Minimum Support Price (2024-25): ₹8717 per quintal (increase of ₹983 over previous year).",
+    "metadata": {
+      "id": "nigerseed",
+      "crop_name": "Nigerseed",
+      "aliases": [
+        "Niger seed",
+        "Nigerseed"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 8717,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 983
+    }
+  },
+  {
+    "id": "msp:cotton_medium",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Cotton (Medium Staple)",
+    "text": "MSP for Cotton (Medium Staple) (aliases: Cotton(lint), Cotton). Season: Kharif. Official Minimum Support Price (2024-25): ₹7121 per quintal (increase of ₹501 over previous year).",
+    "metadata": {
+      "id": "cotton_medium",
+      "crop_name": "Cotton (Medium Staple)",
+      "aliases": [
+        "Cotton(lint)",
+        "Cotton"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 7121,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 501
+    }
+  },
+  {
+    "id": "msp:cotton_long",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Cotton (Long Staple)",
+    "text": "MSP for Cotton (Long Staple) (aliases: Cotton Long Staple). Season: Kharif. Official Minimum Support Price (2024-25): ₹7521 per quintal (increase of ₹501 over previous year).",
+    "metadata": {
+      "id": "cotton_long",
+      "crop_name": "Cotton (Long Staple)",
+      "aliases": [
+        "Cotton Long Staple"
+      ],
+      "season": "Kharif",
+      "msp_inr_per_quintal": 7521,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 501
+    }
+  },
+  {
+    "id": "msp:wheat",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Wheat",
+    "text": "MSP for Wheat (aliases: Wheat, Gehun). Season: Rabi. Official Minimum Support Price (2025-26): ₹2425 per quintal (increase of ₹150 over previous year).",
+    "metadata": {
+      "id": "wheat",
+      "crop_name": "Wheat",
+      "aliases": [
+        "Wheat",
+        "Gehun"
+      ],
+      "season": "Rabi",
+      "msp_inr_per_quintal": 2425,
+      "marketing_season": "2025-26",
+      "increase_over_prev_year": 150
+    }
+  },
+  {
+    "id": "msp:barley",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Barley",
+    "text": "MSP for Barley (aliases: Barley, Jau). Season: Rabi. Official Minimum Support Price (2025-26): ₹1980 per quintal (increase of ₹130 over previous year).",
+    "metadata": {
+      "id": "barley",
+      "crop_name": "Barley",
+      "aliases": [
+        "Barley",
+        "Jau"
+      ],
+      "season": "Rabi",
+      "msp_inr_per_quintal": 1980,
+      "marketing_season": "2025-26",
+      "increase_over_prev_year": 130
+    }
+  },
+  {
+    "id": "msp:gram",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Gram (Chana)",
+    "text": "MSP for Gram (Chana) (aliases: Gram, Chana, Chickpea). Season: Rabi. Official Minimum Support Price (2025-26): ₹5650 per quintal (increase of ₹210 over previous year).",
+    "metadata": {
+      "id": "gram",
+      "crop_name": "Gram (Chana)",
+      "aliases": [
+        "Gram",
+        "Chana",
+        "Chickpea"
+      ],
+      "season": "Rabi",
+      "msp_inr_per_quintal": 5650,
+      "marketing_season": "2025-26",
+      "increase_over_prev_year": 210
+    }
+  },
+  {
+    "id": "msp:lentil_masur",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Lentil / Masur",
+    "text": "MSP for Lentil / Masur (aliases: Masur, Lentil, Masoor). Season: Rabi. Official Minimum Support Price (2025-26): ₹6700 per quintal (increase of ₹275 over previous year).",
+    "metadata": {
+      "id": "lentil_masur",
+      "crop_name": "Lentil / Masur",
+      "aliases": [
+        "Masur",
+        "Lentil",
+        "Masoor"
+      ],
+      "season": "Rabi",
+      "msp_inr_per_quintal": 6700,
+      "marketing_season": "2025-26",
+      "increase_over_prev_year": 275
+    }
+  },
+  {
+    "id": "msp:rapeseed_mustard",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Rapeseed & Mustard",
+    "text": "MSP for Rapeseed & Mustard (aliases: Rapeseed &Mustard, Mustard, Sarson). Season: Rabi. Official Minimum Support Price (2025-26): ₹5950 per quintal (increase of ₹300 over previous year).",
+    "metadata": {
+      "id": "rapeseed_mustard",
+      "crop_name": "Rapeseed & Mustard",
+      "aliases": [
+        "Rapeseed &Mustard",
+        "Mustard",
+        "Sarson"
+      ],
+      "season": "Rabi",
+      "msp_inr_per_quintal": 5950,
+      "marketing_season": "2025-26",
+      "increase_over_prev_year": 300
+    }
+  },
+  {
+    "id": "msp:safflower",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Safflower (Kusum)",
+    "text": "MSP for Safflower (Kusum) (aliases: Safflower, Kusum). Season: Rabi. Official Minimum Support Price (2025-26): ₹5940 per quintal (increase of ₹140 over previous year).",
+    "metadata": {
+      "id": "safflower",
+      "crop_name": "Safflower (Kusum)",
+      "aliases": [
+        "Safflower",
+        "Kusum"
+      ],
+      "season": "Rabi",
+      "msp_inr_per_quintal": 5940,
+      "marketing_season": "2025-26",
+      "increase_over_prev_year": 140
+    }
+  },
+  {
+    "id": "msp:sugarcane_frp",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Sugarcane (FRP)",
+    "text": "MSP for Sugarcane (FRP) (aliases: Sugarcane, Ganna). Season: Annual. Official Minimum Support Price (2024-25): ₹340 per quintal (increase of ₹25 over previous year).",
+    "metadata": {
+      "id": "sugarcane_frp",
+      "crop_name": "Sugarcane (FRP)",
+      "aliases": [
+        "Sugarcane",
+        "Ganna"
+      ],
+      "season": "Annual",
+      "msp_inr_per_quintal": 340,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 25
+    }
+  },
+  {
+    "id": "msp:jute",
+    "source": "msp",
+    "route": "/schemes",
+    "title": "MSP: Raw Jute",
+    "text": "MSP for Raw Jute (aliases: Jute, Jute & mesta). Season: Commercial. Official Minimum Support Price (2024-25): ₹5335 per quintal (increase of ₹285 over previous year).",
+    "metadata": {
+      "id": "jute",
+      "crop_name": "Raw Jute",
+      "aliases": [
+        "Jute",
+        "Jute & mesta"
+      ],
+      "season": "Commercial",
+      "msp_inr_per_quintal": 5335,
+      "marketing_season": "2024-25",
+      "increase_over_prev_year": 285
+    }
+  },
+  {
+    "id": "scheme:pm-kisan",
+    "source": "schemes",
+    "route": "/schemes",
+    "title": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "text": "Government Scheme: PM-KISAN (Pradhan Mantri Kisan Samman Nidhi) (Category: Income Support). Benefit: ₹6,000 per year in three equal instalments of ₹2,000 directly transferred into bank accounts. Eligibility: All landholding farmer families with cultivable landholding in their names. Documents: Aadhaar card, Landholding records (Khata/Khasra), Active bank account linked with Aadhaar. How to apply: Online through PM-KISAN portal (pmkisan.gov.in) or nearest Common Service Centre (CSC). Portal: https://pmkisan.gov.in",
+    "metadata": {
+      "id": "pm-kisan",
+      "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "category": "Income Support",
+      "benefit": "₹6,000 per year in three equal instalments of ₹2,000 directly transferred into bank accounts.",
+      "eligibility": "All landholding farmer families with cultivable landholding in their names.",
+      "documents": "Aadhaar card, Landholding records (Khata/Khasra), Active bank account linked with Aadhaar.",
+      "how_to_apply": "Online through PM-KISAN portal (pmkisan.gov.in) or nearest Common Service Centre (CSC).",
+      "portal_url": "https://pmkisan.gov.in"
+    }
+  },
+  {
+    "id": "scheme:pmfby",
+    "source": "schemes",
+    "route": "/schemes",
+    "title": "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+    "text": "Government Scheme: PMFBY (Pradhan Mantri Fasal Bima Yojana) (Category: Crop Insurance). Benefit: Comprehensive insurance cover against crop loss due to non-preventable natural risks at minimal premium (2% Kharif, 1.5% Rabi, 5% Commercial/Horticultural). Eligibility: All farmers growing notified crops in notified areas including sharecroppers and tenant farmers. Documents: Sowing certificate, Land revenue records, Bank passbook, Aadhaar card. How to apply: Through National Crop Insurance Portal, commercial banks, or authorized insurance agents within cutoff date. Portal: https://pmfby.gov.in",
+    "metadata": {
+      "id": "pmfby",
+      "name": "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+      "category": "Crop Insurance",
+      "benefit": "Comprehensive insurance cover against crop loss due to non-preventable natural risks at minimal premium (2% Kharif, 1.5% Rabi, 5% Commercial/Horticultural).",
+      "eligibility": "All farmers growing notified crops in notified areas including sharecroppers and tenant farmers.",
+      "documents": "Sowing certificate, Land revenue records, Bank passbook, Aadhaar card.",
+      "how_to_apply": "Through National Crop Insurance Portal, commercial banks, or authorized insurance agents within cutoff date.",
+      "portal_url": "https://pmfby.gov.in"
+    }
+  },
+  {
+    "id": "scheme:kcc",
+    "source": "schemes",
+    "route": "/schemes",
+    "title": "Kisan Credit Card (KCC)",
+    "text": "Government Scheme: Kisan Credit Card (KCC) (Category: Credit & Loan). Benefit: Timely short-term credit for crop cultivation and post-harvest expenses at subsidized 4% effective interest rate with prompt repayment. Eligibility: Individual farmers, joint borrowers, tenant farmers, oral lessees, and SHGs. Documents: Application form, Identity and Address proof, Land record certificates, No-dues certificate. How to apply: Visit any commercial bank, regional rural bank, or cooperative bank branch. Portal: https://www.myscheme.gov.in/schemes/kcc",
+    "metadata": {
+      "id": "kcc",
+      "name": "Kisan Credit Card (KCC)",
+      "category": "Credit & Loan",
+      "benefit": "Timely short-term credit for crop cultivation and post-harvest expenses at subsidized 4% effective interest rate with prompt repayment.",
+      "eligibility": "Individual farmers, joint borrowers, tenant farmers, oral lessees, and SHGs.",
+      "documents": "Application form, Identity and Address proof, Land record certificates, No-dues certificate.",
+      "how_to_apply": "Visit any commercial bank, regional rural bank, or cooperative bank branch.",
+      "portal_url": "https://www.myscheme.gov.in/schemes/kcc"
+    }
+  },
+  {
+    "id": "scheme:soil-health-card",
+    "source": "schemes",
+    "route": "/schemes",
+    "title": "Soil Health Card Scheme",
+    "text": "Government Scheme: Soil Health Card Scheme (Category: Soil & Fertilizers). Benefit: Free soil test report issued every 3 years providing crop-wise nutrient recommendations (N, P, K, micro-nutrients) to optimize fertilizer cost. Eligibility: All agricultural landowners across all states and union territories. Documents: Farmer identification and field plot details. How to apply: State Department of Agriculture collects samples or visit nearest Krishi Vigyan Kendra (KVK). Portal: https://soilhealth.dac.gov.in",
+    "metadata": {
+      "id": "soil-health-card",
+      "name": "Soil Health Card Scheme",
+      "category": "Soil & Fertilizers",
+      "benefit": "Free soil test report issued every 3 years providing crop-wise nutrient recommendations (N, P, K, micro-nutrients) to optimize fertilizer cost.",
+      "eligibility": "All agricultural landowners across all states and union territories.",
+      "documents": "Farmer identification and field plot details.",
+      "how_to_apply": "State Department of Agriculture collects samples or visit nearest Krishi Vigyan Kendra (KVK).",
+      "portal_url": "https://soilhealth.dac.gov.in"
+    }
+  },
+  {
+    "id": "scheme:pm-kusum",
+    "source": "schemes",
+    "route": "/schemes",
+    "title": "PM-KUSUM (Solar Agricultural Pumps)",
+    "text": "Government Scheme: PM-KUSUM (Solar Agricultural Pumps) (Category: Irrigation & Energy). Benefit: Up to 60% subsidy for setting up standalone solar pumps or solarizing existing grid-connected agricultural pumps. Eligibility: Individual farmers, water user associations, and farmer producer organizations (FPOs). Documents: Land ownership proof, Identity proof, Bank details, Electricity bill (for grid solarization). How to apply: State renewable energy development agencies (SREDAs) or state nodal portals. Portal: https://pmkusum.mnre.gov.in",
+    "metadata": {
+      "id": "pm-kusum",
+      "name": "PM-KUSUM (Solar Agricultural Pumps)",
+      "category": "Irrigation & Energy",
+      "benefit": "Up to 60% subsidy for setting up standalone solar pumps or solarizing existing grid-connected agricultural pumps.",
+      "eligibility": "Individual farmers, water user associations, and farmer producer organizations (FPOs).",
+      "documents": "Land ownership proof, Identity proof, Bank details, Electricity bill (for grid solarization).",
+      "how_to_apply": "State renewable energy development agencies (SREDAs) or state nodal portals.",
+      "portal_url": "https://pmkusum.mnre.gov.in"
+    }
+  },
+  {
+    "id": "scheme:e-nam",
+    "source": "schemes",
+    "route": "/schemes",
+    "title": "e-NAM (National Agriculture Market)",
+    "text": "Government Scheme: e-NAM (National Agriculture Market) (Category: Market Access). Benefit: Pan-India electronic trading portal integrating APMC mandis for transparent price discovery and direct nationwide buyer access. Eligibility: Any farmer wishing to sell agricultural produce in affiliated APMC mandis. Documents: Aadhaar card, Bank account details, APMC registration. How to apply: Register on enam.gov.in portal or directly at the registration desk of an e-NAM enabled mandi. Portal: https://enam.gov.in",
+    "metadata": {
+      "id": "e-nam",
+      "name": "e-NAM (National Agriculture Market)",
+      "category": "Market Access",
+      "benefit": "Pan-India electronic trading portal integrating APMC mandis for transparent price discovery and direct nationwide buyer access.",
+      "eligibility": "Any farmer wishing to sell agricultural produce in affiliated APMC mandis.",
+      "documents": "Aadhaar card, Bank account details, APMC registration.",
+      "how_to_apply": "Register on enam.gov.in portal or directly at the registration desk of an e-NAM enabled mandi.",
+      "portal_url": "https://enam.gov.in"
+    }
+  },
+  {
+    "id": "scheme:pkvy",
+    "source": "schemes",
+    "route": "/schemes",
+    "title": "Paramparagat Krishi Vikas Yojana (PKVY)",
+    "text": "Government Scheme: Paramparagat Krishi Vikas Yojana (PKVY) (Category: Organic Farming). Benefit: Financial assistance of ₹50,000 per hectare for cluster formation, organic inputs, PGS India certification, and value addition. Eligibility: Farmers willing to form clusters of 20 or more farmers holding 20 or 50 hectares contiguous land. Documents: Cluster formation group agreement, Land documents, Aadhaar cards. How to apply: Through District Agriculture Office or Regional PGS Council. Portal: https://pgsindia-ncof.gov.in",
+    "metadata": {
+      "id": "pkvy",
+      "name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+      "category": "Organic Farming",
+      "benefit": "Financial assistance of ₹50,000 per hectare for cluster formation, organic inputs, PGS India certification, and value addition.",
+      "eligibility": "Farmers willing to form clusters of 20 or more farmers holding 20 or 50 hectares contiguous land.",
+      "documents": "Cluster formation group agreement, Land documents, Aadhaar cards.",
+      "how_to_apply": "Through District Agriculture Office or Regional PGS Council.",
+      "portal_url": "https://pgsindia-ncof.gov.in"
+    }
+  },
+  {
+    "id": "scheme:aif",
+    "source": "schemes",
+    "route": "/schemes",
+    "title": "Agriculture Infrastructure Fund (AIF)",
+    "text": "Government Scheme: Agriculture Infrastructure Fund (AIF) (Category: Infrastructure). Benefit: Medium-long term debt financing for post-harvest management infrastructure and community farming assets with 3% interest subvention up to ₹2 crore. Eligibility: Primary Agricultural Credit Societies (PACS), FPOs, Agri-entrepreneurs, Startups, and SHGs. Documents: DPR (Detailed Project Report), Land proof, KYC documents, Financial balance sheets. How to apply: Online application via the National AIF portal. Portal: https://agriinfra.dac.gov.in",
+    "metadata": {
+      "id": "aif",
+      "name": "Agriculture Infrastructure Fund (AIF)",
+      "category": "Infrastructure",
+      "benefit": "Medium-long term debt financing for post-harvest management infrastructure and community farming assets with 3% interest subvention up to ₹2 crore.",
+      "eligibility": "Primary Agricultural Credit Societies (PACS), FPOs, Agri-entrepreneurs, Startups, and SHGs.",
+      "documents": "DPR (Detailed Project Report), Land proof, KYC documents, Financial balance sheets.",
+      "how_to_apply": "Online application via the National AIF portal.",
+      "portal_url": "https://agriinfra.dac.gov.in"
+    }
+  },
+  {
+    "id": "scheme:pmksy",
+    "source": "schemes",
+    "route": "/schemes",
+    "title": "Pradhan Mantri Krishi Sinchayee Yojana (Per Drop More Crop)",
+    "text": "Government Scheme: Pradhan Mantri Krishi Sinchayee Yojana (Per Drop More Crop) (Category: Irrigation & Energy). Benefit: 45% to 55% subsidy for installing micro-irrigation systems (drip and sprinkler) to maximize water productivity. Eligibility: All categories of farmers with access to irrigation water sources. Documents: Land documents, Water source certification, Aadhaar card, Bank passbook. How to apply: State Horticulture or Agriculture Department portal / District Horticulture Officer. Portal: https://pmksy.gov.in",
+    "metadata": {
+      "id": "pmksy",
+      "name": "Pradhan Mantri Krishi Sinchayee Yojana (Per Drop More Crop)",
+      "category": "Irrigation & Energy",
+      "benefit": "45% to 55% subsidy for installing micro-irrigation systems (drip and sprinkler) to maximize water productivity.",
+      "eligibility": "All categories of farmers with access to irrigation water sources.",
+      "documents": "Land documents, Water source certification, Aadhaar card, Bank passbook.",
+      "how_to_apply": "State Horticulture or Agriculture Department portal / District Horticulture Officer.",
+      "portal_url": "https://pmksy.gov.in"
+    }
+  },
+  {
+    "id": "plant:tomato",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Tomato (Tamatar)",
+    "text": "Home Gardening Guide: Tomato (Tamatar), category: vegetable. Seasons: kharif, rabi. Sunlight: full_sun. Container size: 12 inches. Watering: medium. Days to harvest: 75. Growing medium: 40% Garden soil, 40% Vermicompost, 20% Cocopeat + 1 tsp neem cake. Common pests: Aphids, Fruit borer, Whitefly. Organic remedies: Neem oil spray (5ml/L + mild liquid soap), Wood ash dusting.",
+    "metadata": {
+      "id": "tomato",
+      "name": "Tomato",
+      "hindi_name": "Tamatar",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 12,
+      "days_to_harvest": 75,
+      "seasons": [
+        "kharif",
+        "rabi"
+      ],
+      "growing_medium": "40% Garden soil, 40% Vermicompost, 20% Cocopeat + 1 tsp neem cake",
+      "organic_remedies": [
+        "Neem oil spray (5ml/L + mild liquid soap)",
+        "Wood ash dusting"
+      ]
+    }
+  },
+  {
+    "id": "plant:green_chilli",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Green Chilli (Hari Mirch)",
+    "text": "Home Gardening Guide: Green Chilli (Hari Mirch), category: vegetable. Seasons: kharif, zaid, all_season. Sunlight: full_sun. Container size: 10 inches. Watering: medium. Days to harvest: 65. Growing medium: 50% Potting soil, 30% Cow dung manure, 20% Sand or Cocopeat. Common pests: Thrips, Mites, Leaf curl virus. Organic remedies: Sour buttermilk spray (diluted 1:10) for curl, Neem oil 5ml/L.",
+    "metadata": {
+      "id": "green_chilli",
+      "name": "Green Chilli",
+      "hindi_name": "Hari Mirch",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 10,
+      "days_to_harvest": 65,
+      "seasons": [
+        "kharif",
+        "zaid",
+        "all_season"
+      ],
+      "growing_medium": "50% Potting soil, 30% Cow dung manure, 20% Sand or Cocopeat",
+      "organic_remedies": [
+        "Sour buttermilk spray (diluted 1:10) for curl",
+        "Neem oil 5ml/L"
+      ]
+    }
+  },
+  {
+    "id": "plant:brinjal",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Brinjal (Eggplant) (Baingan)",
+    "text": "Home Gardening Guide: Brinjal (Eggplant) (Baingan), category: vegetable. Seasons: kharif, zaid, all_season. Sunlight: full_sun. Container size: 14 inches. Watering: medium. Days to harvest: 70. Growing medium: 40% Red garden soil, 40% Vermicompost, 20% Cocopeat + neem powder. Common pests: Shoot and fruit borer, Mealybug, Flea beetle. Organic remedies: Neem cake in soil, Clip and burn infested shoot tips, Horticultural soap spray.",
+    "metadata": {
+      "id": "brinjal",
+      "name": "Brinjal (Eggplant)",
+      "hindi_name": "Baingan",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 14,
+      "days_to_harvest": 70,
+      "seasons": [
+        "kharif",
+        "zaid",
+        "all_season"
+      ],
+      "growing_medium": "40% Red garden soil, 40% Vermicompost, 20% Cocopeat + neem powder",
+      "organic_remedies": [
+        "Neem cake in soil",
+        "Clip and burn infested shoot tips",
+        "Horticultural soap spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:okra",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Okra (Ladyfinger) (Bhindi)",
+    "text": "Home Gardening Guide: Okra (Ladyfinger) (Bhindi), category: vegetable. Seasons: kharif, zaid. Sunlight: full_sun. Container size: 12 inches. Watering: medium. Days to harvest: 50. Growing medium: 50% Soil, 30% Compost, 20% Sand/Cocopeat. Common pests: Yellow vein mosaic virus, Whiteflies, Aphids. Organic remedies: Sticky yellow traps, Neem oil 5ml/L weekly spray.",
+    "metadata": {
+      "id": "okra",
+      "name": "Okra (Ladyfinger)",
+      "hindi_name": "Bhindi",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 12,
+      "days_to_harvest": 50,
+      "seasons": [
+        "kharif",
+        "zaid"
+      ],
+      "growing_medium": "50% Soil, 30% Compost, 20% Sand/Cocopeat",
+      "organic_remedies": [
+        "Sticky yellow traps",
+        "Neem oil 5ml/L weekly spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:spinach",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Spinach (Palak)",
+    "text": "Home Gardening Guide: Spinach (Palak), category: vegetable. Seasons: rabi, kharif. Sunlight: partial_sun. Container size: 8 inches. Watering: high. Days to harvest: 35. Growing medium: Wide shallow tray: 50% Soil, 50% Vermicompost. Common pests: Leaf miner, Caterpillar. Organic remedies: Crushed neem leaf spray, Hand-picking visible worms.",
+    "metadata": {
+      "id": "spinach",
+      "name": "Spinach",
+      "hindi_name": "Palak",
+      "category": "vegetable",
+      "sunlight_requirement": "partial_sun",
+      "water_need": "high",
+      "container_size_inches": 8,
+      "days_to_harvest": 35,
+      "seasons": [
+        "rabi",
+        "kharif"
+      ],
+      "growing_medium": "Wide shallow tray: 50% Soil, 50% Vermicompost",
+      "organic_remedies": [
+        "Crushed neem leaf spray",
+        "Hand-picking visible worms"
+      ]
+    }
+  },
+  {
+    "id": "plant:fenugreek",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Fenugreek Leaves (Methi)",
+    "text": "Home Gardening Guide: Fenugreek Leaves (Methi), category: vegetable. Seasons: rabi. Sunlight: partial_sun. Container size: 6 inches. Watering: medium. Days to harvest: 25. Growing medium: 40% Garden soil, 40% Vermicompost, 20% Cocopeat in shallow tray. Common pests: Aphids, Powdery mildew. Organic remedies: Milk-water spray (1:9) for mildew, Neem spray.",
+    "metadata": {
+      "id": "fenugreek",
+      "name": "Fenugreek Leaves",
+      "hindi_name": "Methi",
+      "category": "vegetable",
+      "sunlight_requirement": "partial_sun",
+      "water_need": "medium",
+      "container_size_inches": 6,
+      "days_to_harvest": 25,
+      "seasons": [
+        "rabi"
+      ],
+      "growing_medium": "40% Garden soil, 40% Vermicompost, 20% Cocopeat in shallow tray",
+      "organic_remedies": [
+        "Milk-water spray (1:9) for mildew",
+        "Neem spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:coriander_leaf",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Vegetable Coriander (Hara Dhania)",
+    "text": "Home Gardening Guide: Vegetable Coriander (Hara Dhania), category: vegetable. Seasons: rabi, kharif. Sunlight: partial_sun. Container size: 8 inches. Watering: medium. Days to harvest: 35. Growing medium: 50% Cocopeat, 50% Vermicompost in wide tray. Common pests: Aphids. Organic remedies: Water pressure spray, Neem oil 3ml/L.",
+    "metadata": {
+      "id": "coriander_leaf",
+      "name": "Vegetable Coriander",
+      "hindi_name": "Hara Dhania",
+      "category": "vegetable",
+      "sunlight_requirement": "partial_sun",
+      "water_need": "medium",
+      "container_size_inches": 8,
+      "days_to_harvest": 35,
+      "seasons": [
+        "rabi",
+        "kharif"
+      ],
+      "growing_medium": "50% Cocopeat, 50% Vermicompost in wide tray",
+      "organic_remedies": [
+        "Water pressure spray",
+        "Neem oil 3ml/L"
+      ]
+    }
+  },
+  {
+    "id": "plant:radish",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Radish (Mooli)",
+    "text": "Home Gardening Guide: Radish (Mooli), category: vegetable. Seasons: rabi. Sunlight: full_sun. Container size: 12 inches. Watering: medium. Days to harvest: 40. Growing medium: 60% Loose sandy loam soil, 30% Vermicompost, 10% Sand (rock-free). Common pests: Flea beetle, Aphids. Organic remedies: Neem leaf extract, Wood ash around base.",
+    "metadata": {
+      "id": "radish",
+      "name": "Radish",
+      "hindi_name": "Mooli",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 12,
+      "days_to_harvest": 40,
+      "seasons": [
+        "rabi"
+      ],
+      "growing_medium": "60% Loose sandy loam soil, 30% Vermicompost, 10% Sand (rock-free)",
+      "organic_remedies": [
+        "Neem leaf extract",
+        "Wood ash around base"
+      ]
+    }
+  },
+  {
+    "id": "plant:carrot",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Carrot (Pusa Kesar) (Gajar)",
+    "text": "Home Gardening Guide: Carrot (Pusa Kesar) (Gajar), category: vegetable. Seasons: rabi. Sunlight: full_sun. Container size: 14 inches. Watering: medium. Days to harvest: 80. Growing medium: 50% Fine sand/cocopeat, 30% Loam, 20% Sifted compost (no lumps). Common pests: Carrot rust fly. Organic remedies: Companion planting with strong herbs, Neem spray.",
+    "metadata": {
+      "id": "carrot",
+      "name": "Carrot (Pusa Kesar)",
+      "hindi_name": "Gajar",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 14,
+      "days_to_harvest": 80,
+      "seasons": [
+        "rabi"
+      ],
+      "growing_medium": "50% Fine sand/cocopeat, 30% Loam, 20% Sifted compost (no lumps)",
+      "organic_remedies": [
+        "Companion planting with strong herbs",
+        "Neem spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:bitter_gourd",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Bitter Gourd (Karela)",
+    "text": "Home Gardening Guide: Bitter Gourd (Karela), category: vegetable. Seasons: kharif, zaid. Sunlight: full_sun. Container size: 16 inches. Watering: medium. Days to harvest: 60. Growing medium: 40% Garden soil, 40% Cow dung compost, 20% Sand + trellis. Common pests: Fruit fly, Powdery mildew. Organic remedies: Pheromone fly traps, Neem oil spray, Buttermilk spray.",
+    "metadata": {
+      "id": "bitter_gourd",
+      "name": "Bitter Gourd",
+      "hindi_name": "Karela",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 16,
+      "days_to_harvest": 60,
+      "seasons": [
+        "kharif",
+        "zaid"
+      ],
+      "growing_medium": "40% Garden soil, 40% Cow dung compost, 20% Sand + trellis",
+      "organic_remedies": [
+        "Pheromone fly traps",
+        "Neem oil spray",
+        "Buttermilk spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:bottle_gourd",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Bottle Gourd (Lauki)",
+    "text": "Home Gardening Guide: Bottle Gourd (Lauki), category: vegetable. Seasons: kharif, zaid. Sunlight: full_sun. Container size: 18 inches. Watering: high. Days to harvest: 65. Growing medium: 50% Soil, 40% Decomposed cow dung manure, 10% Sand in large grow bag. Common pests: Red pumpkin beetle, Downy mildew. Organic remedies: Wood ash dusting on young leaves, Neem oil spray.",
+    "metadata": {
+      "id": "bottle_gourd",
+      "name": "Bottle Gourd",
+      "hindi_name": "Lauki",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "high",
+      "container_size_inches": 18,
+      "days_to_harvest": 65,
+      "seasons": [
+        "kharif",
+        "zaid"
+      ],
+      "growing_medium": "50% Soil, 40% Decomposed cow dung manure, 10% Sand in large grow bag",
+      "organic_remedies": [
+        "Wood ash dusting on young leaves",
+        "Neem oil spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:ridge_gourd",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Ridge Gourd (Torai)",
+    "text": "Home Gardening Guide: Ridge Gourd (Torai), category: vegetable. Seasons: kharif, zaid. Sunlight: full_sun. Container size: 14 inches. Watering: medium. Days to harvest: 55. Growing medium: 40% Garden loam, 40% Compost, 20% Cocopeat + sturdy vertical net. Common pests: Beetles, Fruit flies. Organic remedies: Neem oil spray, Pheromone traps.",
+    "metadata": {
+      "id": "ridge_gourd",
+      "name": "Ridge Gourd",
+      "hindi_name": "Torai",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 14,
+      "days_to_harvest": 55,
+      "seasons": [
+        "kharif",
+        "zaid"
+      ],
+      "growing_medium": "40% Garden loam, 40% Compost, 20% Cocopeat + sturdy vertical net",
+      "organic_remedies": [
+        "Neem oil spray",
+        "Pheromone traps"
+      ]
+    }
+  },
+  {
+    "id": "plant:cucumber",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Cucumber (Kheera)",
+    "text": "Home Gardening Guide: Cucumber (Kheera), category: vegetable. Seasons: zaid, kharif. Sunlight: full_sun. Container size: 12 inches. Watering: high. Days to harvest: 50. Growing medium: 40% Soil, 40% Vermicompost, 20% Cocopeat. Common pests: Aphids, Powdery mildew. Organic remedies: Baking soda spray (1 tsp/L + drop soap), Neem spray.",
+    "metadata": {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "hindi_name": "Kheera",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "high",
+      "container_size_inches": 12,
+      "days_to_harvest": 50,
+      "seasons": [
+        "zaid",
+        "kharif"
+      ],
+      "growing_medium": "40% Soil, 40% Vermicompost, 20% Cocopeat",
+      "organic_remedies": [
+        "Baking soda spray (1 tsp/L + drop soap)",
+        "Neem spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:french_beans",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "French Bush Beans (Beans)",
+    "text": "Home Gardening Guide: French Bush Beans (Beans), category: vegetable. Seasons: rabi, kharif. Sunlight: full_sun. Container size: 10 inches. Watering: medium. Days to harvest: 50. Growing medium: 50% Soil, 30% Compost, 20% Cocopeat. Common pests: Black bean aphids. Organic remedies: Mild soapy water spray, Neem oil.",
+    "metadata": {
+      "id": "french_beans",
+      "name": "French Bush Beans",
+      "hindi_name": "Beans",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 10,
+      "days_to_harvest": 50,
+      "seasons": [
+        "rabi",
+        "kharif"
+      ],
+      "growing_medium": "50% Soil, 30% Compost, 20% Cocopeat",
+      "organic_remedies": [
+        "Mild soapy water spray",
+        "Neem oil"
+      ]
+    }
+  },
+  {
+    "id": "plant:cowpea",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Cowpea / Yardlong Bean (Lobia)",
+    "text": "Home Gardening Guide: Cowpea / Yardlong Bean (Lobia), category: vegetable. Seasons: kharif, zaid. Sunlight: full_sun. Container size: 12 inches. Watering: low. Days to harvest: 55. Growing medium: 60% Soil, 30% Compost, 10% Sand (drought tolerant). Common pests: Pod borer, Aphids. Organic remedies: Neem oil spray, Manual hand removal.",
+    "metadata": {
+      "id": "cowpea",
+      "name": "Cowpea / Yardlong Bean",
+      "hindi_name": "Lobia",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "low",
+      "container_size_inches": 12,
+      "days_to_harvest": 55,
+      "seasons": [
+        "kharif",
+        "zaid"
+      ],
+      "growing_medium": "60% Soil, 30% Compost, 10% Sand (drought tolerant)",
+      "organic_remedies": [
+        "Neem oil spray",
+        "Manual hand removal"
+      ]
+    }
+  },
+  {
+    "id": "plant:capsicum",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Bell Pepper / Capsicum (Shimla Mirch)",
+    "text": "Home Gardening Guide: Bell Pepper / Capsicum (Shimla Mirch), category: vegetable. Seasons: rabi, kharif. Sunlight: full_sun. Container size: 12 inches. Watering: medium. Days to harvest: 75. Growing medium: 40% Garden soil, 40% Vermicompost, 20% Cocopeat + bone meal. Common pests: Aphids, Thrips, Blossom rot. Organic remedies: Eggshell powder / bone meal for calcium, Neem spray.",
+    "metadata": {
+      "id": "capsicum",
+      "name": "Bell Pepper / Capsicum",
+      "hindi_name": "Shimla Mirch",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 12,
+      "days_to_harvest": 75,
+      "seasons": [
+        "rabi",
+        "kharif"
+      ],
+      "growing_medium": "40% Garden soil, 40% Vermicompost, 20% Cocopeat + bone meal",
+      "organic_remedies": [
+        "Eggshell powder / bone meal for calcium",
+        "Neem spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:cauliflower",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Cauliflower (Phool Gobhi)",
+    "text": "Home Gardening Guide: Cauliflower (Phool Gobhi), category: vegetable. Seasons: rabi. Sunlight: full_sun. Container size: 12 inches. Watering: medium. Days to harvest: 80. Growing medium: 50% Rich soil, 40% Cow manure, 10% Sand + pinch lime. Common pests: Cabbage worm, Diamondback moth. Organic remedies: Hand-picking caterpillars, Bacillus thuringiensis (Bt) or neem.",
+    "metadata": {
+      "id": "cauliflower",
+      "name": "Cauliflower",
+      "hindi_name": "Phool Gobhi",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 12,
+      "days_to_harvest": 80,
+      "seasons": [
+        "rabi"
+      ],
+      "growing_medium": "50% Rich soil, 40% Cow manure, 10% Sand + pinch lime",
+      "organic_remedies": [
+        "Hand-picking caterpillars",
+        "Bacillus thuringiensis (Bt) or neem"
+      ]
+    }
+  },
+  {
+    "id": "plant:beetroot",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Beetroot (Chukandar)",
+    "text": "Home Gardening Guide: Beetroot (Chukandar), category: vegetable. Seasons: rabi. Sunlight: full_sun. Container size: 10 inches. Watering: medium. Days to harvest: 60. Growing medium: 50% Sandy loam, 30% Vermicompost, 20% Cocopeat. Common pests: Leaf miner. Organic remedies: Remove affected leaves, Neem spray.",
+    "metadata": {
+      "id": "beetroot",
+      "name": "Beetroot",
+      "hindi_name": "Chukandar",
+      "category": "vegetable",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 10,
+      "days_to_harvest": 60,
+      "seasons": [
+        "rabi"
+      ],
+      "growing_medium": "50% Sandy loam, 30% Vermicompost, 20% Cocopeat",
+      "organic_remedies": [
+        "Remove affected leaves",
+        "Neem spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:lemon",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Acid Lime / Kagzi Lemon (Nimbu)",
+    "text": "Home Gardening Guide: Acid Lime / Kagzi Lemon (Nimbu), category: fruit. Seasons: all_season. Sunlight: full_sun. Container size: 16 inches. Watering: medium. Days to harvest: 120. Growing medium: 40% Red soil, 40% Cow dung manure, 20% Sand + 2 tsp bone meal. Common pests: Citrus butterfly caterpillar, Leaf miner, Canker. Organic remedies: Hand-pick bird-dropping caterpillars, Neem oil 5ml/L, Copper oxychloride for canker.",
+    "metadata": {
+      "id": "lemon",
+      "name": "Acid Lime / Kagzi Lemon",
+      "hindi_name": "Nimbu",
+      "category": "fruit",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 16,
+      "days_to_harvest": 120,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "40% Red soil, 40% Cow dung manure, 20% Sand + 2 tsp bone meal",
+      "organic_remedies": [
+        "Hand-pick bird-dropping caterpillars",
+        "Neem oil 5ml/L",
+        "Copper oxychloride for canker"
+      ]
+    }
+  },
+  {
+    "id": "plant:guava",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Guava (Thai Dwarf / Sardar) (Amrood)",
+    "text": "Home Gardening Guide: Guava (Thai Dwarf / Sardar) (Amrood), category: fruit. Seasons: all_season. Sunlight: full_sun. Container size: 18 inches. Watering: medium. Days to harvest: 110. Growing medium: 50% Soil, 30% Cow manure, 20% Cocopeat in 18-24 inch pot. Common pests: Fruit fly, Mealybug. Organic remedies: Bag fruits with paper bags when walnut size, Neem oil.",
+    "metadata": {
+      "id": "guava",
+      "name": "Guava (Thai Dwarf / Sardar)",
+      "hindi_name": "Amrood",
+      "category": "fruit",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 18,
+      "days_to_harvest": 110,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Soil, 30% Cow manure, 20% Cocopeat in 18-24 inch pot",
+      "organic_remedies": [
+        "Bag fruits with paper bags when walnut size",
+        "Neem oil"
+      ]
+    }
+  },
+  {
+    "id": "plant:pomegranate",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Pomegranate (Bhagwa) (Anaar)",
+    "text": "Home Gardening Guide: Pomegranate (Bhagwa) (Anaar), category: fruit. Seasons: all_season. Sunlight: full_sun. Container size: 18 inches. Watering: low. Days to harvest: 130. Growing medium: 50% Garden soil, 30% Manure, 20% Sand (excellent drainage). Common pests: Anar butterfly (fruit borer), Leaf spot. Organic remedies: Bag fruits with cloth bags, Neem oil spray.",
+    "metadata": {
+      "id": "pomegranate",
+      "name": "Pomegranate (Bhagwa)",
+      "hindi_name": "Anaar",
+      "category": "fruit",
+      "sunlight_requirement": "full_sun",
+      "water_need": "low",
+      "container_size_inches": 18,
+      "days_to_harvest": 130,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Garden soil, 30% Manure, 20% Sand (excellent drainage)",
+      "organic_remedies": [
+        "Bag fruits with cloth bags",
+        "Neem oil spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:dwarf_papaya",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Dwarf Papaya (Pusa Nanha) (Pappita)",
+    "text": "Home Gardening Guide: Dwarf Papaya (Pusa Nanha) (Pappita), category: fruit. Seasons: all_season. Sunlight: full_sun. Container size: 20 inches. Watering: medium. Days to harvest: 150. Growing medium: 40% Soil, 40% Well-rotted manure, 20% Sand (no waterlogging). Common pests: Aphids, Papaya ringspot virus. Organic remedies: Neem oil spray, Control aphids strictly.",
+    "metadata": {
+      "id": "dwarf_papaya",
+      "name": "Dwarf Papaya (Pusa Nanha)",
+      "hindi_name": "Pappita",
+      "category": "fruit",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 20,
+      "days_to_harvest": 150,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "40% Soil, 40% Well-rotted manure, 20% Sand (no waterlogging)",
+      "organic_remedies": [
+        "Neem oil spray",
+        "Control aphids strictly"
+      ]
+    }
+  },
+  {
+    "id": "plant:fig",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Common Fig (Poona Fig) (Anjeer)",
+    "text": "Home Gardening Guide: Common Fig (Poona Fig) (Anjeer), category: fruit. Seasons: all_season. Sunlight: full_sun. Container size: 16 inches. Watering: low. Days to harvest: 100. Growing medium: 50% Soil, 30% Compost, 20% Sand (thrives in confined root pots). Common pests: Fig borer, Rust. Organic remedies: Bordeaux mixture / copper spray, Neem oil.",
+    "metadata": {
+      "id": "fig",
+      "name": "Common Fig (Poona Fig)",
+      "hindi_name": "Anjeer",
+      "category": "fruit",
+      "sunlight_requirement": "full_sun",
+      "water_need": "low",
+      "container_size_inches": 16,
+      "days_to_harvest": 100,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Soil, 30% Compost, 20% Sand (thrives in confined root pots)",
+      "organic_remedies": [
+        "Bordeaux mixture / copper spray",
+        "Neem oil"
+      ]
+    }
+  },
+  {
+    "id": "plant:mulberry",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Mulberry (Shahtoot)",
+    "text": "Home Gardening Guide: Mulberry (Shahtoot), category: fruit. Seasons: all_season. Sunlight: full_sun. Container size: 16 inches. Watering: medium. Days to harvest: 75. Growing medium: 50% Garden loam, 40% Compost, 10% Sand. Common pests: Caterpillars, Mealybug. Organic remedies: Neem spray, Soapy water wipe.",
+    "metadata": {
+      "id": "mulberry",
+      "name": "Mulberry",
+      "hindi_name": "Shahtoot",
+      "category": "fruit",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 16,
+      "days_to_harvest": 75,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Garden loam, 40% Compost, 10% Sand",
+      "organic_remedies": [
+        "Neem spray",
+        "Soapy water wipe"
+      ]
+    }
+  },
+  {
+    "id": "plant:strawberry",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Garden Strawberry (Winter Berry) (Strawberry)",
+    "text": "Home Gardening Guide: Garden Strawberry (Winter Berry) (Strawberry), category: fruit. Seasons: rabi. Sunlight: full_sun. Container size: 8 inches. Watering: medium. Days to harvest: 60. Growing medium: 40% Cocopeat, 40% Compost, 20% Perlite/sand with rice straw mulch. Common pests: Slugs, Fruit rot, Spider mites. Organic remedies: Straw mulch to keep fruit off moist soil, Neem spray.",
+    "metadata": {
+      "id": "strawberry",
+      "name": "Garden Strawberry (Winter Berry)",
+      "hindi_name": "Strawberry",
+      "category": "fruit",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 8,
+      "days_to_harvest": 60,
+      "seasons": [
+        "rabi"
+      ],
+      "growing_medium": "40% Cocopeat, 40% Compost, 20% Perlite/sand with rice straw mulch",
+      "organic_remedies": [
+        "Straw mulch to keep fruit off moist soil",
+        "Neem spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:custard_apple",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Custard Apple (Sharifa / Sitaphal)",
+    "text": "Home Gardening Guide: Custard Apple (Sharifa / Sitaphal), category: fruit. Seasons: all_season. Sunlight: full_sun. Container size: 18 inches. Watering: low. Days to harvest: 130. Growing medium: 50% Rocky/sandy garden soil, 30% Manure, 20% Sand. Common pests: Mealybugs on fruit. Organic remedies: Neem spray with liquid soap, Alcohol swab for mealybugs.",
+    "metadata": {
+      "id": "custard_apple",
+      "name": "Custard Apple",
+      "hindi_name": "Sharifa / Sitaphal",
+      "category": "fruit",
+      "sunlight_requirement": "full_sun",
+      "water_need": "low",
+      "container_size_inches": 18,
+      "days_to_harvest": 130,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Rocky/sandy garden soil, 30% Manure, 20% Sand",
+      "organic_remedies": [
+        "Neem spray with liquid soap",
+        "Alcohol swab for mealybugs"
+      ]
+    }
+  },
+  {
+    "id": "plant:dwarf_banana",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Dwarf Cavendish Banana (Kela (Bonsai / Dwarf G9))",
+    "text": "Home Gardening Guide: Dwarf Cavendish Banana (Kela (Bonsai / Dwarf G9)), category: fruit. Seasons: all_season. Sunlight: full_sun. Container size: 22 inches. Watering: high. Days to harvest: 180. Growing medium: 50% Heavy compost, 30% Loam, 20% Cocopeat (heavy feeder). Common pests: Pseudostem weevil, Aphids. Organic remedies: Neem cake around rhizome, Clean dead leaf sheaths.",
+    "metadata": {
+      "id": "dwarf_banana",
+      "name": "Dwarf Cavendish Banana",
+      "hindi_name": "Kela (Bonsai / Dwarf G9)",
+      "category": "fruit",
+      "sunlight_requirement": "full_sun",
+      "water_need": "high",
+      "container_size_inches": 22,
+      "days_to_harvest": 180,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Heavy compost, 30% Loam, 20% Cocopeat (heavy feeder)",
+      "organic_remedies": [
+        "Neem cake around rhizome",
+        "Clean dead leaf sheaths"
+      ]
+    }
+  },
+  {
+    "id": "plant:sweet_lime",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Sweet Lime / Mosambi (Dwarf) (Mosambi)",
+    "text": "Home Gardening Guide: Sweet Lime / Mosambi (Dwarf) (Mosambi), category: fruit. Seasons: all_season. Sunlight: full_sun. Container size: 18 inches. Watering: medium. Days to harvest: 130. Growing medium: 50% Soil, 30% Manure, 20% Sand + bone meal. Common pests: Leaf miner, Scale. Organic remedies: Neem oil spray, Manual rubbing of scale insects.",
+    "metadata": {
+      "id": "sweet_lime",
+      "name": "Sweet Lime / Mosambi (Dwarf)",
+      "hindi_name": "Mosambi",
+      "category": "fruit",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 18,
+      "days_to_harvest": 130,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Soil, 30% Manure, 20% Sand + bone meal",
+      "organic_remedies": [
+        "Neem oil spray",
+        "Manual rubbing of scale insects"
+      ]
+    }
+  },
+  {
+    "id": "plant:marigold",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Marigold (Genda)",
+    "text": "Home Gardening Guide: Marigold (Genda), category: flower. Seasons: rabi, kharif, all_season. Sunlight: full_sun. Container size: 8 inches. Watering: low. Days to harvest: 50. Growing medium: 50% Soil, 30% Compost, 20% Sand (excellent companion plant). Common pests: Red spider mites in dry heat. Organic remedies: Water spray underneath leaves, Neem oil.",
+    "metadata": {
+      "id": "marigold",
+      "name": "Marigold",
+      "hindi_name": "Genda",
+      "category": "flower",
+      "sunlight_requirement": "full_sun",
+      "water_need": "low",
+      "container_size_inches": 8,
+      "days_to_harvest": 50,
+      "seasons": [
+        "rabi",
+        "kharif",
+        "all_season"
+      ],
+      "growing_medium": "50% Soil, 30% Compost, 20% Sand (excellent companion plant)",
+      "organic_remedies": [
+        "Water spray underneath leaves",
+        "Neem oil"
+      ]
+    }
+  },
+  {
+    "id": "plant:hibiscus",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Hibiscus / Shoe Flower (Gudhal)",
+    "text": "Home Gardening Guide: Hibiscus / Shoe Flower (Gudhal), category: flower. Seasons: all_season. Sunlight: full_sun. Container size: 12 inches. Watering: medium. Days to harvest: 60. Growing medium: 40% Garden soil, 40% Vermicompost, 20% Cocopeat + 1 tsp Epsom salt. Common pests: Mealybugs (white cottony pest), Aphids. Organic remedies: High pressure water jet, Neem oil (5ml) + liquid soap (2ml) per liter.",
+    "metadata": {
+      "id": "hibiscus",
+      "name": "Hibiscus / Shoe Flower",
+      "hindi_name": "Gudhal",
+      "category": "flower",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 12,
+      "days_to_harvest": 60,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "40% Garden soil, 40% Vermicompost, 20% Cocopeat + 1 tsp Epsom salt",
+      "organic_remedies": [
+        "High pressure water jet",
+        "Neem oil (5ml) + liquid soap (2ml) per liter"
+      ]
+    }
+  },
+  {
+    "id": "plant:jasmine_mogra",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Arabian Jasmine (Mogra / Bela)",
+    "text": "Home Gardening Guide: Arabian Jasmine (Mogra / Bela), category: flower. Seasons: zaid, kharif, all_season. Sunlight: full_sun. Container size: 10 inches. Watering: medium. Days to harvest: 45. Growing medium: 50% Soil, 40% Well-composted cow manure, 10% Sand. Common pests: Bud worm, Red spider mites. Organic remedies: Neem spray, Prune infested branch tips.",
+    "metadata": {
+      "id": "jasmine_mogra",
+      "name": "Arabian Jasmine",
+      "hindi_name": "Mogra / Bela",
+      "category": "flower",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 10,
+      "days_to_harvest": 45,
+      "seasons": [
+        "zaid",
+        "kharif",
+        "all_season"
+      ],
+      "growing_medium": "50% Soil, 40% Well-composted cow manure, 10% Sand",
+      "organic_remedies": [
+        "Neem spray",
+        "Prune infested branch tips"
+      ]
+    }
+  },
+  {
+    "id": "plant:rose",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Desi Fragrant Rose (Desi Gulab)",
+    "text": "Home Gardening Guide: Desi Fragrant Rose (Desi Gulab), category: flower. Seasons: rabi, all_season. Sunlight: full_sun. Container size: 12 inches. Watering: medium. Days to harvest: 55. Growing medium: 40% Garden soil, 40% Decomposed cow manure, 20% Cocopeat + 2 tbsp bone meal. Common pests: Aphids, Black spot fungus, Dieback. Organic remedies: Prune 45-degree angle below infection and seal with turmeric paste, Neem oil.",
+    "metadata": {
+      "id": "rose",
+      "name": "Desi Fragrant Rose",
+      "hindi_name": "Desi Gulab",
+      "category": "flower",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 12,
+      "days_to_harvest": 55,
+      "seasons": [
+        "rabi",
+        "all_season"
+      ],
+      "growing_medium": "40% Garden soil, 40% Decomposed cow manure, 20% Cocopeat + 2 tbsp bone meal",
+      "organic_remedies": [
+        "Prune 45-degree angle below infection and seal with turmeric paste",
+        "Neem oil"
+      ]
+    }
+  },
+  {
+    "id": "plant:aparajita",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Butterfly Pea / Aparajita (Shankhpushpi / Aparajita)",
+    "text": "Home Gardening Guide: Butterfly Pea / Aparajita (Shankhpushpi / Aparajita), category: flower. Seasons: kharif, all_season. Sunlight: full_sun. Container size: 10 inches. Watering: low. Days to harvest: 40. Growing medium: 50% Soil, 30% Compost, 20% Sand (fast climber). Common pests: Caterpillars. Organic remedies: Hand-picking, Neem oil spray.",
+    "metadata": {
+      "id": "aparajita",
+      "name": "Butterfly Pea / Aparajita",
+      "hindi_name": "Shankhpushpi / Aparajita",
+      "category": "flower",
+      "sunlight_requirement": "full_sun",
+      "water_need": "low",
+      "container_size_inches": 10,
+      "days_to_harvest": 40,
+      "seasons": [
+        "kharif",
+        "all_season"
+      ],
+      "growing_medium": "50% Soil, 30% Compost, 20% Sand (fast climber)",
+      "organic_remedies": [
+        "Hand-picking",
+        "Neem oil spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:vinca",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Madagascar Periwinkle (Sadabahar)",
+    "text": "Home Gardening Guide: Madagascar Periwinkle (Sadabahar), category: flower. Seasons: all_season. Sunlight: full_sun. Container size: 8 inches. Watering: low. Days to harvest: 35. Growing medium: 60% Soil, 20% Compost, 20% Sand (practically indestructible). Common pests: Root rot if overwatered (rarely any pests). Organic remedies: Reduce watering, ensure pot drainage holes.",
+    "metadata": {
+      "id": "vinca",
+      "name": "Madagascar Periwinkle",
+      "hindi_name": "Sadabahar",
+      "category": "flower",
+      "sunlight_requirement": "full_sun",
+      "water_need": "low",
+      "container_size_inches": 8,
+      "days_to_harvest": 35,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "60% Soil, 20% Compost, 20% Sand (practically indestructible)",
+      "organic_remedies": [
+        "Reduce watering, ensure pot drainage holes"
+      ]
+    }
+  },
+  {
+    "id": "plant:champa",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Frangipani / Plumeria (Champa)",
+    "text": "Home Gardening Guide: Frangipani / Plumeria (Champa), category: flower. Seasons: all_season. Sunlight: full_sun. Container size: 16 inches. Watering: low. Days to harvest: 60. Growing medium: 50% Soil, 30% Sand/grit, 20% Compost (succulent-like stem). Common pests: Frangipani rust. Organic remedies: Neem oil, Avoid overhead watering.",
+    "metadata": {
+      "id": "champa",
+      "name": "Frangipani / Plumeria",
+      "hindi_name": "Champa",
+      "category": "flower",
+      "sunlight_requirement": "full_sun",
+      "water_need": "low",
+      "container_size_inches": 16,
+      "days_to_harvest": 60,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Soil, 30% Sand/grit, 20% Compost (succulent-like stem)",
+      "organic_remedies": [
+        "Neem oil",
+        "Avoid overhead watering"
+      ]
+    }
+  },
+  {
+    "id": "plant:chrysanthemum",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Chrysanthemum (Guldaudi)",
+    "text": "Home Gardening Guide: Chrysanthemum (Guldaudi), category: flower. Seasons: rabi. Sunlight: full_sun. Container size: 10 inches. Watering: medium. Days to harvest: 65. Growing medium: 40% Soil, 40% Vermicompost, 20% Sand/Cocopeat. Common pests: Aphids, Powdery mildew. Organic remedies: Neem spray, Milk-water spray for mildew.",
+    "metadata": {
+      "id": "chrysanthemum",
+      "name": "Chrysanthemum",
+      "hindi_name": "Guldaudi",
+      "category": "flower",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 10,
+      "days_to_harvest": 65,
+      "seasons": [
+        "rabi"
+      ],
+      "growing_medium": "40% Soil, 40% Vermicompost, 20% Sand/Cocopeat",
+      "organic_remedies": [
+        "Neem spray",
+        "Milk-water spray for mildew"
+      ]
+    }
+  },
+  {
+    "id": "plant:zinnia",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Zinnia (Zinnia)",
+    "text": "Home Gardening Guide: Zinnia (Zinnia), category: flower. Seasons: zaid, kharif. Sunlight: full_sun. Container size: 8 inches. Watering: medium. Days to harvest: 45. Growing medium: 50% Soil, 30% Compost, 20% Cocopeat. Common pests: Powdery mildew if foliage wet. Organic remedies: Water only at soil level, Baking soda spray.",
+    "metadata": {
+      "id": "zinnia",
+      "name": "Zinnia",
+      "hindi_name": "Zinnia",
+      "category": "flower",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 8,
+      "days_to_harvest": 45,
+      "seasons": [
+        "zaid",
+        "kharif"
+      ],
+      "growing_medium": "50% Soil, 30% Compost, 20% Cocopeat",
+      "organic_remedies": [
+        "Water only at soil level",
+        "Baking soda spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:tuberose",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Tuberose (Rajnigandha)",
+    "text": "Home Gardening Guide: Tuberose (Rajnigandha), category: flower. Seasons: kharif, all_season. Sunlight: full_sun. Container size: 10 inches. Watering: medium. Days to harvest: 80. Growing medium: 50% Garden loam, 30% Compost, 20% Sand (bulbous root). Common pests: Thrips, Aphids. Organic remedies: Neem oil spray.",
+    "metadata": {
+      "id": "tuberose",
+      "name": "Tuberose",
+      "hindi_name": "Rajnigandha",
+      "category": "flower",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 10,
+      "days_to_harvest": 80,
+      "seasons": [
+        "kharif",
+        "all_season"
+      ],
+      "growing_medium": "50% Garden loam, 30% Compost, 20% Sand (bulbous root)",
+      "organic_remedies": [
+        "Neem oil spray"
+      ]
+    }
+  },
+  {
+    "id": "plant:holy_basil",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Holy Basil / Krishna Tulsi (Tulsi)",
+    "text": "Home Gardening Guide: Holy Basil / Krishna Tulsi (Tulsi), category: herb. Seasons: all_season. Sunlight: full_sun. Container size: 10 inches. Watering: medium. Days to harvest: 30. Growing medium: 50% Garden soil, 30% Vermicompost, 20% Sand + 1 tsp neem cake. Common pests: Aphids, Lace bug. Organic remedies: Turmeric water spray, Neem oil spray (mild 3ml/L).",
+    "metadata": {
+      "id": "holy_basil",
+      "name": "Holy Basil / Krishna Tulsi",
+      "hindi_name": "Tulsi",
+      "category": "herb",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 10,
+      "days_to_harvest": 30,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Garden soil, 30% Vermicompost, 20% Sand + 1 tsp neem cake",
+      "organic_remedies": [
+        "Turmeric water spray",
+        "Neem oil spray (mild 3ml/L)"
+      ]
+    }
+  },
+  {
+    "id": "plant:mint",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Spearmint (Pudina)",
+    "text": "Home Gardening Guide: Spearmint (Pudina), category: herb. Seasons: zaid, kharif, all_season. Sunlight: partial_sun. Container size: 8 inches. Watering: high. Days to harvest: 20. Growing medium: 40% Garden soil, 40% Vermicompost, 20% Cocopeat (loves moisture). Common pests: Aphids, Spider mites in dry conditions. Organic remedies: Water spray, Neem leaf water.",
+    "metadata": {
+      "id": "mint",
+      "name": "Spearmint",
+      "hindi_name": "Pudina",
+      "category": "herb",
+      "sunlight_requirement": "partial_sun",
+      "water_need": "high",
+      "container_size_inches": 8,
+      "days_to_harvest": 20,
+      "seasons": [
+        "zaid",
+        "kharif",
+        "all_season"
+      ],
+      "growing_medium": "40% Garden soil, 40% Vermicompost, 20% Cocopeat (loves moisture)",
+      "organic_remedies": [
+        "Water spray",
+        "Neem leaf water"
+      ]
+    }
+  },
+  {
+    "id": "plant:curry_leaf",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Curry Leaf Tree (Kadi Patta / Meetha Neem)",
+    "text": "Home Gardening Guide: Curry Leaf Tree (Kadi Patta / Meetha Neem), category: herb. Seasons: all_season. Sunlight: full_sun. Container size: 12 inches. Watering: medium. Days to harvest: 40. Growing medium: 40% Garden soil, 40% Decomposed cow dung, 20% Sand. Common pests: Citrus caterpillar, Scale insects. Organic remedies: Sour buttermilk spray (1:10) every 15 days, Neem oil.",
+    "metadata": {
+      "id": "curry_leaf",
+      "name": "Curry Leaf Tree",
+      "hindi_name": "Kadi Patta / Meetha Neem",
+      "category": "herb",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 12,
+      "days_to_harvest": 40,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "40% Garden soil, 40% Decomposed cow dung, 20% Sand",
+      "organic_remedies": [
+        "Sour buttermilk spray (1:10) every 15 days",
+        "Neem oil"
+      ]
+    }
+  },
+  {
+    "id": "plant:lemongrass",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Indian Lemongrass (Hari Chai / Lemongrass)",
+    "text": "Home Gardening Guide: Indian Lemongrass (Hari Chai / Lemongrass), category: herb. Seasons: all_season. Sunlight: full_sun. Container size: 12 inches. Watering: medium. Days to harvest: 35. Growing medium: 50% Soil, 30% Compost, 20% Sand (naturally pest-repellent). Common pests: Practically pest-free (repels mosquitoes). Organic remedies: Ensure good drainage.",
+    "metadata": {
+      "id": "lemongrass",
+      "name": "Indian Lemongrass",
+      "hindi_name": "Hari Chai / Lemongrass",
+      "category": "herb",
+      "sunlight_requirement": "full_sun",
+      "water_need": "medium",
+      "container_size_inches": 12,
+      "days_to_harvest": 35,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Soil, 30% Compost, 20% Sand (naturally pest-repellent)",
+      "organic_remedies": [
+        "Ensure good drainage"
+      ]
+    }
+  },
+  {
+    "id": "plant:ajwain_leaf",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Indian Borage / Ajwain Leaf (Ajwain Patta / Mexican Mint)",
+    "text": "Home Gardening Guide: Indian Borage / Ajwain Leaf (Ajwain Patta / Mexican Mint), category: herb. Seasons: all_season. Sunlight: partial_sun. Container size: 8 inches. Watering: low. Days to harvest: 20. Growing medium: 50% Garden soil, 30% Compost, 20% Sand (succulent velvet leaves). Common pests: Virtually pest-free. Organic remedies: Avoid overwatering to prevent root rot.",
+    "metadata": {
+      "id": "ajwain_leaf",
+      "name": "Indian Borage / Ajwain Leaf",
+      "hindi_name": "Ajwain Patta / Mexican Mint",
+      "category": "herb",
+      "sunlight_requirement": "partial_sun",
+      "water_need": "low",
+      "container_size_inches": 8,
+      "days_to_harvest": 20,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Garden soil, 30% Compost, 20% Sand (succulent velvet leaves)",
+      "organic_remedies": [
+        "Avoid overwatering to prevent root rot"
+      ]
+    }
+  },
+  {
+    "id": "plant:brahmi",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Waterhyssop / Brahmi (Brahmi)",
+    "text": "Home Gardening Guide: Waterhyssop / Brahmi (Brahmi), category: herb. Seasons: all_season. Sunlight: partial_sun. Container size: 8 inches. Watering: high. Days to harvest: 25. Growing medium: 50% Soil, 50% Vermicompost (muddy, moisture-retaining saucer). Common pests: Snails / slugs. Organic remedies: Manual removal, Wood ash barrier.",
+    "metadata": {
+      "id": "brahmi",
+      "name": "Waterhyssop / Brahmi",
+      "hindi_name": "Brahmi",
+      "category": "herb",
+      "sunlight_requirement": "partial_sun",
+      "water_need": "high",
+      "container_size_inches": 8,
+      "days_to_harvest": 25,
+      "seasons": [
+        "all_season"
+      ],
+      "growing_medium": "50% Soil, 50% Vermicompost (muddy, moisture-retaining saucer)",
+      "organic_remedies": [
+        "Manual removal",
+        "Wood ash barrier"
+      ]
+    }
+  },
+  {
+    "id": "plant:ashwagandha",
+    "source": "gardening",
+    "route": "/gardening",
+    "title": "Indian Ginseng (Ashwagandha)",
+    "text": "Home Gardening Guide: Indian Ginseng (Ashwagandha), category: herb. Seasons: kharif, all_season. Sunlight: full_sun. Container size: 12 inches. Watering: low. Days to harvest: 150. Growing medium: 60% Sandy loam, 30% Compost, 10% Sand (dryland medicinal staple). Common pests: Spider mites. Organic remedies: Neem spray, Ensure dry well-ventilated location.",
+    "metadata": {
+      "id": "ashwagandha",
+      "name": "Indian Ginseng",
+      "hindi_name": "Ashwagandha",
+      "category": "herb",
+      "sunlight_requirement": "full_sun",
+      "water_need": "low",
+      "container_size_inches": 12,
+      "days_to_harvest": 150,
+      "seasons": [
+        "kharif",
+        "all_season"
+      ],
+      "growing_medium": "60% Sandy loam, 30% Compost, 10% Sand (dryland medicinal staple)",
+      "organic_remedies": [
+        "Neem spray",
+        "Ensure dry well-ventilated location"
+      ]
+    }
+  },
+  {
+    "id": "shop:vermicompost",
+    "source": "shop",
+    "route": "/shop",
+    "title": "Organic Vermicompost",
+    "text": "KrishiRakshak Shop Product: Organic Vermicompost (Category: Fertilizers & Soil, For: Both). 100% pure earthworm castings enriched with beneficial microbes and essential plant micronutrients. Variants & Prices: 1 kg Pack: ₹85; 5 kg Bag: ₹299; 25 kg Farm Sack: ₹899. Usage tip: Mix 20-30% into pot potting soil or broadcast 250g per fruit tree canopy monthly.",
+    "metadata": {
+      "id": "vermicompost",
+      "name": "Organic Vermicompost",
+      "category": "Fertilizers & Soil",
+      "audience": "Both",
+      "short_description": "100% pure earthworm castings enriched with beneficial microbes and essential plant micronutrients.",
+      "variants": [
+        {
+          "label": "1 kg Pack",
+          "price_inr": 85,
+          "mrp_inr": 120,
+          "stock": 50
+        },
+        {
+          "label": "5 kg Bag",
+          "price_inr": 299,
+          "mrp_inr": 450,
+          "stock": 35
+        },
+        {
+          "label": "25 kg Farm Sack",
+          "price_inr": 899,
+          "mrp_inr": 1400,
+          "stock": 18
+        }
+      ],
+      "image_url": "/images/products/vermicompost.jpg",
+      "rating": 4.9,
+      "usage_tip": "Mix 20-30% into pot potting soil or broadcast 250g per fruit tree canopy monthly."
+    }
+  },
+  {
+    "id": "shop:neem-cake-powder",
+    "source": "shop",
+    "route": "/shop",
+    "title": "Cold-Pressed Neem Cake Powder",
+    "text": "KrishiRakshak Shop Product: Cold-Pressed Neem Cake Powder (Category: Fertilizers & Soil, For: Both). Natural organic fertilizer and root-protecting nematicide derived from premium neem seed kernels. Variants & Prices: 1 kg Pouch: ₹110; 5 kg Bag: ₹420. Usage tip: Apply 50g per container or 100 kg/acre to prevent soil-borne nematodes, white grubs, and root rot.",
+    "metadata": {
+      "id": "neem-cake-powder",
+      "name": "Cold-Pressed Neem Cake Powder",
+      "category": "Fertilizers & Soil",
+      "audience": "Both",
+      "short_description": "Natural organic fertilizer and root-protecting nematicide derived from premium neem seed kernels.",
+      "variants": [
+        {
+          "label": "1 kg Pouch",
+          "price_inr": 110,
+          "mrp_inr": 160,
+          "stock": 40
+        },
+        {
+          "label": "5 kg Bag",
+          "price_inr": 420,
+          "mrp_inr": 650,
+          "stock": 25
+        }
+      ],
+      "image_url": "/images/products/neem-cake-powder.jpg",
+      "rating": 4.8,
+      "usage_tip": "Apply 50g per container or 100 kg/acre to prevent soil-borne nematodes, white grubs, and root rot."
+    }
+  },
+  {
+    "id": "shop:npk-19-19-19",
+    "source": "shop",
+    "route": "/shop",
+    "title": "NPK 19:19:19 Water-Soluble Fertilizer",
+    "text": "KrishiRakshak Shop Product: NPK 19:19:19 Water-Soluble Fertilizer (Category: Fertilizers & Soil, For: Farmer). 100% water-soluble balanced macro-fertilizer for rapid vegetative growth, tillering, and foliar feeding. Variants & Prices: 500 g Pack: ₹145; 1 kg Bag: ₹260; 5 kg Tub: ₹1050. Usage tip: Dissolve 5g per litre of water for foliar spray or fertigate through drip systems every 15 days.",
+    "metadata": {
+      "id": "npk-19-19-19",
+      "name": "NPK 19:19:19 Water-Soluble Fertilizer",
+      "category": "Fertilizers & Soil",
+      "audience": "Farmer",
+      "short_description": "100% water-soluble balanced macro-fertilizer for rapid vegetative growth, tillering, and foliar feeding.",
+      "variants": [
+        {
+          "label": "500 g Pack",
+          "price_inr": 145,
+          "mrp_inr": 210,
+          "stock": 60
+        },
+        {
+          "label": "1 kg Bag",
+          "price_inr": 260,
+          "mrp_inr": 380,
+          "stock": 45
+        },
+        {
+          "label": "5 kg Tub",
+          "price_inr": 1050,
+          "mrp_inr": 1550,
+          "stock": 20
+        }
+      ],
+      "image_url": "/images/products/npk-19-19-19.jpg",
+      "rating": 4.7,
+      "usage_tip": "Dissolve 5g per litre of water for foliar spray or fertigate through drip systems every 15 days."
+    }
+  },
+  {
+    "id": "shop:cocopeat-block",
+    "source": "shop",
+    "route": "/shop",
+    "title": "Washed Low-EC Cocopeat Block",
+    "text": "KrishiRakshak Shop Product: Washed Low-EC Cocopeat Block (Category: Fertilizers & Soil, For: Home Gardener). Compressed natural coconut coir pith with excellent water holding capacity and neutral pH. Variants & Prices: 1 kg (Expands to 15L): ₹90; 5 kg (Expands to 75L): ₹280. Usage tip: Hydrate with warm water before use; blend 30% cocopeat with soil and compost for light balcony planters.",
+    "metadata": {
+      "id": "cocopeat-block",
+      "name": "Washed Low-EC Cocopeat Block",
+      "category": "Fertilizers & Soil",
+      "audience": "Home Gardener",
+      "short_description": "Compressed natural coconut coir pith with excellent water holding capacity and neutral pH.",
+      "variants": [
+        {
+          "label": "1 kg (Expands to 15L)",
+          "price_inr": 90,
+          "mrp_inr": 130,
+          "stock": 55
+        },
+        {
+          "label": "5 kg (Expands to 75L)",
+          "price_inr": 280,
+          "mrp_inr": 420,
+          "stock": 30
+        }
+      ],
+      "image_url": "/images/products/cocopeat-block.jpg",
+      "rating": 4.9,
+      "usage_tip": "Hydrate with warm water before use; blend 30% cocopeat with soil and compost for light balcony planters."
+    }
+  },
+  {
+    "id": "shop:seaweed-liquid-extract",
+    "source": "shop",
+    "route": "/shop",
+    "title": "Bio-Active Seaweed Liquid Extract",
+    "text": "KrishiRakshak Shop Product: Bio-Active Seaweed Liquid Extract (Category: Fertilizers & Soil, For: Both). Cold-extracted marine algae concentrate packed with natural auxins, cytokinins, and micro-minerals. Variants & Prices: 250 ml Bottle: ₹190; 500 ml Bottle: ₹340; 1 Litre Canister: ₹599. Usage tip: Dilute 3ml per litre of water; spray during flowering and fruit setting to reduce blossom drop.",
+    "metadata": {
+      "id": "seaweed-liquid-extract",
+      "name": "Bio-Active Seaweed Liquid Extract",
+      "category": "Fertilizers & Soil",
+      "audience": "Both",
+      "short_description": "Cold-extracted marine algae concentrate packed with natural auxins, cytokinins, and micro-minerals.",
+      "variants": [
+        {
+          "label": "250 ml Bottle",
+          "price_inr": 190,
+          "mrp_inr": 275,
+          "stock": 35
+        },
+        {
+          "label": "500 ml Bottle",
+          "price_inr": 340,
+          "mrp_inr": 500,
+          "stock": 28
+        },
+        {
+          "label": "1 Litre Canister",
+          "price_inr": 599,
+          "mrp_inr": 890,
+          "stock": 15
+        }
+      ],
+      "image_url": "/images/products/seaweed-liquid-extract.jpg",
+      "rating": 4.8,
+      "usage_tip": "Dilute 3ml per litre of water; spray during flowering and fruit setting to reduce blossom drop."
+    }
+  },
+  {
+    "id": "shop:pruning-secateurs",
+    "source": "shop",
+    "route": "/shop",
+    "title": "Heavy-Duty Pruning Secateurs",
+    "text": "KrishiRakshak Shop Product: Heavy-Duty Pruning Secateurs (Category: Gardening Tools, For: Home Gardener). Drop-forged high-carbon Japanese steel blade with ergonomic anti-slip grip and safety thumb lock. Variants & Prices: Standard Edition: ₹349; Bypass Pro (Titanium Coated): ₹599. Usage tip: Clean and oil pivot screw after cutting sap-heavy stems like bougainvillea or citrus trees.",
+    "metadata": {
+      "id": "pruning-secateurs",
+      "name": "Heavy-Duty Pruning Secateurs",
+      "category": "Gardening Tools",
+      "audience": "Home Gardener",
+      "short_description": "Drop-forged high-carbon Japanese steel blade with ergonomic anti-slip grip and safety thumb lock.",
+      "variants": [
+        {
+          "label": "Standard Edition",
+          "price_inr": 349,
+          "mrp_inr": 499,
+          "stock": 25
+        },
+        {
+          "label": "Bypass Pro (Titanium Coated)",
+          "price_inr": 599,
+          "mrp_inr": 850,
+          "stock": 18
+        }
+      ],
+      "image_url": "/images/products/pruning-secateurs.jpg",
+      "rating": 4.9,
+      "usage_tip": "Clean and oil pivot screw after cutting sap-heavy stems like bougainvillea or citrus trees."
+    }
+  },
+  {
+    "id": "shop:hand-trowel-cultivator-set",
+    "source": "shop",
+    "route": "/shop",
+    "title": "3-Piece Hand Trowel & Cultivator Set",
+    "text": "KrishiRakshak Shop Product: 3-Piece Hand Trowel & Cultivator Set (Category: Gardening Tools, For: Home Gardener). Rust-resistant cast aluminum hand trowel, transplanting spade with depth markings, and 3-claw cultivator. Variants & Prices: 1 Complete 3-Piece Set: ₹449; 2 Sets (Family Combo): ₹799. Usage tip: Use the marked depth gauge trowel for transplanting delicate chilli and tomato saplings without root shock.",
+    "metadata": {
+      "id": "hand-trowel-cultivator-set",
+      "name": "3-Piece Hand Trowel & Cultivator Set",
+      "category": "Gardening Tools",
+      "audience": "Home Gardener",
+      "short_description": "Rust-resistant cast aluminum hand trowel, transplanting spade with depth markings, and 3-claw cultivator.",
+      "variants": [
+        {
+          "label": "1 Complete 3-Piece Set",
+          "price_inr": 449,
+          "mrp_inr": 699,
+          "stock": 30
+        },
+        {
+          "label": "2 Sets (Family Combo)",
+          "price_inr": 799,
+          "mrp_inr": 1299,
+          "stock": 12
+        }
+      ],
+      "image_url": "/images/products/hand-trowel-cultivator-set.jpg",
+      "rating": 4.7,
+      "usage_tip": "Use the marked depth gauge trowel for transplanting delicate chilli and tomato saplings without root shock."
+    }
+  },
+  {
+    "id": "shop:knapsack-sprayer-16l",
+    "source": "shop",
+    "route": "/shop",
+    "title": "Manual Knapsack Agricultural Sprayer 16L",
+    "text": "KrishiRakshak Shop Product: Manual Knapsack Agricultural Sprayer 16L (Category: Farm Tools, For: Farmer). Heavy-gauge UV-resistant polypropylene tank with brass lance, adjustable nozzle, and continuous pressure chamber. Variants & Prices: Manual High-Pressure: ₹1350; Battery-Assisted Dual-Mode: ₹2850. Usage tip: Flush tank with clean water after spraying neem oil or wettable sulphur to prevent nozzle clogging.",
+    "metadata": {
+      "id": "knapsack-sprayer-16l",
+      "name": "Manual Knapsack Agricultural Sprayer 16L",
+      "category": "Farm Tools",
+      "audience": "Farmer",
+      "short_description": "Heavy-gauge UV-resistant polypropylene tank with brass lance, adjustable nozzle, and continuous pressure chamber.",
+      "variants": [
+        {
+          "label": "Manual High-Pressure",
+          "price_inr": 1350,
+          "mrp_inr": 1850,
+          "stock": 15
+        },
+        {
+          "label": "Battery-Assisted Dual-Mode",
+          "price_inr": 2850,
+          "mrp_inr": 3900,
+          "stock": 8
+        }
+      ],
+      "image_url": "/images/products/knapsack-sprayer-16l.jpg",
+      "rating": 4.8,
+      "usage_tip": "Flush tank with clean water after spraying neem oil or wettable sulphur to prevent nozzle clogging."
+    }
+  },
+  {
+    "id": "shop:forged-sickle-daranti",
+    "source": "shop",
+    "route": "/shop",
+    "title": "Forged Carbon Steel Sickle / Daranti",
+    "text": "KrishiRakshak Shop Product: Forged Carbon Steel Sickle / Daranti (Category: Farm Tools, For: Farmer). Hand-forged curved serrated harvesting sickle with seasoned hardwood handle for grain, paddy, and fodder harvesting. Variants & Prices: 1 Single Sickle: ₹180; Pack of 3 Harvesting Blades: ₹480. Usage tip: Sharpen micro-serrations on an oilstone angle before harvesting wheat, mustard, or sorghum fodder.",
+    "metadata": {
+      "id": "forged-sickle-daranti",
+      "name": "Forged Carbon Steel Sickle / Daranti",
+      "category": "Farm Tools",
+      "audience": "Farmer",
+      "short_description": "Hand-forged curved serrated harvesting sickle with seasoned hardwood handle for grain, paddy, and fodder harvesting.",
+      "variants": [
+        {
+          "label": "1 Single Sickle",
+          "price_inr": 180,
+          "mrp_inr": 260,
+          "stock": 45
+        },
+        {
+          "label": "Pack of 3 Harvesting Blades",
+          "price_inr": 480,
+          "mrp_inr": 720,
+          "stock": 20
+        }
+      ],
+      "image_url": "/images/products/forged-sickle-daranti.jpg",
+      "rating": 4.9,
+      "usage_tip": "Sharpen micro-serrations on an oilstone angle before harvesting wheat, mustard, or sorghum fodder."
+    }
+  },
+  {
+    "id": "shop:soil-ph-moisture-meter",
+    "source": "shop",
+    "route": "/shop",
+    "title": "Soil pH & Moisture 3-in-1 Meter",
+    "text": "KrishiRakshak Shop Product: Soil pH & Moisture 3-in-1 Meter (Category: Gardening Tools, For: Both). Battery-free dual-probe agronomic testing instrument measuring soil pH, moisture level, and ambient light. Variants & Prices: Standard Dual-Probe: ₹389. Usage tip: Wipe probes clean with dry cloth; insert 4 inches deep into damp soil and wait 60 seconds for accurate reading.",
+    "metadata": {
+      "id": "soil-ph-moisture-meter",
+      "name": "Soil pH & Moisture 3-in-1 Meter",
+      "category": "Gardening Tools",
+      "audience": "Both",
+      "short_description": "Battery-free dual-probe agronomic testing instrument measuring soil pH, moisture level, and ambient light.",
+      "variants": [
+        {
+          "label": "Standard Dual-Probe",
+          "price_inr": 389,
+          "mrp_inr": 599,
+          "stock": 32
+        }
+      ],
+      "image_url": "/images/products/soil-ph-moisture-meter.jpg",
+      "rating": 4.6,
+      "usage_tip": "Wipe probes clean with dry cloth; insert 4 inches deep into damp soil and wait 60 seconds for accurate reading."
+    }
+  },
+  {
+    "id": "shop:long-handle-hoe-phawda",
+    "source": "shop",
+    "route": "/shop",
+    "title": "Long-Handle Agricultural Hoe / Phawda",
+    "text": "KrishiRakshak Shop Product: Long-Handle Agricultural Hoe / Phawda (Category: Farm Tools, For: Farmer). Heavy forged manganese steel head securely riveted to seasoned ash wood handle for bed forming and ridging. Variants & Prices: Standard (1.2 kg Head): ₹490; Heavy-Duty (1.8 kg Head): ₹690. Usage tip: Ideal for preparing raised furrows, earthing up potato rows, and clearing irrigation bund channels.",
+    "metadata": {
+      "id": "long-handle-hoe-phawda",
+      "name": "Long-Handle Agricultural Hoe / Phawda",
+      "category": "Farm Tools",
+      "audience": "Farmer",
+      "short_description": "Heavy forged manganese steel head securely riveted to seasoned ash wood handle for bed forming and ridging.",
+      "variants": [
+        {
+          "label": "Standard (1.2 kg Head)",
+          "price_inr": 490,
+          "mrp_inr": 720,
+          "stock": 22
+        },
+        {
+          "label": "Heavy-Duty (1.8 kg Head)",
+          "price_inr": 690,
+          "mrp_inr": 950,
+          "stock": 14
+        }
+      ],
+      "image_url": "/images/products/long-handle-hoe-phawda.jpg",
+      "rating": 4.8,
+      "usage_tip": "Ideal for preparing raised furrows, earthing up potato rows, and clearing irrigation bund channels."
+    }
+  },
+  {
+    "id": "shop:hdpe-grow-bags",
+    "source": "shop",
+    "route": "/shop",
+    "title": "UV-Stabilized HDPE Grow Bags",
+    "text": "KrishiRakshak Shop Product: UV-Stabilized HDPE Grow Bags (Category: Seeds & Pots, For: Home Gardener). 260 GSM durable green grow bags with reinforced side drainage eyelets and heavy-duty webbed handles. Variants & Prices: Pack of 5 (12x12 inch): ₹320; Pack of 10 (12x12 inch): ₹580. Usage tip: Fold top lip 1 inch outward for extra rigidity; lasts 5+ seasons in intense tropical terrace sunlight.",
+    "metadata": {
+      "id": "hdpe-grow-bags",
+      "name": "UV-Stabilized HDPE Grow Bags",
+      "category": "Seeds & Pots",
+      "audience": "Home Gardener",
+      "short_description": "260 GSM durable green grow bags with reinforced side drainage eyelets and heavy-duty webbed handles.",
+      "variants": [
+        {
+          "label": "Pack of 5 (12x12 inch)",
+          "price_inr": 320,
+          "mrp_inr": 480,
+          "stock": 40
+        },
+        {
+          "label": "Pack of 10 (12x12 inch)",
+          "price_inr": 580,
+          "mrp_inr": 920,
+          "stock": 25
+        }
+      ],
+      "image_url": "/images/products/hdpe-grow-bags.jpg",
+      "rating": 4.9,
+      "usage_tip": "Fold top lip 1 inch outward for extra rigidity; lasts 5+ seasons in intense tropical terrace sunlight."
+    }
+  },
+  {
+    "id": "shop:drip-irrigation-kit",
+    "source": "shop",
+    "route": "/shop",
+    "title": "Drip Irrigation Starter Kit – 20 Plants",
+    "text": "KrishiRakshak Shop Product: Drip Irrigation Starter Kit – 20 Plants (Category: Seeds & Pots, For: Both). Complete precision watering system with 16mm main pipe, 4mm feeder tubes, 20 adjustable drippers, and tap adapter. Variants & Prices: Balcony Kit (15m Feeder Pipe): ₹699; Terrace Kit (30m + Extra Drippers): ₹1199. Usage tip: Connects directly to household garden taps; saves up to 70% water while maintaining root-zone moisture.",
+    "metadata": {
+      "id": "drip-irrigation-kit",
+      "name": "Drip Irrigation Starter Kit – 20 Plants",
+      "category": "Seeds & Pots",
+      "audience": "Both",
+      "short_description": "Complete precision watering system with 16mm main pipe, 4mm feeder tubes, 20 adjustable drippers, and tap adapter.",
+      "variants": [
+        {
+          "label": "Balcony Kit (15m Feeder Pipe)",
+          "price_inr": 699,
+          "mrp_inr": 999,
+          "stock": 20
+        },
+        {
+          "label": "Terrace Kit (30m + Extra Drippers)",
+          "price_inr": 1199,
+          "mrp_inr": 1699,
+          "stock": 15
+        }
+      ],
+      "image_url": "/images/products/drip-irrigation-kit.jpg",
+      "rating": 4.7,
+      "usage_tip": "Connects directly to household garden taps; saves up to 70% water while maintaining root-zone moisture."
+    }
+  },
+  {
+    "id": "shop:desi-vegetable-seed-combo",
+    "source": "shop",
+    "route": "/shop",
+    "title": "Desi Vegetable Heirloom Seed Combo – 10 Varieties",
+    "text": "KrishiRakshak Shop Product: Desi Vegetable Heirloom Seed Combo – 10 Varieties (Category: Seeds & Pots, For: Both). Non-hybrid traditional Indian heirloom seeds: Tomato, Green Chilli, Brinjal, Palak, Okra, Lauki, Karela, Dhania, Mooli, Methi. Variants & Prices: 1 Combo Pack (10 Varieties): ₹249; 2 Combo Packs (Extended Garden): ₹440. Usage tip: High germination tested (>85%); soak hard-shelled seeds like bitter gourd and okra overnight before sowing.",
+    "metadata": {
+      "id": "desi-vegetable-seed-combo",
+      "name": "Desi Vegetable Heirloom Seed Combo – 10 Varieties",
+      "category": "Seeds & Pots",
+      "audience": "Both",
+      "short_description": "Non-hybrid traditional Indian heirloom seeds: Tomato, Green Chilli, Brinjal, Palak, Okra, Lauki, Karela, Dhania, Mooli, Methi.",
+      "variants": [
+        {
+          "label": "1 Combo Pack (10 Varieties)",
+          "price_inr": 249,
+          "mrp_inr": 399,
+          "stock": 50
+        },
+        {
+          "label": "2 Combo Packs (Extended Garden)",
+          "price_inr": 440,
+          "mrp_inr": 750,
+          "stock": 30
+        }
+      ],
+      "image_url": "/images/products/desi-vegetable-seed-combo.jpg",
+      "rating": 4.9,
+      "usage_tip": "High germination tested (>85%); soak hard-shelled seeds like bitter gourd and okra overnight before sowing."
+    }
+  },
+  {
+    "id": "guide:recommend",
+    "source": "app_guide",
+    "route": "/recommend",
+    "title": "Crop Recommendation Engine",
+    "text": "App Guide - Crop Recommendation (/recommend): Pick your state and district on the interactive map or via dropdown, select season (Kharif, Rabi, Zaid) and irrigation type (irrigated/rainfed). KrishiRakshak's local ML models predict top 5 suitable crops with suitability scores and expected yield (t/ha).",
+    "metadata": {}
+  },
+  {
+    "id": "guide:gardening",
+    "source": "app_guide",
+    "route": "/gardening",
+    "title": "Home Gardening Planner & My Garden Tracker",
+    "text": "App Guide - Home Gardening (/gardening): Filter 45 Indian vegetables, fruits, herbs, and flowers by balcony/terrace/backyard space and sunlight. View 4-stage lifecycle guides and log watering or fertilizing activities in My Garden.",
+    "metadata": {}
+  },
+  {
+    "id": "guide:schemes",
+    "source": "app_guide",
+    "route": "/schemes",
+    "title": "MSP, Live Mandi Rates & Government Schemes",
+    "text": "App Guide - MSP & Schemes (/schemes): View official Minimum Support Prices (MSP) for 23 Kharif and Rabi crops, search live APMC Mandi arrival rates by state/district/commodity, and browse central/state schemes like PM-KISAN, PMFBY, KCC.",
+    "metadata": {}
+  },
+  {
+    "id": "guide:shop",
+    "source": "app_guide",
+    "route": "/shop",
+    "title": "KrishiRakshak Agri Store",
+    "text": "App Guide - Agri Store (/shop): Browse certified seeds, organic vermicompost, neem cake, neem oil, NPK fertilizers, cocopeat, grow bags, and farm sprayers. Add items to the cart drawer and place orders.",
+    "metadata": {}
+  },
+  {
+    "id": "guide:news",
+    "source": "app_guide",
+    "route": "/news",
+    "title": "Agri News & Weather Alerts",
+    "text": "App Guide - Agri News (/news): Read curated Indian agriculture news, monsoon forecasts, policy updates, and advisory alerts.",
+    "metadata": {}
+  },
+  {
+    "id": "guide:settings",
+    "source": "app_guide",
+    "route": "/",
+    "title": "Language & Theme Settings",
+    "text": "App Guide - Language & Theme: Switch between English, Hindi, Marathi, Punjabi, Tamil, Telugu, and Bengali from the top navigation bar language selector, and toggle light or dark mode anytime.",
+    "metadata": {}
+  }
+]

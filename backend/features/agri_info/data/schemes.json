@@ -1,0 +1,92 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "category": "Income Support",
+    "benefit": "₹6,000 per year in three equal instalments of ₹2,000 directly transferred into bank accounts.",
+    "eligibility": "All landholding farmer families with cultivable landholding in their names.",
+    "documents": "Aadhaar card, Landholding records (Khata/Khasra), Active bank account linked with Aadhaar.",
+    "how_to_apply": "Online through PM-KISAN portal (pmkisan.gov.in) or nearest Common Service Centre (CSC).",
+    "portal_url": "https://pmkisan.gov.in"
+  },
+  {
+    "id": "pmfby",
+    "name": "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+    "category": "Crop Insurance",
+    "benefit": "Comprehensive insurance cover against crop loss due to non-preventable natural risks at minimal premium (2% Kharif, 1.5% Rabi, 5% Commercial/Horticultural).",
+    "eligibility": "All farmers growing notified crops in notified areas including sharecroppers and tenant farmers.",
+    "documents": "Sowing certificate, Land revenue records, Bank passbook, Aadhaar card.",
+    "how_to_apply": "Through National Crop Insurance Portal, commercial banks, or authorized insurance agents within cutoff date.",
+    "portal_url": "https://pmfby.gov.in"
+  },
+  {
+    "id": "kcc",
+    "name": "Kisan Credit Card (KCC)",
+    "category": "Credit & Loan",
+    "benefit": "Timely short-term credit for crop cultivation and post-harvest expenses at subsidized 4% effective interest rate with prompt repayment.",
+    "eligibility": "Individual farmers, joint borrowers, tenant farmers, oral lessees, and SHGs.",
+    "documents": "Application form, Identity and Address proof, Land record certificates, No-dues certificate.",
+    "how_to_apply": "Visit any commercial bank, regional rural bank, or cooperative bank branch.",
+    "portal_url": "https://www.myscheme.gov.in/schemes/kcc"
+  },
+  {
+    "id": "soil-health-card",
+    "name": "Soil Health Card Scheme",
+    "category": "Soil & Fertilizers",
+    "benefit": "Free soil test report issued every 3 years providing crop-wise nutrient recommendations (N, P, K, micro-nutrients) to optimize fertilizer cost.",
+    "eligibility": "All agricultural landowners across all states and union territories.",
+    "documents": "Farmer identification and field plot details.",
+    "how_to_apply": "State Department of Agriculture collects samples or visit nearest Krishi Vigyan Kendra (KVK).",
+    "portal_url": "https://soilhealth.dac.gov.in"
+  },
+  {
+    "id": "pm-kusum",
+    "name": "PM-KUSUM (Solar Agricultural Pumps)",
+    "category": "Irrigation & Energy",
+    "benefit": "Up to 60% subsidy for setting up standalone solar pumps or solarizing existing grid-connected agricultural pumps.",
+    "eligibility": "Individual farmers, water user associations, and farmer producer organizations (FPOs).",
+    "documents": "Land ownership proof, Identity proof, Bank details, Electricity bill (for grid solarization).",
+    "how_to_apply": "State renewable energy development agencies (SREDAs) or state nodal portals.",
+    "portal_url": "https://pmkusum.mnre.gov.in"
+  },
+  {
+    "id": "e-nam",
+    "name": "e-NAM (National Agriculture Market)",
+    "category": "Market Access",
+    "benefit": "Pan-India electronic trading portal integrating APMC mandis for transparent price discovery and direct nationwide buyer access.",
+    "eligibility": "Any farmer wishing to sell agricultural produce in affiliated APMC mandis.",
+    "documents": "Aadhaar card, Bank account details, APMC registration.",
+    "how_to_apply": "Register on enam.gov.in portal or directly at the registration desk of an e-NAM enabled mandi.",
+    "portal_url": "https://enam.gov.in"
+  },
+  {
+    "id": "pkvy",
+    "name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+    "category": "Organic Farming",
+    "benefit": "Financial assistance of ₹50,000 per hectare for cluster formation, organic inputs, PGS India certification, and value addition.",
+    "eligibility": "Farmers willing to form clusters of 20 or more farmers holding 20 or 50 hectares contiguous land.",
+    "documents": "Cluster formation group agreement, Land documents, Aadhaar cards.",
+    "how_to_apply": "Through District Agriculture Office or Regional PGS Council.",
+    "portal_url": "https://pgsindia-ncof.gov.in"
+  },
+  {
+    "id": "aif",
+    "name": "Agriculture Infrastructure Fund (AIF)",
+    "category": "Infrastructure",
+    "benefit": "Medium-long term debt financing for post-harvest management infrastructure and community farming assets with 3% interest subvention up to ₹2 crore.",
+    "eligibility": "Primary Agricultural Credit Societies (PACS), FPOs, Agri-entrepreneurs, Startups, and SHGs.",
+    "documents": "DPR (Detailed Project Report), Land proof, KYC documents, Financial balance sheets.",
+    "how_to_apply": "Online application via the National AIF portal.",
+    "portal_url": "https://agriinfra.dac.gov.in"
+  },
+  {
+    "id": "pmksy",
+    "name": "Pradhan Mantri Krishi Sinchayee Yojana (Per Drop More Crop)",
+    "category": "Irrigation & Energy",
+    "benefit": "45% to 55% subsidy for installing micro-irrigation systems (drip and sprinkler) to maximize water productivity.",
+    "eligibility": "All categories of farmers with access to irrigation water sources.",
+    "documents": "Land documents, Water source certification, Aadhaar card, Bank passbook.",
+    "how_to_apply": "State Horticulture or Agriculture Department portal / District Horticulture Officer.",
+    "portal_url": "https://pmksy.gov.in"
+  }
+]

@@ -3,12 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#111b29" />
-    <meta name="description" content="Explore soil, climate, and crop recommendations for your farm." />
-    <title>KrishiRakshak — Farm intelligence</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>KrishiRakshak | Empowering Farmers with Smarter Agriculture</title>
+    
+    <!-- Inline anti-flash theme script -->
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('krishi_theme');
+          var isDark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Professional Typography: Manrope, Plus Jakarta Sans, Outfit, IBM Plex Mono, Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   </head>
-  <body>
+  <body class="bg-app text-main font-sans antialiased min-h-screen selection:bg-[#236B48]/20 dark:selection:bg-[#48BB78]/30">
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

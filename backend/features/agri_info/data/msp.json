@@ -1,0 +1,227 @@
+[
+  {
+    "id": "paddy_common",
+    "crop_name": "Paddy (Common) / Rice",
+    "aliases": ["Rice", "Paddy", "Dhan"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 2300,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 117
+  },
+  {
+    "id": "paddy_grade_a",
+    "crop_name": "Paddy (Grade A)",
+    "aliases": ["Paddy Grade A", "Fine Rice"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 2320,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 117
+  },
+  {
+    "id": "jowar_hybrid",
+    "crop_name": "Jowar (Hybrid)",
+    "aliases": ["Jowar", "Sorghum"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 3371,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 191
+  },
+  {
+    "id": "jowar_maldandi",
+    "crop_name": "Jowar (Maldandi)",
+    "aliases": ["Jowar Maldandi"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 3421,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 196
+  },
+  {
+    "id": "bajra",
+    "crop_name": "Bajra (Pearl Millet)",
+    "aliases": ["Bajra", "Pearl Millet"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 2625,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 125
+  },
+  {
+    "id": "maize",
+    "crop_name": "Maize (Corn)",
+    "aliases": ["Maize", "Makka"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 2225,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 135
+  },
+  {
+    "id": "ragi",
+    "crop_name": "Ragi (Finger Millet)",
+    "aliases": ["Ragi", "Finger Millet"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 4290,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 444
+  },
+  {
+    "id": "arhar_tur",
+    "crop_name": "Arhar / Tur (Pigeon Pea)",
+    "aliases": ["Arhar/Tur", "Arhar", "Tur", "Pigeon Pea"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 7550,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 550
+  },
+  {
+    "id": "moong",
+    "crop_name": "Moong (Green Gram)",
+    "aliases": ["Moong(Green Gram)", "Moong", "Green Gram"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 8682,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 124
+  },
+  {
+    "id": "urad",
+    "crop_name": "Urad (Black Gram)",
+    "aliases": ["Urad", "Black Gram"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 7400,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 450
+  },
+  {
+    "id": "groundnut",
+    "crop_name": "Groundnut",
+    "aliases": ["Groundnut", "Peanut"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 6783,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 406
+  },
+  {
+    "id": "sunflower_seed",
+    "crop_name": "Sunflower Seed",
+    "aliases": ["Sunflower"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 7280,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 520
+  },
+  {
+    "id": "soybean_yellow",
+    "crop_name": "Soybean (Yellow)",
+    "aliases": ["Soyabean", "Soybean"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 4892,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 292
+  },
+  {
+    "id": "sesamum",
+    "crop_name": "Sesamum (Til)",
+    "aliases": ["Sesamum", "Til"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 9267,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 632
+  },
+  {
+    "id": "nigerseed",
+    "crop_name": "Nigerseed",
+    "aliases": ["Niger seed", "Nigerseed"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 8717,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 983
+  },
+  {
+    "id": "cotton_medium",
+    "crop_name": "Cotton (Medium Staple)",
+    "aliases": ["Cotton(lint)", "Cotton"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 7121,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 501
+  },
+  {
+    "id": "cotton_long",
+    "crop_name": "Cotton (Long Staple)",
+    "aliases": ["Cotton Long Staple"],
+    "season": "Kharif",
+    "msp_inr_per_quintal": 7521,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 501
+  },
+  {
+    "id": "wheat",
+    "crop_name": "Wheat",
+    "aliases": ["Wheat", "Gehun"],
+    "season": "Rabi",
+    "msp_inr_per_quintal": 2425,
+    "marketing_season": "2025-26",
+    "increase_over_prev_year": 150
+  },
+  {
+    "id": "barley",
+    "crop_name": "Barley",
+    "aliases": ["Barley", "Jau"],
+    "season": "Rabi",
+    "msp_inr_per_quintal": 1980,
+    "marketing_season": "2025-26",
+    "increase_over_prev_year": 130
+  },
+  {
+    "id": "gram",
+    "crop_name": "Gram (Chana)",
+    "aliases": ["Gram", "Chana", "Chickpea"],
+    "season": "Rabi",
+    "msp_inr_per_quintal": 5650,
+    "marketing_season": "2025-26",
+    "increase_over_prev_year": 210
+  },
+  {
+    "id": "lentil_masur",
+    "crop_name": "Lentil / Masur",
+    "aliases": ["Masur", "Lentil", "Masoor"],
+    "season": "Rabi",
+    "msp_inr_per_quintal": 6700,
+    "marketing_season": "2025-26",
+    "increase_over_prev_year": 275
+  },
+  {
+    "id": "rapeseed_mustard",
+    "crop_name": "Rapeseed & Mustard",
+    "aliases": ["Rapeseed &Mustard", "Mustard", "Sarson"],
+    "season": "Rabi",
+    "msp_inr_per_quintal": 5950,
+    "marketing_season": "2025-26",
+    "increase_over_prev_year": 300
+  },
+  {
+    "id": "safflower",
+    "crop_name": "Safflower (Kusum)",
+    "aliases": ["Safflower", "Kusum"],
+    "season": "Rabi",
+    "msp_inr_per_quintal": 5940,
+    "marketing_season": "2025-26",
+    "increase_over_prev_year": 140
+  },
+  {
+    "id": "sugarcane_frp",
+    "crop_name": "Sugarcane (FRP)",
+    "aliases": ["Sugarcane", "Ganna"],
+    "season": "Annual",
+    "msp_inr_per_quintal": 340,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 25
+  },
+  {
+    "id": "jute",
+    "crop_name": "Raw Jute",
+    "aliases": ["Jute", "Jute & mesta"],
+    "season": "Commercial",
+    "msp_inr_per_quintal": 5335,
+    "marketing_season": "2024-25",
+    "increase_over_prev_year": 285
+  }
+]

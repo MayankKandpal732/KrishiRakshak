@@ -1,0 +1,28 @@
+{
+  "trained_at": "2026-11-23 08:06:24 UTC",
+  "total_records_trained": 229881,
+  "total_states": 33,
+  "total_crops": 94,
+  "yield_model": {
+    "algorithm": "LightGBM Regressor",
+    "features": [
+      "State_Name",
+      "District_Name",
+      "Season",
+      "Crop",
+      "Crop_Year"
+    ],
+    "r2": 0.8945938083876745,
+    "mae_t_ha": 9.40811586389046
+  },
+  "climate_model": {
+    "algorithm": "RandomForestClassifier",
+    "features": [
+      "temperature",
+      "humidity",
+      "ph",
+      "rainfall"
+    ],
+    "accuracy": 0.9568181818181818
+  }
+}

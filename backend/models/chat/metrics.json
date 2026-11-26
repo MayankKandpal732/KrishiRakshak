@@ -1,0 +1,26 @@
+{
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "num_chunks": 99,
+  "intent_classifier": {
+    "dataset_size": 272,
+    "train_size": 217,
+    "test_size": 55,
+    "test_accuracy": 0.7091,
+    "macro_f1": 0.6894,
+    "per_intent_f1": {
+      "app_help": 0.8,
+      "crop_advice": 0.5,
+      "garden_care": 0.7143,
+      "mandi_price": 0.6667,
+      "msp_query": 0.7778,
+      "off_topic": 0.4,
+      "scheme_info": 0.8235,
+      "shop_search": 0.8333
+    }
+  },
+  "retrieval": {
+    "eval_queries": 20,
+    "recall_at_3": 0.85,
+    "hits_at_3": 17
+  }
+}

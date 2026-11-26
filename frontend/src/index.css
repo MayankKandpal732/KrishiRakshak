@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F9FAF7;
+  --surface: #FFFFFF;
+  --surface-alt: #F1F5ED;
+  --border: #E2E8DC;
+  --text: #131A15;
+  --text-muted: #57655B;
+  --accent: #1B4D3E;
+  --accent-vibrant: #2E7D47;
+  --accent-lime: #DDF770;
+  --accent-warm: #C25926;
+  --header-bg: rgba(255, 255, 255, 0.9);
+}
+
+.dark {
+  --bg: #0D1310;
+  --surface: #141C17;
+  --surface-alt: #1B2620;
+  --border: #27382F;
+  --text: #EDF3EE;
+  --text-muted: #95A69B;
+  --accent: #34A86B;
+  --accent-vibrant: #48BB78;
+  --accent-lime: #A8D945;
+  --accent-warm: #E07A47;
+  --header-bg: rgba(20, 28, 23, 0.9);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', -apple-system, sans-serif;
+  }
+}
+
+/* Lime Highlight Pill / Tag */
+.tag-lime {
+  background-color: var(--accent-lime);
+  color: #131A15;
+  font-weight: 600;
+  border-radius: 9999px;
+}
+
+.dark .tag-lime {
+  background-color: #2F3E16;
+  color: #DDF770;
+}
+
+/* Custom leaflet marker */
+.earth-marker {
+  width: 14px;
+  height: 14px;
+  background-color: #2E7D47;
+  border: 2px solid #FFFFFF;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(46, 125, 71, 0.35);
+}
+
+.dark .earth-marker {
+  background-color: #34A86B;
+  border: 2px solid #141C17;
+  box-shadow: 0 0 0 3px rgba(52, 168, 107, 0.45);
+}
+
+/* Leaflet Popups */
+.leaflet-popup-content-wrapper {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-size: 13px !important;
+  padding: 4px !important;
+}
+
+.leaflet-popup-tip {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+}
+
+/* Leaflet Zoom Controls */
+.leaflet-bar {
+  border: 1px solid var(--border) !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+}
+
+.leaflet-bar a {
+  background-color: var(--surface) !important;
+  color: var(--text) !important;
+  border-bottom: 1px solid var(--border) !important;
+  transition: background-color 0.15s ease !important;
+}
+
+.leaflet-bar a:hover {
+  background-color: var(--surface-alt) !important;
+  color: var(--text) !important;
+}
+
+.leaflet-container .leaflet-control-attribution {
+  background: var(--surface) !important;
+  color: var(--text-muted) !important;
+  border-top-left-radius: 8px;
+  font-size: 10px;
+}
+
+/* Clean Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

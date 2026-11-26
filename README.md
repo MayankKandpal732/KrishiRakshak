@@ -1,67 +1,249 @@
-# KrishiRakshak
+# KrishiRakshak (कृषिरक्षक)
 
-KrishiRakshak is a responsive farm-planning starter platform: draw a field on a Mapbox map, inspect sampled soil and one-year climate summaries, and request model-based crop recommendations.
+> **Modern Field-Utility Agronomic Platform for Indian Agriculture & Residential Cultivation**  
+> Hyperlocal crop planning grounded in 240,000+ official Indian harvest observations, live weather telemetry, physical soil baselines, and certified household agronomy.
 
-## Project layout
+---
 
-- `frontend/` — React, Vite, TypeScript, Tailwind CSS, Mapbox GL Draw, an India-filtered Mapbox place search, streets/terrain/satellite map styles, Turf.js, and Recharts.
-- `backend/` — FastAPI API, asynchronous SoilGrids/OpenLandMap/Open-Meteo/NASA POWER clients, TTL cache, and model inference.
-- `ml/` — public dataset downloader, training/evaluation entry points, model metadata, and generated reports.
+## 1. Project Overview & Problem Statement
 
-## Run locally
+### The Problem
+- **Blind AI Recommendations:** Generic crop recommendation models rely on simplistic 22-crop UCI datasets that predict crops without acknowledging regional Indian realities—recommending apples in coastal plains or water-guzzling sugarcane in drought-prone rainfed belts.
+- **Fragmented Agronomic Data:** Farmers must consult multiple disconnected sources for weather forecasts, soil reports, CACP Minimum Support Prices (MSP), and government subsidies.
+- **Neglected Urban Agriculture:** Millions of Indian urban households cultivating balconies, terraces, and kitchen gardens lack evidence-based container agronomy guidance suited to tropical microclimates.
 
-1. Install frontend dependencies with `cd frontend; npm install`; copy `frontend/.env.example` to `frontend/.env` and set `VITE_MAPBOX_TOKEN` to a Mapbox public token. Start it with `npm run dev`. The welcome page is at `/`; choose **Explore your farm** to open the dashboard at `/app`.
-2. In another terminal, create/activate a Python 3.10+ environment, then install `pip install -r backend/requirements.txt`.
-3. Download the Crop Recommendation CSV and train a model (instructions below).
-4. Start the API from the project root using `uvicorn backend.app.main:app --reload`. It listens on `http://localhost:8000`; health is at `/api/health`.
+### The Solution: KrishiRakshak
+KrishiRakshak bridges institutional agronomy and grassroots cultivation through a unified, high-performance web platform built on a crisp **Modern Field-Utility / Swiss-Grid** aesthetic:
+1. **District-Grounded Advisory:** Recommends optimal crops across **33 States and 652 Indian Districts** based on **246,000+ historical harvest records** (1997–2015), physical soil layers, and live 44-day weather telemetry.
+2. **Residential Container Agronomy:** Offers a dedicated 45-variety Indian household gardening engine with microclimate matching, stage-by-stage lifecycle timetables, and organic pest remedies.
+3. **Institutional Economic Backing:** Integrates official **CACP MSP floor rates (2024-25)** and Central/State welfare schemes directly alongside crop recommendations.
+4. **Certified Marketplace:** Connects growers with verified bio-fertilizers, forged tools, and drip kits via a lightweight cash-on-delivery checkout system.
 
-The frontend expects the API at `http://localhost:8000`; override it with `VITE_API_URL`. Soil and climate endpoints work without a trained model. Recommendation requests return HTTP 503 with an actionable message until model artifacts have been generated.
+---
 
-The welcome page hero image is a locally bundled Unsplash photo (`frontend/public/images/farm-hero.jpg`), used under the [Unsplash License](https://unsplash.com/license).
+## 2. Key Features Summary
 
-## Dataset and ML workflow
+- **Hyperlocal Crop Advisory (`/recommend`):**
+  - Interactive zero-key GIS map with Esri Hybrid Satellite imagery, OSM Nominatim search autocomplete, and one-click browser GPS pinpointing.
+  - Multi-pillar scoring engine blending LightGBM yield models ($R^2 = 0.8946$), district historical cultivation shares, live rainfall/soil physics, and water-stress penalties.
+  - Monospace telemetry readout of mean temperature, 44-day accumulated rainfall, soil pH, and texture.
+- **Household Gardening & Lifecycle Tracker (`/gardening`):**
+  - Microclimate recommender matching 45 Indian container varieties to balcony, terrace, window sill, or backyard parameters.
+  - 4-stage sequential growth guide with organic nutrient schedules, watering regimes, and ICAR pest remedies.
+  - "My Garden" interactive tracker with stage progress bars, harvest countdown timers, and quick activity logging.
+- **Agricultural Marketplace (`/shop`):**
+  - Curated catalog of farm and home supplies (neem cake, cocopeat, vermicompost, forged secateurs, drip kits).
+  - Multi-pack variant selectors, free delivery progress bar, and slide-over checkout drawer.
+- **Government MSP & Schemes (`/schemes`):**
+  - High-density data table displaying official 2024-25 CACP floor rates, cost of production ($A2+FL$), return percentages, and year-over-year increases.
+  - Searchable catalog of welfare schemes (PM-KISAN, PMFBY, KCC, AIF) with eligibility criteria, required documents, and direct `.gov.in` portal links.
+- **National Agricultural News (`/news`):**
+  - Curated bulletin feed of verified policy announcements, monsoon forecasts, and ICAR advisories.
+- **Context-Grounded Agri & App Assistant Chatbot:**
+  - Floating bottom-right AI assistant powered by Google Gemini (`google-genai` SDK) with direct function calling bound to live platform data.
+  - Strict domain guardrails: answers questions on Indian agriculture, soil, weather, MSP, schemes, and home gardening while refusing off-topic queries in 1 polite sentence.
+  - Zero-crash local keyword fallback ensuring answers for MSP, schemes, and urban gardening even without an external API key.
+  - Native multi-language understanding mirroring 7 regional Indian languages (Hindi, Marathi, Punjabi, Tamil, Telugu, Bengali, English, and Hinglish).
+- **Global Dark Mode & Multi-Language i18n:**
+  - Zero-flash Dark Mode using centralized CSS tokens (`--bg`, `--surface`, `--border`, `--accent`).
+  - Seamless localized switching across **7 Indian languages**: English, Hindi (हिन्दी), Marathi (मराठी), Punjabi (ਪੰਜਾਬੀ), Tamil (தமிழ்), Telugu (తెలుగు), and Bengali (বাংলা).
 
-The raw dataset is deliberately not checked in. Download it with:
+---
 
-```powershell
-python -m ml.download_data --url "<direct CSV download URL>"
+## 3. System Architecture & Tech Stack
+
+```
+                              CLIENT TIER (React 18 + Vite SPA)
+ ┌────────────────────────────────────────────────────────────────────────────────────────┐
+ │  • Fixed Command Header (h-16): Segmented Nav, Language Switcher, Dark Mode, Cart      │
+ │  • Split-Pane Control & Results Canvas: RecommendPage & PlantRecommender               │
+ │  • Typography Stack: Outfit (Headings) + IBM Plex Sans (Body) + IBM Plex Mono (Data)   │
+ │  • Mapping Engine: Leaflet.js with Esri Hybrid Satellite & CartoDB Tile Stack          │
+ └───────────────────────────────────────────┬────────────────────────────────────────────┘
+                                             │ HTTP REST / JSON
+                                             ▼
+                             BACKEND API TIER (FastAPI on Uvicorn)
+ ┌────────────────────────────────────────────────────────────────────────────────────────┐
+ │  app.py: REST Endpoints + Feature Routers + Production SPA Static File Serving         │
+ │  ├── /api/health           • System readiness & active season auto-detection           │
+ │  ├── /api/regions          • Clean hierarchy of 33 States and 652 Districts            │
+ │  ├── /api/geocode/*        • Forward & Reverse geocoding via Nominatim & cache         │
+ │  ├── /api/recommend        • Hybrid agro-climatic crop suitability scoring             │
+ │  ├── /api/gardening/*      • 45-variety matching, 4-stage lifecycles, garden logs      │
+ │  ├── /api/shop/*           • Catalog inventory, variant pricing, order placement       │
+ │  └── /api/agri-info/*      • Official CACP MSP, welfare schemes, Agmarknet, news       │
+ └────────────────────┬───────────────────────────────────────────────┬───────────────────┘
+                      │                                               │
+                      ▼                                               ▼
+           CORE DATA & ML SERVICES                         EMBEDDED PERSISTENCE
+ ┌──────────────────────────────────────────┐   ┌─────────────────────────────────────────┐
+ │ • core/data.py:                          │   │ • SQLite Databases:                     │
+ │   - Open-Meteo 44-day climate monitoring │   │   - garden_records.db (Pots & logs)     │
+ │   - ISRIC SoilGrids 2.0 WCS (pH/texture) │   │   - shop_orders.db (Customer orders)    │
+ │ • core/recommender.py:                   │   │ • Serialized Models (models/):          │
+ │   - LightGBM Yield Regressor (R²=0.8946) │   │   - yield_model.joblib                  │
+ │   - 4-Feature Climate RF (95.68% acc)    │   │   - climate_rf.joblib                   │
+ │   - District historical production digest│   │   - region_crops.json                   │
+ └──────────────────────────────────────────┘   └─────────────────────────────────────────┘
 ```
 
-The script also accepts `CROP_DATA_URL` and defaults to the public Kaggle dataset download endpoint; it extracts the expected CSV from Kaggle's ZIP response. If Kaggle requires authentication, set `KAGGLE_USERNAME` and `KAGGLE_KEY` in the environment. The expected CSV columns are `N,P,K,temperature,humidity,ph,rainfall,label`.
+### Exact Technology Stack
 
-Run `python -m ml.train` to stratify a holdout set, compare Random Forest with XGBoost, search four configurations per estimator with five-fold CV, calibrate the chosen model, and save both inference bundles under `ml/models/`. Training prints each variant/model and cross-validation fit progress, and limits each estimator to one CPU worker to avoid oversubscribing machines with many logical cores. Metrics, classification reports, confusion matrices, and feature ranges are written to `ml/reports/`. Run `python -m ml.evaluate` to evaluate the saved bundles.
+| Layer | Technologies & Libraries | Key Responsibilities |
+| :--- | :--- | :--- |
+| **Frontend UI** | React 18, Vite 6, TailwindCSS 3 | High-performance SPA with Swiss-Grid layout, CSS variables |
+| **Typography** | Outfit, IBM Plex Sans, IBM Plex Mono | Geometric display headers, readable UI, monospace tabular numerals |
+| **Mapping & GIS** | Leaflet 1.9, Esri World Imagery, OpenStreetMap | Satellite imagery, roads, labels, coordinate pinpointing |
+| **Icons & Style** | Lucide React | Minimalist monochrome iconography (zero emojis or AI slop) |
+| **Backend API** | FastAPI, Starlette, Pydantic v2 | High-throughput async REST endpoints and static file mounts |
+| **Server Engine** | Uvicorn ASGI Server | Production-grade async HTTP server on port 8000 |
+| **Machine Learning**| LightGBM, Scikit-Learn, Joblib, NumPy | Yield regression, agro-climatic classification, statistical digest |
+| **Databases** | SQLite 3 (Python built-in standard) | Zero-configuration persistence for garden tracking and store orders |
+| **Public Telemetry**| Open-Meteo, ISRIC SoilGrids 2.0, OSM Nominatim | Free live weather, soil physics, and geocoding (zero API keys) |
 
-The primary model uses pH, nitrogen, temperature, humidity, and rainfall. The dataset's nitrogen is not equivalent to SoilGrids total nitrogen: inference estimates an available-N-like proxy as `total N (g/kg) × bulk density (g/cm³) × 3,000 × 0.02` kg/ha for the top 30 cm. The 2% availability factor is a rough heuristic, not a soil-test result, and can be badly wrong by region or management. The UI flags this lower-quality proxy. The optional advanced model uses measured soil-test N, P, and K together with the same climate/pH fields; it should be preferred when all three lab measurements are available. Recommendation factors combine held-out permutation importance with each crop's training-set averages; they are descriptive model indicators, not causal explanations.
+---
 
-The public dataset has no organic carbon or texture labels, so those SoilGrids properties are shown in the dashboard but are not model inputs. It also does not contain location, cultivar, irrigation, season, or management variables. Probabilities are calibrated on a held-out source dataset, not locally validated agronomic probabilities. Treat every recommendation as a screening aid, not agronomic advice.
+## 4. Machine Learning & Environmental Pipelines
 
-## Data sources and conversions
+### Why Hybrid District-Season + Live Telemetry?
+Standard machine learning models trained solely on soil N-P-K and temperature datasets hallucinate impossible crops because they ignore **district-level historical agricultural reality** and **seasonal cultivation windows**. KrishiRakshak employs a 3-pillar scoring architecture:
 
-- **Soil:** ISRIC SoilGrids v2.0 is sampled at the polygon centroid and up to five interior grid points. If a point fails or has no usable values, the API tries [OpenLandMap's public point-query service](https://api.openlandmap.org/docs) for pH, organic carbon, and bulk density. The cited [pH](https://developers.google.com/earth-engine/datasets/catalog/OpenLandMap_SOL_SOL_PH-H2O_USDA-4C1A2A_M_v02), [organic carbon](https://developers.google.com/earth-engine/datasets/catalog/OpenLandMap_SOL_SOL_ORGANIC-CARBON_USDA-6A1C_M_v02), and [bulk density](https://developers.google.com/earth-engine/datasets/catalog/OpenLandMap_SOL_SOL_BULKDENS-FINEEARTH_USDA-4A1H_M_v02) layers are CC-BY-SA-4.0 modeled estimates at 250 m resolution from long-term layers (1950–2017), not current field measurements; the nearest nominal layers (0, 10, and 30 cm) are mapped to dashboard intervals (0–5, 5–15, and 15–30 cm). Their published values are converted as pH `/10`, organic carbon `×5` to g/kg, and bulk density `/100` to g/cm³. OpenLandMap does not supply the SoilGrids nitrogen, CEC, or texture properties here, so those remain blank if SoilGrids is unavailable. Successful point results are averaged by depth; failed points are omitted and returned as warnings. SoilGrids conversions are `phh2o` `/10` to pH; `nitrogen` `/100` to g/kg; `soc`, `clay`, `sand`, `silt`, and `cec` `/10` to g/kg, g/kg, g/kg, g/kg, and cmol(c)/kg respectively; `bdod` `/100` to g/cm³. These are source-specific scaled-integer conventions. Check upstream metadata if either service changes its schema.
-- **Climate:** Open-Meteo historical archive daily data for the polygon centroid, from the preceding 365 days. If Open-Meteo is unavailable or omits any required climate variable, the API falls back to NASA POWER's daily point API (`T2M`, `RH2M`, `PRECTOTCORR`, Agroclimatology community, UTC). Temperature is mean daily 2 m temperature in °C, annual rainfall is the sum of daily corrected precipitation in mm, and humidity is mean daily relative humidity at 2 m in percent. NASA's `-999` missing-value sentinel is excluded. Seasonal rainfall is grouped by meteorological season. Responses identify their data source and include a fallback warning.
-- **Irrigation guidance:** The farm dashboard maps each recommended crop to general crop-stage and water-management guidance, then adds a rainfall signal from the selected field centroid's preceding 365-day climate summary. It is not a location-specific irrigation calendar: the rainfall bands are simple screening thresholds, and guidance does not model forecast rainfall, soil moisture, irrigation infrastructure, crop variety, or exact field soil water-holding capacity. Check the field, crop stage, current forecast, and local agricultural advice before irrigating; the interface deliberately avoids prescribing exact water volumes or intervals.
-- **Indian place search:** Mapbox geocoding suggestions and result selection are restricted to India (`country=in`), biased toward the India map center, and include city, district, state, locality, address, and point-of-interest result types.
-- **Map styles:** The map style control cycles through streets, terrain, and satellite views. Terrain uses Mapbox's outdoors style with Mapbox Terrain-DEM hillshade/elevation enabled.
-- **Languages:** Use the header language menu to switch the interface between English, Hindi, Bengali, Telugu, Marathi, Tamil, Kannada, Malayalam, Gujarati, and Punjabi. Your choice is saved in this browser. Live API warnings, model feature names, and crop names remain in the language supplied by their data source.
-- **Schemes and MSP:** The header's “Schemes & MSP” page provides brief summaries and official portal links for seven central agriculture schemes, plus a searchable MSP table with Kharif and Rabi 2026–27 prices in ₹/quintal. MSP entries are a season-labeled snapshot, not live mandi prices; verify current rates, procurement availability, eligibility, and application windows with the linked government portals and local authorities before making decisions. Update the table in `frontend/src/components/SchemesPage.tsx` when new Cabinet MSP announcements are issued.
-- **News:** The “News” page shows recent agriculture, India, business, and world headlines from The Hindu and Economic Times RSS feeds. The Google Translate public endpoint machine-translates headline text from English into the selected Indian interface language; original headlines are retained below translated ones, and full articles open at their publisher. Verify important details in the original article because translations may be inaccurate. Search and refresh headlines in the page; the API caches feeds for ten minutes and translations for twelve hours, and shows available headlines with a warning if a feed or translation request is down. Full article text is not copied into this site.
-- **Caching/retries:** Soil and climate responses use an in-memory TTL cache keyed by rounded coordinates (soil also includes sampling settings). Transient network errors, timeouts, and HTTP 429/5xx responses receive bounded exponential retries. Partial upstream data is preserved with warnings.
+1. **Pillar 1: District Cultivation History (60% Weight):**
+   - Filters candidate crops by historical cultivation records in that specific `(State, District, Season)`.
+   - Uses a precomputed statistical digest (`models/region_crops.json`) derived from 246,000+ government district harvest records.
+2. **Pillar 2: Live Weather & Soil Physics (30% Weight):**
+   - Fetches live 44-day temperature, rainfall, and root-zone moisture from **Open-Meteo**.
+   - Queries **ISRIC SoilGrids 2.0 WCS** for topsoil pH and USDA texture classification.
+   - Evaluates crop agronomic boundaries (optimal pH, temperature windows, and water tolerance).
+   - Applies severe water-stress penalties to thirsty crops (Rice, Sugarcane) under rainfed conditions when rainfall $< 120\text{ mm}$.
+3. **Pillar 3: Climate Random Forest Probability (10% Weight):**
+   - Blends probability predictions from a 4-feature Random Forest classifier (`models/climate_rf.joblib`) trained on environmental ranges.
 
-## API
+### ML Model Benchmarks
+- **LightGBM Yield Regressor:** Trained on 229,000+ cleaned observations. Metric: **$R^2 = 0.8946$**, **$\text{MAE} = 9.4081\text{ t/ha}$**.
+- **Climate Random Forest Classifier:** 4-feature classifier (`temperature`, `humidity`, `ph`, `rainfall`). Metric: **$95.68\%$ validation accuracy**.
 
-- `GET /api/health` — API and model-artifact status.
-- `GET /api/news?category=agriculture` — recent publisher headlines for `all`, `agriculture`, `india`, `business`, or `world`; `refresh=true` bypasses the ten-minute cache. Feed failures are included as warnings when other headlines remain available.
-- `POST /api/news/translate` — translates up to 100 English headlines into a supported Indian language (`hi`, `bn`, `te`, `mr`, `ta`, `kn`, `ml`, `gu`, or `pa`); failed batches return original headlines with a warning.
-- `POST /api/soil` — a GeoJSON `Polygon`; returns depth averages, units, sample count, and warnings.
-- `POST /api/climate` — a GeoJSON `Polygon`; returns annual and seasonal summaries for its centroid.
-- `POST /api/recommend` — `{"polygon": <GeoJSON Polygon>, "soil_test": {"n": 70, "p": 40, "k": 50, "ph": 6.5}}`; `soil_test` is optional, all three non-negative kg/ha N-P-K measurements are required together, and measured pH is optional (but required if SoilGrids pH is unavailable). Manual measured values allow the advanced model to run when SoilGrids is temporarily offline. Returns five ranked crops (or fewer if the source dataset has fewer labels), calibrated probabilities, used feature values, per-crop influential factors, model variant, and data-quality/range warnings.
+---
 
-Polygon coordinates are longitude/latitude pairs in WGS84. API input validation rejects malformed or out-of-range geometries. Model range checks are warnings rather than hard failures so users can see when extrapolation is happening.
+## 5. Complete File-by-File Code Map
 
-If SoilGrids is temporarily returning errors, OpenLandMap may still provide modeled pH, organic carbon, and bulk density. The API leaves unavailable values null; only the dashboard preview displays the clearly labeled simulated values described above. Climate data can still appear, and entering measured N-P-K plus pH in the dashboard enables model recommendations without SoilGrids.
+### Backend & Core Services
 
-When a selected field has no soil measurements from either provider, the dashboard displays clearly labeled **simulated demo values** so the UI can be previewed. These example values are not field data and are never sent to the recommendation API; recommendations continue to use backend results and measured soil-test inputs only.
+| File Path | Description & Implemented Logic |
+| :--- | :--- |
+| `app.py` | FastAPI application root; registers REST endpoints, includes feature routers, and serves the compiled React SPA. |
+| `train.py` | Self-contained ML pipeline; cleans raw district harvest data, trains LightGBM and Random Forest models, and serializes artifacts. |
+| `pytest.ini` | Test configuration ensuring root `.` is in `pythonpath` for direct test discovery. |
+| `core/__init__.py` | Package initialization exporting data and recommender interfaces. |
+| `core/data.py` | Live environmental client querying Open-Meteo (weather), ISRIC SoilGrids (soil), and Nominatim (geocoding) with TTL caches. |
+| `core/recommender.py` | Multi-pillar scoring service ranking crops by historical yield, live soil/weather match, and water availability. |
+| `backend/__init__.py` | Backend package definition. |
+| `backend/features/gardening/router.py` | REST router for home gardening: variety listings, recommendation, lifecycle timelines, and garden logs. |
+| `backend/features/gardening/recommender.py` | Recommendation algorithm scoring 45 Indian varieties by container size, space type, sunlight, and skill level. |
+| `backend/features/gardening/lifecycle.py` | Timetable provider delivering 4 developmental stages, ICAR organic remedies, and companion plants. |
+| `backend/features/gardening/tracker.py` | SQLite state manager (`garden_records.db`) tracking potted plants, growth progress, and care logs. |
+| `backend/features/gardening/data/plants_india_45.json` | Dataset of 45 Indian container varieties with botanical metadata, sunlight requirements, and days to harvest. |
+| `backend/features/shop/router.py` | REST router for agri-marketplace: product listing, category filtering, and order creation. |
+| `backend/features/shop/data/products.json` | Curated product catalog containing tools, bio-fertilizers, seeds, grow bags, and drip kits. |
+| `backend/features/agri_info/router.py` | REST router for agricultural intelligence: CACP MSP data, welfare schemes, Agmarknet mandi prices, and news RSS. |
+| `backend/features/agri_info/data/msp.json` | Official CACP MSP dataset for 2024-25 including crop varieties, production costs, and returns over cost. |
+| `backend/features/agri_info/data/schemes.json` | Comprehensive registry of government farmer welfare initiatives with benefits, eligibility, and portal URLs. |
+| `backend/features/chat/tools.py` | Real-time domain tools querying MSP (`msp.json`), schemes (`schemes.json`), urban plants (`plants_india_45.json`), products (`products.json`), and live APMC mandi rates (`core/data.py`). |
+| `backend/features/chat/service.py` | Assistant orchestrator integrating Google Gemini tool-calling, strict 1-sentence refusal guardrails, Indian language mirroring, and local keyword heuristic fallback. |
+| `backend/features/chat/router.py` | REST endpoint (`POST /api/chat`) accepting message history, context, and language, returning grounded responses with in-app route navigation links. |
+| `tests/test_smoke.py` | Automated test suite verifying health, geocoding, ML advisory, gardening, shop, and scheme endpoints. |
+| `tests/test_chat.py` | Unit test suite verifying chat lookup tools, refusal guardrails, keyword fallbacks, and the `/api/chat` router. |
 
-## Development checks
+### Frontend Application (`frontend/`)
 
-From the project root, run `pytest backend/tests` for API/service tests and `cd frontend; npm run build` for a frontend type-check and production build. `GET /api/health` reports whether model artifacts are ready.
+| File Path | Description & Implemented Logic |
+| :--- | :--- |
+| `frontend/index.html` | HTML template loading Google Fonts (Outfit, IBM Plex Sans, IBM Plex Mono) and inline anti-flash theme script. |
+| `frontend/vite.config.js` | Vite bundler configuration setting up dev server and `/api` backend proxy to port 8000. |
+| `frontend/tailwind.config.js` | Tailwind design system configuration mapping CSS variables, typography tokens, and dark mode class strategy. |
+| `frontend/src/index.css` | Global stylesheet defining CSS variable tokens for Light/Dark modes, Leaflet controls, and scrollbars. |
+| `frontend/src/main.jsx` | React DOM root wrapping the app in ThemeProvider, LanguageProvider, CartProvider, and BrowserRouter. |
+| `frontend/src/App.jsx` | Client router configuring paths (`/`, `/recommend`, `/gardening`, `/shop`, `/schemes`, `/news`) inside `AppShell`. |
+| `frontend/src/components/layout/AppShell.jsx` | Top command header (`h-16`) layout with segmented navigation, language selector, dark mode toggle, and cart drawer. |
+| `frontend/src/context/ThemeContext.jsx` | Theme state provider managing light/dark mode toggling, `localStorage` persistence, and DOM class synchronization. |
+| `frontend/src/context/LanguageContext.jsx` | Internationalization context providing real-time language switching across 7 Indian regional languages. |
+| `frontend/src/context/CartContext.jsx` | Shared shopping cart context managing product items, quantities, subtotal calculation, and drawer visibility. |
+| `frontend/src/i18n/translations.js` | Localized translation dictionaries for English, Hindi, Marathi, Punjabi, Tamil, Telugu, and Bengali. |
+| `frontend/src/services/api.js` | Centralized API client encapsulating all backend endpoints with graceful fallbacks. |
+| `frontend/src/pages/LandingPage.jsx` | Strictly single-screen (`h-screen overflow-hidden`) hero landing page with bold left typography and farm photography. |
+| `frontend/src/features/crop-recommend/RecommendPage.jsx` | Split-pane page coordinator coupling sticky left parameter panel with scrollable right results canvas. |
+| `frontend/src/features/crop-recommend/RegionPicker.jsx` | Interactive Leaflet component with Esri Hybrid Satellite imagery, OSM Nominatim autocomplete, and season selectors. |
+| `frontend/src/features/crop-recommend/CropResults.jsx` | Results view presenting live microclimate telemetry and ranked crop suitability cards with MSP badges. |
+| `frontend/src/features/gardening/GardeningPage.jsx` | Residential gardening hub organizing Recommender, Lifecycle Guide, and My Garden into segmented views. |
+| `frontend/src/features/gardening/PlantRecommender.jsx` | Split-pane urban gardening tool filtering 45 Indian varieties by space, sunlight, category, and skill level. |
+| `frontend/src/features/gardening/LifecycleGuide.jsx` | Growth timetable component displaying 4 developmental stages, organic feeding intervals, and ICAR pest remedies. |
+| `frontend/src/features/gardening/MyGarden.jsx` | Interactive dashboard displaying tracked pots, stage progress bars, harvest countdowns, and quick logging buttons. |
+| `frontend/src/features/shop/ShopPage.jsx` | Agronomic marketplace catalog with audience filters, category pills, search bar, and cart triggers. |
+| `frontend/src/features/shop/ProductCard.jsx` | Supply product card featuring image frame, multi-pack variant selector, price/MRP comparison, and add-to-cart action. |
+| `frontend/src/features/shop/CartDrawer.jsx` | Slide-over checkout drawer managing item quantities, free shipping progress, delivery address, and COD order placement. |
+| `frontend/src/features/agri-info/SchemesPage.jsx` | Policy portal presenting a data-dense MSP floor price comparison table (2024-25) and searchable welfare scheme cards. |
+| `frontend/src/features/agri-info/NewsPage.jsx` | Aggregated agricultural bulletin feed displaying verified PIB and ICAR policy advisories with external links. |
+| `frontend/src/features/chat/ChatWidget.jsx` | Floating assistant modal launcher with forest green & lime accent, starter chips, interactive in-app route pills, and dark mode compliance. |
+
+---
+
+## 6. Environment Variables & Setup Guide
+
+### Environment Variables (`.env`)
+Create a `.env` file in the project root if you wish to configure external API keys (all core features run 100% free without keys):
+
+```env
+# Optional: Google Gemini API key for Assistant Chatbot (Google AI Studio free tier)
+GEMINI_API_KEY=""
+GEMINI_MODEL="gemini-2.5-flash"
+
+# Optional: Government Agmarknet live mandi prices API key (falls back to cached sample if omitted)
+DATA_GOV_API_KEY=""
+
+# Optional: Frontend API base URL (defaults to same-origin /api)
+VITE_API_BASE_URL=""
+```
+
+### Local Setup & Execution Steps
+
+#### 1. Python Backend Setup
+```bash
+# Clone the repository
+git clone https://github.com/your-username/KrishiRakshak.git
+cd KrishiRakshak
+
+# Install backend dependencies
+pip install -r requirements.txt
+```
+
+#### 2. Model Training (Optional, Pre-trained models included)
+```bash
+# Re-train LightGBM regressor and Climate RF classifier
+python train.py
+```
+
+#### 3. Frontend Compilation
+```bash
+# Navigate to frontend and build the production React bundle
+cd frontend
+npm install
+npm run build
+cd ..
+```
+
+#### 4. Launch Application Server
+Start the unified application from the root directory:
+```bash
+# Start FastAPI server on port 8000
+python -m uvicorn app:app --host 127.0.0.1 --port 8000
+```
+Open your browser at **[http://127.0.0.1:8000](http://127.0.0.1:8000)**.
+
+#### 5. Run Automated Verification Tests
+```bash
+# Run backend test suite
+pytest
+```
+*Expected result: 14 passed tests in ~10 seconds.*
+
+---

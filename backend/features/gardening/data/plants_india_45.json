@@ -1,0 +1,3567 @@
+[
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "hindi_name": "Tamatar",
+    "botanical_name": "Solanum lycopersicum",
+    "category": "vegetable",
+    "seasons": [
+      "kharif",
+      "rabi"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 16,
+    "temp_max_c": 32,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.0,
+    "days_to_harvest": 75,
+    "growing_medium": "40% Garden soil, 40% Vermicompost, 20% Cocopeat + 1 tsp neem cake",
+    "companion_plants": [
+      "Marigold",
+      "Basil"
+    ],
+    "common_pests": [
+      "Aphids",
+      "Fruit borer",
+      "Whitefly"
+    ],
+    "organic_remedies": [
+      "Neem oil spray (5ml/L + mild liquid soap)",
+      "Wood ash dusting"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Germination & Nursery",
+        "days_range": [
+          1,
+          12
+        ],
+        "care_instructions": "Sow seeds 0.5 cm deep in seedling tray. Keep soil moist and in bright shade until sprouts appear.",
+        "fertilizer_schedule": "None needed during germination.",
+        "watering_frequency": "Light misting once daily."
+      },
+      {
+        "stage_name": "Transplantation & Vegetative",
+        "days_range": [
+          13,
+          35
+        ],
+        "care_instructions": "Transplant 4-leaf sapling to 12-inch pot. Stake with bamboo stick for support.",
+        "fertilizer_schedule": "Handful of vermicompost + 1 tbsp bone meal every 14 days.",
+        "watering_frequency": "Deep watering every 2 days when top inch dries."
+      },
+      {
+        "stage_name": "Flowering & Fruit Setting",
+        "days_range": [
+          36,
+          60
+        ],
+        "care_instructions": "Pinch off suckers between main stem and branches. Gently tap flowers for pollination.",
+        "fertilizer_schedule": "Wood ash (potash source) or fermented mustard cake tea every 10 days.",
+        "watering_frequency": "Maintain consistent moisture; avoid overwatering to prevent blossom end rot."
+      },
+      {
+        "stage_name": "Ripening & Harvesting",
+        "days_range": [
+          61,
+          85
+        ],
+        "care_instructions": "Harvest when fruits turn firm red. Prune yellow lower leaves to improve airflow.",
+        "fertilizer_schedule": "Light vermicompost top dressing every 20 days.",
+        "watering_frequency": "Water moderately early morning."
+      }
+    ]
+  },
+  {
+    "id": "green_chilli",
+    "name": "Green Chilli",
+    "hindi_name": "Hari Mirch",
+    "botanical_name": "Capsicum annuum",
+    "category": "vegetable",
+    "seasons": [
+      "kharif",
+      "zaid",
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard",
+      "window_sill"
+    ],
+    "container_size_inches": 10,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 18,
+    "temp_max_c": 36,
+    "soil_ph_min": 6.2,
+    "soil_ph_max": 7.2,
+    "days_to_harvest": 65,
+    "growing_medium": "50% Potting soil, 30% Cow dung manure, 20% Sand or Cocopeat",
+    "companion_plants": [
+      "Marigold",
+      "Onion"
+    ],
+    "common_pests": [
+      "Thrips",
+      "Mites",
+      "Leaf curl virus"
+    ],
+    "organic_remedies": [
+      "Sour buttermilk spray (diluted 1:10) for curl",
+      "Neem oil 5ml/L"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Seed Sowing & Sprouting",
+        "days_range": [
+          1,
+          14
+        ],
+        "care_instructions": "Sow shallowly in seed bed. Maintain warm ambient temperature (24-30C).",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Sprinkle water gently when surface looks dry."
+      },
+      {
+        "stage_name": "Vegetative Branching",
+        "days_range": [
+          15,
+          38
+        ],
+        "care_instructions": "Pinch the main stem tip at 20 cm height to encourage bushy side branches.",
+        "fertilizer_schedule": "Top-dress with composted cow manure or vermicompost every 15 days.",
+        "watering_frequency": "Every 2 days in summer, 3 days in cooler months."
+      },
+      {
+        "stage_name": "Budding & Pod Setting",
+        "days_range": [
+          39,
+          58
+        ],
+        "care_instructions": "Protect from heavy rain to prevent flower drop. Ensure 6+ hours direct sun.",
+        "fertilizer_schedule": "Banana peel liquid fertilizer (rich in potassium) every 10 days.",
+        "watering_frequency": "Water when top 2 inches dry out."
+      },
+      {
+        "stage_name": "Fruiting & Continuous Plucking",
+        "days_range": [
+          59,
+          90
+        ],
+        "care_instructions": "Harvest chillies when green and crisp using scissors. Plant produces for 1-2 years.",
+        "fertilizer_schedule": "Monthly organic compost replenishment.",
+        "watering_frequency": "Regular moderate watering."
+      }
+    ]
+  },
+  {
+    "id": "brinjal",
+    "name": "Brinjal (Eggplant)",
+    "hindi_name": "Baingan",
+    "botanical_name": "Solanum melongena",
+    "category": "vegetable",
+    "seasons": [
+      "kharif",
+      "zaid",
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 14,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 20,
+    "temp_max_c": 35,
+    "soil_ph_min": 5.8,
+    "soil_ph_max": 6.8,
+    "days_to_harvest": 70,
+    "growing_medium": "40% Red garden soil, 40% Vermicompost, 20% Cocopeat + neem powder",
+    "companion_plants": [
+      "Marigold",
+      "French Beans"
+    ],
+    "common_pests": [
+      "Shoot and fruit borer",
+      "Mealybug",
+      "Flea beetle"
+    ],
+    "organic_remedies": [
+      "Neem cake in soil",
+      "Clip and burn infested shoot tips",
+      "Horticultural soap spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Nursery Germination",
+        "days_range": [
+          1,
+          14
+        ],
+        "care_instructions": "Warm germination in seed starter. Keep shaded until green leaves expand.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Light misting daily."
+      },
+      {
+        "stage_name": "Sapling Establishment",
+        "days_range": [
+          15,
+          35
+        ],
+        "care_instructions": "Repot into 14-inch container. Stake early to prevent lodging.",
+        "fertilizer_schedule": "Vermicompost 100g every 14 days.",
+        "watering_frequency": "Water every 2 days."
+      },
+      {
+        "stage_name": "Purple Flowering & Setting",
+        "days_range": [
+          36,
+          55
+        ],
+        "care_instructions": "Ensure warm sunlight. Inspect shoot tips for wilting borer damage.",
+        "fertilizer_schedule": "Mustard cake liquid manure once every 12 days.",
+        "watering_frequency": "Deep morning watering."
+      },
+      {
+        "stage_name": "Glossy Fruit Harvest",
+        "days_range": [
+          56,
+          85
+        ],
+        "care_instructions": "Harvest brinjals while skin is glossy and firm before seeds harden.",
+        "fertilizer_schedule": "Monthly compost boost.",
+        "watering_frequency": "Every 2 days."
+      }
+    ]
+  },
+  {
+    "id": "okra",
+    "name": "Okra (Ladyfinger)",
+    "hindi_name": "Bhindi",
+    "botanical_name": "Abelmoschus esculentus",
+    "category": "vegetable",
+    "seasons": [
+      "kharif",
+      "zaid"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 22,
+    "temp_max_c": 38,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 50,
+    "growing_medium": "50% Soil, 30% Compost, 20% Sand/Cocopeat",
+    "companion_plants": [
+      "Chilli",
+      "Coriander"
+    ],
+    "common_pests": [
+      "Yellow vein mosaic virus",
+      "Whiteflies",
+      "Aphids"
+    ],
+    "organic_remedies": [
+      "Sticky yellow traps",
+      "Neem oil 5ml/L weekly spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Direct Sowing & Sprout",
+        "days_range": [
+          1,
+          8
+        ],
+        "care_instructions": "Soak seeds in lukewarm water for 12 hours. Sow directly 1 inch deep (does not like transplanting).",
+        "fertilizer_schedule": "Well-rotted manure mixed in pot basal mix.",
+        "watering_frequency": "Keep soil moist until seedlings emerge."
+      },
+      {
+        "stage_name": "Rapid Vegetative Upright Growth",
+        "days_range": [
+          9,
+          28
+        ],
+        "care_instructions": "Thin to 1-2 robust plants per pot. Provide 6+ hours hot direct sun.",
+        "fertilizer_schedule": "Vermicompost top dressing every 12 days.",
+        "watering_frequency": "Deep watering every other day."
+      },
+      {
+        "stage_name": "Yellow Bloom & Pod Emergence",
+        "days_range": [
+          29,
+          45
+        ],
+        "care_instructions": "Beautiful hibiscus-like flowers open in morning and self-pollinate.",
+        "fertilizer_schedule": "Liquid seaweed or wood ash water every 10 days.",
+        "watering_frequency": "Regular watering to keep pods tender."
+      },
+      {
+        "stage_name": "Daily Pod Picking",
+        "days_range": [
+          46,
+          75
+        ],
+        "care_instructions": "Snip young tender pods every 2 days. Frequent harvest stimulates more pods.",
+        "fertilizer_schedule": "Bi-weekly compost tea.",
+        "watering_frequency": "Every 2 days."
+      }
+    ]
+  },
+  {
+    "id": "spinach",
+    "name": "Spinach",
+    "hindi_name": "Palak",
+    "botanical_name": "Spinacia oleracea",
+    "category": "vegetable",
+    "seasons": [
+      "rabi",
+      "kharif"
+    ],
+    "sunlight_requirement": "partial_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard",
+      "window_sill"
+    ],
+    "container_size_inches": 8,
+    "water_need": "high",
+    "difficulty": "easy",
+    "temp_min_c": 12,
+    "temp_max_c": 28,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.0,
+    "days_to_harvest": 35,
+    "growing_medium": "Wide shallow tray: 50% Soil, 50% Vermicompost",
+    "companion_plants": [
+      "Strawberry",
+      "Radish"
+    ],
+    "common_pests": [
+      "Leaf miner",
+      "Caterpillar"
+    ],
+    "organic_remedies": [
+      "Crushed neem leaf spray",
+      "Hand-picking visible worms"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Broadcasting Seeds",
+        "days_range": [
+          1,
+          7
+        ],
+        "care_instructions": "Broadcast seeds evenly across a wide shallow tray (6-8 inches deep). Lightly cover with 0.5 cm compost.",
+        "fertilizer_schedule": "High organic matter in potting base.",
+        "watering_frequency": "Gentle daily spray."
+      },
+      {
+        "stage_name": "Leafy Rosette Growth",
+        "days_range": [
+          8,
+          22
+        ],
+        "care_instructions": "Keep in partial sun (3-4 hours). Avoid intense afternoon scorching.",
+        "fertilizer_schedule": "Liquid vermiwash or nitrogen compost tea once weekly.",
+        "watering_frequency": "Keep consistently damp but not waterlogged."
+      },
+      {
+        "stage_name": "First Cut-and-Come-Again Harvest",
+        "days_range": [
+          23,
+          35
+        ],
+        "care_instructions": "Cut outer lush leaves 1 inch above soil, leaving center to regrow.",
+        "fertilizer_schedule": "Feed with vermicompost immediately after cutting.",
+        "watering_frequency": "Water after every harvest."
+      },
+      {
+        "stage_name": "Secondary Yields",
+        "days_range": [
+          36,
+          60
+        ],
+        "care_instructions": "Provides 3-4 harvests before bolting in hot weather.",
+        "fertilizer_schedule": "Weekly light liquid organic feed.",
+        "watering_frequency": "Daily light watering."
+      }
+    ]
+  },
+  {
+    "id": "fenugreek",
+    "name": "Fenugreek Leaves",
+    "hindi_name": "Methi",
+    "botanical_name": "Trigonella foenum-graecum",
+    "category": "vegetable",
+    "seasons": [
+      "rabi"
+    ],
+    "sunlight_requirement": "partial_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard",
+      "window_sill"
+    ],
+    "container_size_inches": 6,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 10,
+    "temp_max_c": 26,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.0,
+    "days_to_harvest": 25,
+    "growing_medium": "40% Garden soil, 40% Vermicompost, 20% Cocopeat in shallow tray",
+    "companion_plants": [
+      "Carrot",
+      "Cabbage"
+    ],
+    "common_pests": [
+      "Aphids",
+      "Powdery mildew"
+    ],
+    "organic_remedies": [
+      "Milk-water spray (1:9) for mildew",
+      "Neem spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Seed Sowing & Rapid Sprouting",
+        "days_range": [
+          1,
+          5
+        ],
+        "care_instructions": "Soak kitchen methi seeds overnight. Scatter in shallow crate and cover thinly with soil.",
+        "fertilizer_schedule": "Rich compost base.",
+        "watering_frequency": "Moisten twice daily with spray bottle."
+      },
+      {
+        "stage_name": "Vegetative Foliage Flush",
+        "days_range": [
+          6,
+          18
+        ],
+        "care_instructions": "Place in 3-4 hours gentle sun. Fixes atmospheric nitrogen naturally.",
+        "fertilizer_schedule": "Not needed for short 25-day cycle.",
+        "watering_frequency": "Water when top layer dries."
+      },
+      {
+        "stage_name": "Microgreen & Baby Leaf Harvest",
+        "days_range": [
+          19,
+          30
+        ],
+        "care_instructions": "Snip crisp aromatic leaves with kitchen shears.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Daily light watering."
+      },
+      {
+        "stage_name": "Regrowth or Resow",
+        "days_range": [
+          31,
+          45
+        ],
+        "care_instructions": "Take a 2nd cut or pull roots and resow for fresh aromatic flush.",
+        "fertilizer_schedule": "Light compost sprinkle.",
+        "watering_frequency": "Keep moist."
+      }
+    ]
+  },
+  {
+    "id": "coriander_leaf",
+    "name": "Vegetable Coriander",
+    "hindi_name": "Hara Dhania",
+    "botanical_name": "Coriandrum sativum",
+    "category": "vegetable",
+    "seasons": [
+      "rabi",
+      "kharif"
+    ],
+    "sunlight_requirement": "partial_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard",
+      "window_sill"
+    ],
+    "container_size_inches": 8,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 12,
+    "temp_max_c": 28,
+    "soil_ph_min": 6.2,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 35,
+    "growing_medium": "50% Cocopeat, 50% Vermicompost in wide tray",
+    "companion_plants": [
+      "Tomato",
+      "Spinach"
+    ],
+    "common_pests": [
+      "Aphids"
+    ],
+    "organic_remedies": [
+      "Water pressure spray",
+      "Neem oil 3ml/L"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Seed Splitting & Sowing",
+        "days_range": [
+          1,
+          9
+        ],
+        "care_instructions": "Gently crush whole coriander seeds into halves with rolling pin. Soak for 8 hrs before sowing.",
+        "fertilizer_schedule": "Organic rich potting mix.",
+        "watering_frequency": "Mist gently daily."
+      },
+      {
+        "stage_name": "Feather Leaf Emergence",
+        "days_range": [
+          10,
+          25
+        ],
+        "care_instructions": "Keep in cool morning sun. Protect from scorching mid-day heat which causes early bolting.",
+        "fertilizer_schedule": "Dilute vermiwash spray every 10 days.",
+        "watering_frequency": "Water when soil surface turns dry."
+      },
+      {
+        "stage_name": "Main Leaf Plucking",
+        "days_range": [
+          26,
+          45
+        ],
+        "care_instructions": "Harvest outer tender leaves as needed for cooking.",
+        "fertilizer_schedule": "Occasional liquid seaweed feed.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Flowering / Seed Formation",
+        "days_range": [
+          46,
+          65
+        ],
+        "care_instructions": "Allow late flowers to set fresh green coriander seeds if desired.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Reduce watering."
+      }
+    ]
+  },
+  {
+    "id": "radish",
+    "name": "Radish",
+    "hindi_name": "Mooli",
+    "botanical_name": "Raphanus sativus",
+    "category": "vegetable",
+    "seasons": [
+      "rabi"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 10,
+    "temp_max_c": 25,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.0,
+    "days_to_harvest": 40,
+    "growing_medium": "60% Loose sandy loam soil, 30% Vermicompost, 10% Sand (rock-free)",
+    "companion_plants": [
+      "Spinach",
+      "Lettuce"
+    ],
+    "common_pests": [
+      "Flea beetle",
+      "Aphids"
+    ],
+    "organic_remedies": [
+      "Neem leaf extract",
+      "Wood ash around base"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Direct Sowing & Cotyledons",
+        "days_range": [
+          1,
+          7
+        ],
+        "care_instructions": "Sow seeds 1 cm deep in deep pots (at least 12 inches depth for taproot).",
+        "fertilizer_schedule": "Well incorporated compost; avoid excess nitrogen to prevent leafy foliage without roots.",
+        "watering_frequency": "Keep evenly moist."
+      },
+      {
+        "stage_name": "Foliage & Root Swelling",
+        "days_range": [
+          8,
+          25
+        ],
+        "care_instructions": "Thin seedlings to 3 inches apart. Ensure soil is soft and free of stones.",
+        "fertilizer_schedule": "Light wood ash dusting (potassium builds crispy roots).",
+        "watering_frequency": "Water consistently; irregular watering leads to cracked, pungent roots."
+      },
+      {
+        "stage_name": "Crown Emergence & Maturation",
+        "days_range": [
+          26,
+          40
+        ],
+        "care_instructions": "White root shoulders become visible above soil line.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Moderate every 2 days."
+      },
+      {
+        "stage_name": "Root Harvest",
+        "days_range": [
+          41,
+          55
+        ],
+        "care_instructions": "Pull roots gently when 1-1.5 inches thick before they turn fibrous.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Water 2 hours before pulling for easy harvest."
+      }
+    ]
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot (Pusa Kesar)",
+    "hindi_name": "Gajar",
+    "botanical_name": "Daucus carota",
+    "category": "vegetable",
+    "seasons": [
+      "rabi"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 14,
+    "water_need": "medium",
+    "difficulty": "moderate",
+    "temp_min_c": 12,
+    "temp_max_c": 24,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 6.8,
+    "days_to_harvest": 80,
+    "growing_medium": "50% Fine sand/cocopeat, 30% Loam, 20% Sifted compost (no lumps)",
+    "companion_plants": [
+      "Fenugreek",
+      "Rosemary"
+    ],
+    "common_pests": [
+      "Carrot rust fly"
+    ],
+    "organic_remedies": [
+      "Companion planting with strong herbs",
+      "Neem spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Slow Germination",
+        "days_range": [
+          1,
+          14
+        ],
+        "care_instructions": "Tiny seeds take 10-14 days to sprout. Keep top layer moist using burlap cloth covering.",
+        "fertilizer_schedule": "Basal compost only.",
+        "watering_frequency": "Gentle daily misting."
+      },
+      {
+        "stage_name": "Fern-like Foliage & Thinning",
+        "days_range": [
+          15,
+          38
+        ],
+        "care_instructions": "Thin seedlings ruthlessly to 5 cm spacing to give room for straight roots.",
+        "fertilizer_schedule": "Bone meal or rock phosphate powder once.",
+        "watering_frequency": "Water deeply twice a week."
+      },
+      {
+        "stage_name": "Root Lengthening & Sugar Storing",
+        "days_range": [
+          39,
+          65
+        ],
+        "care_instructions": "Mound soil over carrot shoulders to prevent greening from sun exposure.",
+        "fertilizer_schedule": "Wood ash liquid tea every 14 days.",
+        "watering_frequency": "Consistent moisture."
+      },
+      {
+        "stage_name": "Crisp Sweet Harvest",
+        "days_range": [
+          66,
+          90
+        ],
+        "care_instructions": "Loosen surrounding soil with hand trowel and pull roots.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Light watering."
+      }
+    ]
+  },
+  {
+    "id": "bitter_gourd",
+    "name": "Bitter Gourd",
+    "hindi_name": "Karela",
+    "botanical_name": "Momordica charantia",
+    "category": "vegetable",
+    "seasons": [
+      "kharif",
+      "zaid"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 16,
+    "water_need": "medium",
+    "difficulty": "moderate",
+    "temp_min_c": 20,
+    "temp_max_c": 36,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.0,
+    "days_to_harvest": 60,
+    "growing_medium": "40% Garden soil, 40% Cow dung compost, 20% Sand + trellis",
+    "companion_plants": [
+      "Marigold",
+      "Corn"
+    ],
+    "common_pests": [
+      "Fruit fly",
+      "Powdery mildew"
+    ],
+    "organic_remedies": [
+      "Pheromone fly traps",
+      "Neem oil spray",
+      "Buttermilk spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Hard Seed Sowing",
+        "days_range": [
+          1,
+          10
+        ],
+        "care_instructions": "Nick hard seed coat gently and soak in water for 12 hours. Sow 1 inch deep in 16-inch pot.",
+        "fertilizer_schedule": "Rich manure mix.",
+        "watering_frequency": "Keep warm and moist."
+      },
+      {
+        "stage_name": "Vigorous Trellis Climbing",
+        "days_range": [
+          11,
+          32
+        ],
+        "care_instructions": "Provide vertical trellis or net. Guide tendrils up the support.",
+        "fertilizer_schedule": "Vermicompost 200g every 12 days.",
+        "watering_frequency": "Deep watering every 2 days."
+      },
+      {
+        "stage_name": "Yellow Bloom & Hand Pollination",
+        "days_range": [
+          33,
+          50
+        ],
+        "care_instructions": "Separate male and female flowers. Hand pollinate in morning using small paintbrush if bees are scarce.",
+        "fertilizer_schedule": "Mustard cake liquid fertilizer every 10 days.",
+        "watering_frequency": "Regular watering to prevent blossom drop."
+      },
+      {
+        "stage_name": "Prickly Fruit Harvest",
+        "days_range": [
+          51,
+          80
+        ],
+        "care_instructions": "Pick bitter gourds when dark green and bumpy before they turn orange/yellow.",
+        "fertilizer_schedule": "Monthly compost refresh.",
+        "watering_frequency": "Every 2 days."
+      }
+    ]
+  },
+  {
+    "id": "bottle_gourd",
+    "name": "Bottle Gourd",
+    "hindi_name": "Lauki",
+    "botanical_name": "Lagenaria siceraria",
+    "category": "vegetable",
+    "seasons": [
+      "kharif",
+      "zaid"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 18,
+    "water_need": "high",
+    "difficulty": "easy",
+    "temp_min_c": 22,
+    "temp_max_c": 38,
+    "soil_ph_min": 6.2,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 65,
+    "growing_medium": "50% Soil, 40% Decomposed cow dung manure, 10% Sand in large grow bag",
+    "companion_plants": [
+      "Radish",
+      "Marigold"
+    ],
+    "common_pests": [
+      "Red pumpkin beetle",
+      "Downy mildew"
+    ],
+    "organic_remedies": [
+      "Wood ash dusting on young leaves",
+      "Neem oil spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Seedling Sowing",
+        "days_range": [
+          1,
+          9
+        ],
+        "care_instructions": "Soak seeds overnight. Sow in 18-inch pot or 24-inch grow bag.",
+        "fertilizer_schedule": "Heavy basal manure.",
+        "watering_frequency": "Keep moist."
+      },
+      {
+        "stage_name": "Rapid Vine Expansion & 3G Pruning",
+        "days_range": [
+          10,
+          35
+        ],
+        "care_instructions": "Lead vine up terrace trellis. Pinch main leader at 8 feet to generate 2G and 3G fruiting branches.",
+        "fertilizer_schedule": "Feed vermicompost 250g every 14 days.",
+        "watering_frequency": "Deep watering daily in hot weather."
+      },
+      {
+        "stage_name": "Night Bloom & Pollination",
+        "days_range": [
+          36,
+          55
+        ],
+        "care_instructions": "White flowers open at dusk. Hand pollinate male flower dust onto female ovary.",
+        "fertilizer_schedule": "Mustard cake fermented water once a week.",
+        "watering_frequency": "Maintain consistent hydration."
+      },
+      {
+        "stage_name": "Tender Gourd Harvest",
+        "days_range": [
+          56,
+          90
+        ],
+        "care_instructions": "Harvest gourds when tender and fingernail easily dents skin.",
+        "fertilizer_schedule": "Bi-weekly liquid compost.",
+        "watering_frequency": "Daily deep soak."
+      }
+    ]
+  },
+  {
+    "id": "ridge_gourd",
+    "name": "Ridge Gourd",
+    "hindi_name": "Torai",
+    "botanical_name": "Luffa acutangula",
+    "category": "vegetable",
+    "seasons": [
+      "kharif",
+      "zaid"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 14,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 22,
+    "temp_max_c": 36,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.2,
+    "days_to_harvest": 55,
+    "growing_medium": "40% Garden loam, 40% Compost, 20% Cocopeat + sturdy vertical net",
+    "companion_plants": [
+      "Marigold",
+      "Chilli"
+    ],
+    "common_pests": [
+      "Beetles",
+      "Fruit flies"
+    ],
+    "organic_remedies": [
+      "Neem oil spray",
+      "Pheromone traps"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Germination",
+        "days_range": [
+          1,
+          8
+        ],
+        "care_instructions": "Sow directly in pot. Maintain warm soil.",
+        "fertilizer_schedule": "Basal compost.",
+        "watering_frequency": "Moist, not soggy."
+      },
+      {
+        "stage_name": "Vine Climbing",
+        "days_range": [
+          9,
+          30
+        ],
+        "care_instructions": "Fast climber on balcony railings or trellis nets.",
+        "fertilizer_schedule": "Vermicompost top dressing every 12 days.",
+        "watering_frequency": "Water every 2 days."
+      },
+      {
+        "stage_name": "Afternoon Yellow Flowers",
+        "days_range": [
+          31,
+          48
+        ],
+        "care_instructions": "Flowers open late afternoon. Abundant fruit sets naturally.",
+        "fertilizer_schedule": "Banana peel liquid fertilizer every 10 days.",
+        "watering_frequency": "Deep watering."
+      },
+      {
+        "stage_name": "Tender Ridged Pods",
+        "days_range": [
+          49,
+          75
+        ],
+        "care_instructions": "Harvest tender green gourds before fibers develop inside.",
+        "fertilizer_schedule": "Compost tea every 14 days.",
+        "watering_frequency": "Regular watering."
+      }
+    ]
+  },
+  {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "hindi_name": "Kheera",
+    "botanical_name": "Cucumis sativus",
+    "category": "vegetable",
+    "seasons": [
+      "zaid",
+      "kharif"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "high",
+    "difficulty": "easy",
+    "temp_min_c": 20,
+    "temp_max_c": 34,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.0,
+    "days_to_harvest": 50,
+    "growing_medium": "40% Soil, 40% Vermicompost, 20% Cocopeat",
+    "companion_plants": [
+      "Sunflower",
+      "Radish"
+    ],
+    "common_pests": [
+      "Aphids",
+      "Powdery mildew"
+    ],
+    "organic_remedies": [
+      "Baking soda spray (1 tsp/L + drop soap)",
+      "Neem spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Direct Sowing & Sprouting",
+        "days_range": [
+          1,
+          7
+        ],
+        "care_instructions": "Plant 2 seeds per 12-inch pot. Keep in sunny spot.",
+        "fertilizer_schedule": "Compost rich potting soil.",
+        "watering_frequency": "Keep continuously moist."
+      },
+      {
+        "stage_name": "Bush/Vine Growth",
+        "days_range": [
+          8,
+          25
+        ],
+        "care_instructions": "Trellis vertically to save space and keep fruits off wet soil.",
+        "fertilizer_schedule": "Vermicompost top dressing at day 20.",
+        "watering_frequency": "Daily watering in summer."
+      },
+      {
+        "stage_name": "Flowering & Fruit Swelling",
+        "days_range": [
+          26,
+          42
+        ],
+        "care_instructions": "Bees love cucumber flowers. Ensure good ventilation.",
+        "fertilizer_schedule": "Potassium-rich organic tea every 10 days.",
+        "watering_frequency": "Deep watering; dry spells cause bitter cucumbers."
+      },
+      {
+        "stage_name": "Crisp Juicy Harvest",
+        "days_range": [
+          43,
+          70
+        ],
+        "care_instructions": "Pick medium size cucumbers with clean snap.",
+        "fertilizer_schedule": "Weekly light liquid feed.",
+        "watering_frequency": "Daily hydration."
+      }
+    ]
+  },
+  {
+    "id": "french_beans",
+    "name": "French Bush Beans",
+    "hindi_name": "Beans",
+    "botanical_name": "Phaseolus vulgaris",
+    "category": "vegetable",
+    "seasons": [
+      "rabi",
+      "kharif"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard",
+      "window_sill"
+    ],
+    "container_size_inches": 10,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 15,
+    "temp_max_c": 28,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.0,
+    "days_to_harvest": 50,
+    "growing_medium": "50% Soil, 30% Compost, 20% Cocopeat",
+    "companion_plants": [
+      "Carrot",
+      "Cucumber"
+    ],
+    "common_pests": [
+      "Black bean aphids"
+    ],
+    "organic_remedies": [
+      "Mild soapy water spray",
+      "Neem oil"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Direct Sowing",
+        "days_range": [
+          1,
+          7
+        ],
+        "care_instructions": "Sow 1 inch deep. Compact bush varieties need no support.",
+        "fertilizer_schedule": "Light compost.",
+        "watering_frequency": "Moist soil."
+      },
+      {
+        "stage_name": "Bush Leafing & Nitrogen Fixing",
+        "days_range": [
+          8,
+          25
+        ],
+        "care_instructions": "Nitrogen-fixing nodules form on roots naturally.",
+        "fertilizer_schedule": "Phosphorus-rich bone meal or rock phosphate.",
+        "watering_frequency": "Water every 2 days."
+      },
+      {
+        "stage_name": "White/Purple Bloom",
+        "days_range": [
+          26,
+          40
+        ],
+        "care_instructions": "Self-pollinating flowers set quickly into tender pods.",
+        "fertilizer_schedule": "Seaweed liquid feed once.",
+        "watering_frequency": "Maintain steady moisture."
+      },
+      {
+        "stage_name": "Tender Pod Snapping",
+        "days_range": [
+          41,
+          65
+        ],
+        "care_instructions": "Harvest pods before inner seeds bulge.",
+        "fertilizer_schedule": "Compost mulch.",
+        "watering_frequency": "Every 2 days."
+      }
+    ]
+  },
+  {
+    "id": "cowpea",
+    "name": "Cowpea / Yardlong Bean",
+    "hindi_name": "Lobia",
+    "botanical_name": "Vigna unguiculata",
+    "category": "vegetable",
+    "seasons": [
+      "kharif",
+      "zaid"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "low",
+    "difficulty": "easy",
+    "temp_min_c": 22,
+    "temp_max_c": 38,
+    "soil_ph_min": 5.8,
+    "soil_ph_max": 7.2,
+    "days_to_harvest": 55,
+    "growing_medium": "60% Soil, 30% Compost, 10% Sand (drought tolerant)",
+    "companion_plants": [
+      "Corn",
+      "Okra"
+    ],
+    "common_pests": [
+      "Pod borer",
+      "Aphids"
+    ],
+    "organic_remedies": [
+      "Neem oil spray",
+      "Manual hand removal"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Sprouting",
+        "days_range": [
+          1,
+          6
+        ],
+        "care_instructions": "Direct sow in pot. Very hardy and fast sprouter.",
+        "fertilizer_schedule": "Basic soil prep.",
+        "watering_frequency": "Moderate."
+      },
+      {
+        "stage_name": "Climbing & Trellising",
+        "days_range": [
+          7,
+          28
+        ],
+        "care_instructions": "Trellis along grill or vertical rope. Highly heat tolerant.",
+        "fertilizer_schedule": "Vermicompost at 3 weeks.",
+        "watering_frequency": "Every 2-3 days."
+      },
+      {
+        "stage_name": "Flowering Clusters",
+        "days_range": [
+          29,
+          45
+        ],
+        "care_instructions": "Flowers form in pairs and yield long hanging pods.",
+        "fertilizer_schedule": "Wood ash sprinkle.",
+        "watering_frequency": "Regular watering."
+      },
+      {
+        "stage_name": "Long Bean Harvest",
+        "days_range": [
+          46,
+          75
+        ],
+        "care_instructions": "Pick long tender beans every 2-3 days.",
+        "fertilizer_schedule": "Light compost mulch.",
+        "watering_frequency": "Every 2 days."
+      }
+    ]
+  },
+  {
+    "id": "capsicum",
+    "name": "Bell Pepper / Capsicum",
+    "hindi_name": "Shimla Mirch",
+    "botanical_name": "Capsicum annuum var. grossum",
+    "category": "vegetable",
+    "seasons": [
+      "rabi",
+      "kharif"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "medium",
+    "difficulty": "moderate",
+    "temp_min_c": 16,
+    "temp_max_c": 30,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 6.8,
+    "days_to_harvest": 75,
+    "growing_medium": "40% Garden soil, 40% Vermicompost, 20% Cocopeat + bone meal",
+    "companion_plants": [
+      "Basil",
+      "Marigold"
+    ],
+    "common_pests": [
+      "Aphids",
+      "Thrips",
+      "Blossom rot"
+    ],
+    "organic_remedies": [
+      "Eggshell powder / bone meal for calcium",
+      "Neem spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Tray Sowing",
+        "days_range": [
+          1,
+          14
+        ],
+        "care_instructions": "Start seeds in starter plug tray. Keep warm.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Gentle spray."
+      },
+      {
+        "stage_name": "Transplant & Staking",
+        "days_range": [
+          15,
+          38
+        ],
+        "care_instructions": "Transplant into 12-inch pot. Stake main stem.",
+        "fertilizer_schedule": "Vermicompost + bone meal (calcium prevents blossom rot).",
+        "watering_frequency": "Water when top 1 inch is dry."
+      },
+      {
+        "stage_name": "Buds & Blocky Setting",
+        "days_range": [
+          39,
+          60
+        ],
+        "care_instructions": "Protect from harsh wind. Allow morning sun exposure.",
+        "fertilizer_schedule": "Banana peel potassium tea.",
+        "watering_frequency": "Consistent watering."
+      },
+      {
+        "stage_name": "Plump Bell Harvest",
+        "days_range": [
+          61,
+          85
+        ],
+        "care_instructions": "Harvest green or leave on plant to ripen red/yellow.",
+        "fertilizer_schedule": "Monthly compost.",
+        "watering_frequency": "Every 2 days."
+      }
+    ]
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower",
+    "hindi_name": "Phool Gobhi",
+    "botanical_name": "Brassica oleracea var. botrytis",
+    "category": "vegetable",
+    "seasons": [
+      "rabi"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "medium",
+    "difficulty": "moderate",
+    "temp_min_c": 12,
+    "temp_max_c": 24,
+    "soil_ph_min": 6.5,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 80,
+    "growing_medium": "50% Rich soil, 40% Cow manure, 10% Sand + pinch lime",
+    "companion_plants": [
+      "Mint",
+      "Spinach"
+    ],
+    "common_pests": [
+      "Cabbage worm",
+      "Diamondback moth"
+    ],
+    "organic_remedies": [
+      "Hand-picking caterpillars",
+      "Bacillus thuringiensis (Bt) or neem"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Seedling Sowing",
+        "days_range": [
+          1,
+          12
+        ],
+        "care_instructions": "Sow in autumn nursery beds or cups.",
+        "fertilizer_schedule": "Compost.",
+        "watering_frequency": "Daily misting."
+      },
+      {
+        "stage_name": "Transplantation & Heavy Feeding",
+        "days_range": [
+          13,
+          40
+        ],
+        "care_instructions": "Transplant 1 plant per 12-inch pot. Requires heavy organic nutrients.",
+        "fertilizer_schedule": "Vermicompost 200g + mustard cake tea every 10 days.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Curd Formation & Blanching",
+        "days_range": [
+          41,
+          65
+        ],
+        "care_instructions": "When white curd is size of egg, fold outer leaves over it to protect pure white color from sun.",
+        "fertilizer_schedule": "Organic micronutrient spray.",
+        "watering_frequency": "Steady moisture."
+      },
+      {
+        "stage_name": "Dense Curd Harvest",
+        "days_range": [
+          66,
+          85
+        ],
+        "care_instructions": "Cut curd with sharp knife while tight and firm before florets separate.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Water before cutting."
+      }
+    ]
+  },
+  {
+    "id": "beetroot",
+    "name": "Beetroot",
+    "hindi_name": "Chukandar",
+    "botanical_name": "Beta vulgaris",
+    "category": "vegetable",
+    "seasons": [
+      "rabi"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 10,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 12,
+    "temp_max_c": 25,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 60,
+    "growing_medium": "50% Sandy loam, 30% Vermicompost, 20% Cocopeat",
+    "companion_plants": [
+      "Bush Beans",
+      "Onion"
+    ],
+    "common_pests": [
+      "Leaf miner"
+    ],
+    "organic_remedies": [
+      "Remove affected leaves",
+      "Neem spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Seed Cluster Sowing",
+        "days_range": [
+          1,
+          10
+        ],
+        "care_instructions": "Soak seed balls overnight. Each seed ball produces 2-3 sprouts.",
+        "fertilizer_schedule": "Basal compost.",
+        "watering_frequency": "Moist soil."
+      },
+      {
+        "stage_name": "Thinning & Red Stem Expansion",
+        "days_range": [
+          11,
+          28
+        ],
+        "care_instructions": "Thin to 1 sprout per 4 inches. Eat thinned sprouts as salad greens.",
+        "fertilizer_schedule": "Compost top-dress.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Root Swelling & Foliage",
+        "days_range": [
+          29,
+          50
+        ],
+        "care_instructions": "Bulb forms at soil surface. Dust with wood ash for sweet ruby flesh.",
+        "fertilizer_schedule": "Wood ash liquid tea.",
+        "watering_frequency": "Uniform watering."
+      },
+      {
+        "stage_name": "Plump Bulb Harvest",
+        "days_range": [
+          51,
+          70
+        ],
+        "care_instructions": "Harvest when globe reaches 2-3 inches diameter.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Moderate."
+      }
+    ]
+  },
+  {
+    "id": "lemon",
+    "name": "Acid Lime / Kagzi Lemon",
+    "hindi_name": "Nimbu",
+    "botanical_name": "Citrus aurantiifolia",
+    "category": "fruit",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 16,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 14,
+    "temp_max_c": 40,
+    "soil_ph_min": 5.5,
+    "soil_ph_max": 7.0,
+    "days_to_harvest": 120,
+    "growing_medium": "40% Red soil, 40% Cow dung manure, 20% Sand + 2 tsp bone meal",
+    "companion_plants": [
+      "Marigold",
+      "Lavender"
+    ],
+    "common_pests": [
+      "Citrus butterfly caterpillar",
+      "Leaf miner",
+      "Canker"
+    ],
+    "organic_remedies": [
+      "Hand-pick bird-dropping caterpillars",
+      "Neem oil 5ml/L",
+      "Copper oxychloride for canker"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Grafted Sapling Potting",
+        "days_range": [
+          1,
+          25
+        ],
+        "care_instructions": "Plant air-layered or grafted Kagzi lemon in 16+ inch pot with drainage. Keep graft union above soil.",
+        "fertilizer_schedule": "Neem cake 50g + bone meal 50g in potting mix.",
+        "watering_frequency": "Deep watering twice weekly."
+      },
+      {
+        "stage_name": "Crown Vegetative Branching",
+        "days_range": [
+          26,
+          60
+        ],
+        "care_instructions": "Prune water suckers below graft union. Provide 6+ hours hot Indian sun.",
+        "fertilizer_schedule": "Vermicompost 250g + Epsom salt (1 tsp/L spray) monthly.",
+        "watering_frequency": "Allow top 2 inches to dry between waterings."
+      },
+      {
+        "stage_name": "Fragrant White Blossom & Small Marbles",
+        "days_range": [
+          61,
+          95
+        ],
+        "care_instructions": "Do not overwater during blooming to avoid flower drop.",
+        "fertilizer_schedule": "Fermented mustard cake tea or banana peel liquid.",
+        "watering_frequency": "Moderate consistent moisture."
+      },
+      {
+        "stage_name": "Juicy Yellow Fruit Harvest",
+        "days_range": [
+          96,
+          140
+        ],
+        "care_instructions": "Pluck when skin turns light yellow-green with glossy sheen. Bears year-round.",
+        "fertilizer_schedule": "Quarterly deep compost replenish.",
+        "watering_frequency": "Deep soak twice a week."
+      }
+    ]
+  },
+  {
+    "id": "guava",
+    "name": "Guava (Thai Dwarf / Sardar)",
+    "hindi_name": "Amrood",
+    "botanical_name": "Psidium guajava",
+    "category": "fruit",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 18,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 15,
+    "temp_max_c": 42,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 110,
+    "growing_medium": "50% Soil, 30% Cow manure, 20% Cocopeat in 18-24 inch pot",
+    "companion_plants": [
+      "Marigold"
+    ],
+    "common_pests": [
+      "Fruit fly",
+      "Mealybug"
+    ],
+    "organic_remedies": [
+      "Bag fruits with paper bags when walnut size",
+      "Neem oil"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Potting & Root Establishment",
+        "days_range": [
+          1,
+          30
+        ],
+        "care_instructions": "Plant air-layered dwarf guava sapling in large container.",
+        "fertilizer_schedule": "Bone meal + vermicompost in root zone.",
+        "watering_frequency": "Deep watering twice a week."
+      },
+      {
+        "stage_name": "Canopy Pruning",
+        "days_range": [
+          31,
+          65
+        ],
+        "care_instructions": "Prune branch tips after harvest to stimulate fresh flowering flushes.",
+        "fertilizer_schedule": "Well-rotted manure 500g monthly.",
+        "watering_frequency": "Water when topsoil dries."
+      },
+      {
+        "stage_name": "White Stamen Flowers & Fruitlets",
+        "days_range": [
+          66,
+          95
+        ],
+        "care_instructions": "Bag developing fruitlets in paper covers to protect from fruit flies.",
+        "fertilizer_schedule": "Wood ash + liquid organic potash.",
+        "watering_frequency": "Steady hydration."
+      },
+      {
+        "stage_name": "Aromatic Fruit Harvest",
+        "days_range": [
+          96,
+          135
+        ],
+        "care_instructions": "Harvest when skin transitions from dark green to pale yellowish-green.",
+        "fertilizer_schedule": "Post-harvest compost re-feed.",
+        "watering_frequency": "Regular watering."
+      }
+    ]
+  },
+  {
+    "id": "pomegranate",
+    "name": "Pomegranate (Bhagwa)",
+    "hindi_name": "Anaar",
+    "botanical_name": "Punica granatum",
+    "category": "fruit",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 18,
+    "water_need": "low",
+    "difficulty": "easy",
+    "temp_min_c": 12,
+    "temp_max_c": 44,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 130,
+    "growing_medium": "50% Garden soil, 30% Manure, 20% Sand (excellent drainage)",
+    "companion_plants": [
+      "Thyme",
+      "Garlic"
+    ],
+    "common_pests": [
+      "Anar butterfly (fruit borer)",
+      "Leaf spot"
+    ],
+    "organic_remedies": [
+      "Bag fruits with cloth bags",
+      "Neem oil spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Sapling Establishment",
+        "days_range": [
+          1,
+          30
+        ],
+        "care_instructions": "Pomegranate loves heat and sun. Plant in well-drained 18-inch pot.",
+        "fertilizer_schedule": "Basal vermicompost.",
+        "watering_frequency": "Deep watering every 3 days."
+      },
+      {
+        "stage_name": "Shrub Canopy Formation",
+        "days_range": [
+          31,
+          70
+        ],
+        "care_instructions": "Remove suckers from base to keep 3-4 strong main trunks.",
+        "fertilizer_schedule": "Compost 200g + neem cake monthly.",
+        "watering_frequency": "Drought tolerant; water moderately."
+      },
+      {
+        "stage_name": "Scarlet Bell Flowers & Setting",
+        "days_range": [
+          71,
+          100
+        ],
+        "care_instructions": "Vibrant scarlet flowers attract bees. Bag fruitlets early.",
+        "fertilizer_schedule": "Potash rich organic liquid feed.",
+        "watering_frequency": "Consistent moisture to prevent fruit cracking."
+      },
+      {
+        "stage_name": "Ruby Seed Fruit Harvest",
+        "days_range": [
+          101,
+          150
+        ],
+        "care_instructions": "Pick when rind turns deep red and has metallic sound when tapped.",
+        "fertilizer_schedule": "Seasonal compost feeding.",
+        "watering_frequency": "Moderate."
+      }
+    ]
+  },
+  {
+    "id": "dwarf_papaya",
+    "name": "Dwarf Papaya (Pusa Nanha)",
+    "hindi_name": "Pappita",
+    "botanical_name": "Carica papaya",
+    "category": "fruit",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 20,
+    "water_need": "medium",
+    "difficulty": "moderate",
+    "temp_min_c": 18,
+    "temp_max_c": 40,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.0,
+    "days_to_harvest": 150,
+    "growing_medium": "40% Soil, 40% Well-rotted manure, 20% Sand (no waterlogging)",
+    "companion_plants": [
+      "Basil"
+    ],
+    "common_pests": [
+      "Aphids",
+      "Papaya ringspot virus"
+    ],
+    "organic_remedies": [
+      "Neem oil spray",
+      "Control aphids strictly"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Seedling Sowing / Potting",
+        "days_range": [
+          1,
+          25
+        ],
+        "care_instructions": "Dwarf Pusa Nanha bears fruit at just 3-4 feet height. Sensitive to soggy roots.",
+        "fertilizer_schedule": "Heavy manure base.",
+        "watering_frequency": "Water only when topsoil is dry."
+      },
+      {
+        "stage_name": "Rapid Single Trunk Ascent",
+        "days_range": [
+          26,
+          70
+        ],
+        "care_instructions": "Grows vigorously under intense sunlight.",
+        "fertilizer_schedule": "Feed vermicompost 300g every 15 days.",
+        "watering_frequency": "Twice weekly deep soak."
+      },
+      {
+        "stage_name": "Trunk Flowering & Clustering",
+        "days_range": [
+          71,
+          110
+        ],
+        "care_instructions": "Creamy flowers appear directly on trunk. Fruits set in tight clusters.",
+        "fertilizer_schedule": "Mustard cake liquid feed every 12 days.",
+        "watering_frequency": "Regular watering."
+      },
+      {
+        "stage_name": "Golden Ripe Harvest",
+        "days_range": [
+          111,
+          175
+        ],
+        "care_instructions": "Harvest when skin shows yellow streaks.",
+        "fertilizer_schedule": "Compost replenishing.",
+        "watering_frequency": "Moderate."
+      }
+    ]
+  },
+  {
+    "id": "fig",
+    "name": "Common Fig (Poona Fig)",
+    "hindi_name": "Anjeer",
+    "botanical_name": "Ficus carica",
+    "category": "fruit",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "terrace",
+      "backyard",
+      "balcony"
+    ],
+    "container_size_inches": 16,
+    "water_need": "low",
+    "difficulty": "easy",
+    "temp_min_c": 12,
+    "temp_max_c": 42,
+    "soil_ph_min": 6.5,
+    "soil_ph_max": 7.8,
+    "days_to_harvest": 100,
+    "growing_medium": "50% Soil, 30% Compost, 20% Sand (thrives in confined root pots)",
+    "companion_plants": [
+      "Marigold"
+    ],
+    "common_pests": [
+      "Fig borer",
+      "Rust"
+    ],
+    "organic_remedies": [
+      "Bordeaux mixture / copper spray",
+      "Neem oil"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Cutting / Sapling Rooting",
+        "days_range": [
+          1,
+          25
+        ],
+        "care_instructions": "Thrives exceptionally well in pots because root restriction induces heavy fruiting.",
+        "fertilizer_schedule": "Compost + bone meal.",
+        "watering_frequency": "Every 2-3 days."
+      },
+      {
+        "stage_name": "Lobed Foliage Growth",
+        "days_range": [
+          26,
+          55
+        ],
+        "care_instructions": "Large ornamental tropical leaves. Full sun exposure.",
+        "fertilizer_schedule": "Monthly compost.",
+        "watering_frequency": "Allow soil to dry slightly."
+      },
+      {
+        "stage_name": "Syconium Fruit Budding",
+        "days_range": [
+          56,
+          85
+        ],
+        "care_instructions": "Fruit appears directly at leaf axils without visible external flowers.",
+        "fertilizer_schedule": "Wood ash or potassium organic fertilizer.",
+        "watering_frequency": "Even watering."
+      },
+      {
+        "stage_name": "Soft Sweet Fig Harvest",
+        "days_range": [
+          86,
+          120
+        ],
+        "care_instructions": "Harvest when fruit droops and softens to gentle touch.",
+        "fertilizer_schedule": "Post-harvest compost.",
+        "watering_frequency": "Light watering."
+      }
+    ]
+  },
+  {
+    "id": "mulberry",
+    "name": "Mulberry",
+    "hindi_name": "Shahtoot",
+    "botanical_name": "Morus nigra",
+    "category": "fruit",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "terrace",
+      "backyard",
+      "balcony"
+    ],
+    "container_size_inches": 16,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 10,
+    "temp_max_c": 40,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 75,
+    "growing_medium": "50% Garden loam, 40% Compost, 10% Sand",
+    "companion_plants": [
+      "Mint"
+    ],
+    "common_pests": [
+      "Caterpillars",
+      "Mealybug"
+    ],
+    "organic_remedies": [
+      "Neem spray",
+      "Soapy water wipe"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Hardwood Cutting / Potting",
+        "days_range": [
+          1,
+          20
+        ],
+        "care_instructions": "Roots easily from stem cuttings. Grows very quickly.",
+        "fertilizer_schedule": "Vermicompost.",
+        "watering_frequency": "Twice a week."
+      },
+      {
+        "stage_name": "Vegetative Flushes & Pruning",
+        "days_range": [
+          21,
+          45
+        ],
+        "care_instructions": "Pruning heavily after each harvest creates an explosion of fresh berries.",
+        "fertilizer_schedule": "Compost 200g monthly.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Catkin Blooming & Green Berries",
+        "days_range": [
+          46,
+          65
+        ],
+        "care_instructions": "Prolific berry set along all fresh young branches.",
+        "fertilizer_schedule": "Liquid seaweed fertilizer.",
+        "watering_frequency": "Consistent moisture."
+      },
+      {
+        "stage_name": "Sweet Purple Berry Harvest",
+        "days_range": [
+          66,
+          90
+        ],
+        "care_instructions": "Pick sweet juicy berries when dark purple/black.",
+        "fertilizer_schedule": "Prune and feed.",
+        "watering_frequency": "Moderate."
+      }
+    ]
+  },
+  {
+    "id": "strawberry",
+    "name": "Garden Strawberry (Winter Berry)",
+    "hindi_name": "Strawberry",
+    "botanical_name": "Fragaria ananassa",
+    "category": "fruit",
+    "seasons": [
+      "rabi"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "window_sill",
+      "terrace"
+    ],
+    "container_size_inches": 8,
+    "water_need": "medium",
+    "difficulty": "moderate",
+    "temp_min_c": 10,
+    "temp_max_c": 26,
+    "soil_ph_min": 5.5,
+    "soil_ph_max": 6.5,
+    "days_to_harvest": 60,
+    "growing_medium": "40% Cocopeat, 40% Compost, 20% Perlite/sand with rice straw mulch",
+    "companion_plants": [
+      "Spinach",
+      "Borage"
+    ],
+    "common_pests": [
+      "Slugs",
+      "Fruit rot",
+      "Spider mites"
+    ],
+    "organic_remedies": [
+      "Straw mulch to keep fruit off moist soil",
+      "Neem spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Runner Sapling Potting",
+        "days_range": [
+          1,
+          15
+        ],
+        "care_instructions": "Plant runners in 8-inch pot or hanging basket. Keep crown strictly above soil level.",
+        "fertilizer_schedule": "Compost base + bone meal.",
+        "watering_frequency": "Moist, avoid wetting crown."
+      },
+      {
+        "stage_name": "Foliage Crown & Mulching",
+        "days_range": [
+          16,
+          35
+        ],
+        "care_instructions": "Mulch surface with clean dried straw. Remove early runners so plant focuses on roots.",
+        "fertilizer_schedule": "Liquid vermiwash once a week.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "White Flowers & Green Cones",
+        "days_range": [
+          36,
+          50
+        ],
+        "care_instructions": "Hand pollinate blooms gently with soft brush. Ensure morning winter sun.",
+        "fertilizer_schedule": "Organic potassium / banana peel tea.",
+        "watering_frequency": "Steady hydration."
+      },
+      {
+        "stage_name": "Ruby Red Berry Picking",
+        "days_range": [
+          51,
+          75
+        ],
+        "care_instructions": "Pick bright red berries with stem attached. Deliciously sweet.",
+        "fertilizer_schedule": "Light compost replenishment.",
+        "watering_frequency": "Moderate."
+      }
+    ]
+  },
+  {
+    "id": "custard_apple",
+    "name": "Custard Apple",
+    "hindi_name": "Sharifa / Sitaphal",
+    "botanical_name": "Annona squamosa",
+    "category": "fruit",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 18,
+    "water_need": "low",
+    "difficulty": "easy",
+    "temp_min_c": 16,
+    "temp_max_c": 44,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 130,
+    "growing_medium": "50% Rocky/sandy garden soil, 30% Manure, 20% Sand",
+    "companion_plants": [
+      "Marigold"
+    ],
+    "common_pests": [
+      "Mealybugs on fruit"
+    ],
+    "organic_remedies": [
+      "Neem spray with liquid soap",
+      "Alcohol swab for mealybugs"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Grafted Sapling Establishment",
+        "days_range": [
+          1,
+          30
+        ],
+        "care_instructions": "Very hardy, drought-tolerant Indian staple. Pot in 18-inch container.",
+        "fertilizer_schedule": "Vermicompost base.",
+        "watering_frequency": "Once or twice a week."
+      },
+      {
+        "stage_name": "Deciduous Flush",
+        "days_range": [
+          31,
+          65
+        ],
+        "care_instructions": "Sheds leaves in winter and bursts with fresh green growth in spring.",
+        "fertilizer_schedule": "Cow dung manure top dressing.",
+        "watering_frequency": "Moderate."
+      },
+      {
+        "stage_name": "Green Cup Flowers & Setting",
+        "days_range": [
+          66,
+          95
+        ],
+        "care_instructions": "Drooping fragrant green flowers. High natural fruit set in warm climates.",
+        "fertilizer_schedule": "Wood ash liquid feed.",
+        "watering_frequency": "Consistent."
+      },
+      {
+        "stage_name": "Segmented Fruit Harvest",
+        "days_range": [
+          96,
+          145
+        ],
+        "care_instructions": "Harvest when segments spread and valleys turn creamy white.",
+        "fertilizer_schedule": "Annual compost.",
+        "watering_frequency": "Light."
+      }
+    ]
+  },
+  {
+    "id": "dwarf_banana",
+    "name": "Dwarf Cavendish Banana",
+    "hindi_name": "Kela (Bonsai / Dwarf G9)",
+    "botanical_name": "Musa acuminata",
+    "category": "fruit",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 22,
+    "water_need": "high",
+    "difficulty": "moderate",
+    "temp_min_c": 18,
+    "temp_max_c": 38,
+    "soil_ph_min": 5.8,
+    "soil_ph_max": 7.0,
+    "days_to_harvest": 180,
+    "growing_medium": "50% Heavy compost, 30% Loam, 20% Cocopeat (heavy feeder)",
+    "companion_plants": [
+      "Sweet potato",
+      "Lemongrass"
+    ],
+    "common_pests": [
+      "Pseudostem weevil",
+      "Aphids"
+    ],
+    "organic_remedies": [
+      "Neem cake around rhizome",
+      "Clean dead leaf sheaths"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Sucker / Tissue Culture Potting",
+        "days_range": [
+          1,
+          30
+        ],
+        "care_instructions": "Plant dwarf sucker in very large container (20-24 inches) with rich compost.",
+        "fertilizer_schedule": "Heavy manure + neem cake.",
+        "watering_frequency": "Deep watering daily."
+      },
+      {
+        "stage_name": "Broad Tropical Paddle Leaves",
+        "days_range": [
+          31,
+          90
+        ],
+        "care_instructions": "Produces huge lush green leaves. Protect from strong tearing winds.",
+        "fertilizer_schedule": "Bi-weekly vermicompost 500g + wood ash.",
+        "watering_frequency": "Keep continuously moist."
+      },
+      {
+        "stage_name": "Purple Inflorescence & Hands",
+        "days_range": [
+          91,
+          140
+        ],
+        "care_instructions": "Large purple flower bud emerges from crown and rolls back to reveal banana hands.",
+        "fertilizer_schedule": "Liquid organic potash.",
+        "watering_frequency": "Heavy hydration."
+      },
+      {
+        "stage_name": "Bunch Plump Harvest",
+        "days_range": [
+          141,
+          210
+        ],
+        "care_instructions": "Cut bunch when individual bananas lose sharp angles and turn plump round.",
+        "fertilizer_schedule": "Retain 1 daughter sucker for next crop.",
+        "watering_frequency": "Moderate."
+      }
+    ]
+  },
+  {
+    "id": "sweet_lime",
+    "name": "Sweet Lime / Mosambi (Dwarf)",
+    "hindi_name": "Mosambi",
+    "botanical_name": "Citrus limetta",
+    "category": "fruit",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 18,
+    "water_need": "medium",
+    "difficulty": "moderate",
+    "temp_min_c": 15,
+    "temp_max_c": 40,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.2,
+    "days_to_harvest": 130,
+    "growing_medium": "50% Soil, 30% Manure, 20% Sand + bone meal",
+    "companion_plants": [
+      "Marigold"
+    ],
+    "common_pests": [
+      "Leaf miner",
+      "Scale"
+    ],
+    "organic_remedies": [
+      "Neem oil spray",
+      "Manual rubbing of scale insects"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Grafted Sapling Establishment",
+        "days_range": [
+          1,
+          30
+        ],
+        "care_instructions": "Plant grafted dwarf Mosambi in large pot. Position in full sun.",
+        "fertilizer_schedule": "Compost + bone meal.",
+        "watering_frequency": "Twice a week."
+      },
+      {
+        "stage_name": "Vegetative Branching",
+        "days_range": [
+          31,
+          65
+        ],
+        "care_instructions": "Prune crossing inner branches to ensure sun penetrates canopy.",
+        "fertilizer_schedule": "Monthly cow manure.",
+        "watering_frequency": "Every 2-3 days."
+      },
+      {
+        "stage_name": "Sweet Scented Blossom & Marble Fruitlets",
+        "days_range": [
+          66,
+          95
+        ],
+        "care_instructions": "Abundant small fruitlets. Tree naturally drops excess.",
+        "fertilizer_schedule": "Potassium-rich organic feed.",
+        "watering_frequency": "Steady watering."
+      },
+      {
+        "stage_name": "Juicy Citrus Harvest",
+        "days_range": [
+          96,
+          150
+        ],
+        "care_instructions": "Harvest when skin turns yellowish-green and emits sweet citrus aroma.",
+        "fertilizer_schedule": "Post-harvest compost.",
+        "watering_frequency": "Deep soak twice a week."
+      }
+    ]
+  },
+  {
+    "id": "marigold",
+    "name": "Marigold",
+    "hindi_name": "Genda",
+    "botanical_name": "Tagetes erecta",
+    "category": "flower",
+    "seasons": [
+      "rabi",
+      "kharif",
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard",
+      "window_sill"
+    ],
+    "container_size_inches": 8,
+    "water_need": "low",
+    "difficulty": "easy",
+    "temp_min_c": 14,
+    "temp_max_c": 35,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 50,
+    "growing_medium": "50% Soil, 30% Compost, 20% Sand (excellent companion plant)",
+    "companion_plants": [
+      "Tomato",
+      "Chilli",
+      "Eggplant"
+    ],
+    "common_pests": [
+      "Red spider mites in dry heat"
+    ],
+    "organic_remedies": [
+      "Water spray underneath leaves",
+      "Neem oil"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Seed Sowing / Nursery",
+        "days_range": [
+          1,
+          7
+        ],
+        "care_instructions": "Sow seeds 0.5 cm deep. Sprouts appear in 4-6 days.",
+        "fertilizer_schedule": "Basic compost.",
+        "watering_frequency": "Moist, gentle misting."
+      },
+      {
+        "stage_name": "Transplant & Bush Pinching",
+        "days_range": [
+          8,
+          25
+        ],
+        "care_instructions": "Transplant into 8-10 inch pot. Pinch growing tip at 3 weeks to multiply stems.",
+        "fertilizer_schedule": "Vermicompost top dressing.",
+        "watering_frequency": "Water when topsoil dries."
+      },
+      {
+        "stage_name": "Prolific Budding",
+        "days_range": [
+          26,
+          42
+        ],
+        "care_instructions": "Dozens of tight buds form at every terminal branch.",
+        "fertilizer_schedule": "Mustard cake liquid feed once a week.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Golden Bloom & Deadheading",
+        "days_range": [
+          43,
+          80
+        ],
+        "care_instructions": "Pluck flowers for puja/garlands. Deadhead spent blooms to trigger continuous waves.",
+        "fertilizer_schedule": "Monthly compost.",
+        "watering_frequency": "Regular moderate watering."
+      }
+    ]
+  },
+  {
+    "id": "hibiscus",
+    "name": "Hibiscus / Shoe Flower",
+    "hindi_name": "Gudhal",
+    "botanical_name": "Hibiscus rosa-sinensis",
+    "category": "flower",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 16,
+    "temp_max_c": 38,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 6.8,
+    "days_to_harvest": 60,
+    "growing_medium": "40% Garden soil, 40% Vermicompost, 20% Cocopeat + 1 tsp Epsom salt",
+    "companion_plants": [
+      "Marigold"
+    ],
+    "common_pests": [
+      "Mealybugs (white cottony pest)",
+      "Aphids"
+    ],
+    "organic_remedies": [
+      "High pressure water jet",
+      "Neem oil (5ml) + liquid soap (2ml) per liter"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Stem Cutting / Sapling Potting",
+        "days_range": [
+          1,
+          20
+        ],
+        "care_instructions": "Plant semi-hardwood cutting or nursery sapling in 12-inch pot.",
+        "fertilizer_schedule": "Compost base + neem cake.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Bushy Shrub Pruning",
+        "days_range": [
+          21,
+          45
+        ],
+        "care_instructions": "Prune branch tips to encourage dense foliage and more flowering nodes.",
+        "fertilizer_schedule": "Vermicompost 100g every 15 days.",
+        "watering_frequency": "Water when surface dries."
+      },
+      {
+        "stage_name": "Budding & Pest Vigilance",
+        "days_range": [
+          46,
+          65
+        ],
+        "care_instructions": "Inspect bud calyxes for white mealybugs. Spray neem immediately if spotted.",
+        "fertilizer_schedule": "Banana peel liquid fertilizer (high potassium).",
+        "watering_frequency": "Daily in hot summer."
+      },
+      {
+        "stage_name": "Continuous Divine Blooms",
+        "days_range": [
+          66,
+          120
+        ],
+        "care_instructions": "Gorgeous 5-petal red/pink blooms open daily. Sacred in Indian rituals.",
+        "fertilizer_schedule": "Monthly organic compost.",
+        "watering_frequency": "Deep watering every 2 days."
+      }
+    ]
+  },
+  {
+    "id": "jasmine_mogra",
+    "name": "Arabian Jasmine",
+    "hindi_name": "Mogra / Bela",
+    "botanical_name": "Jasminum sambac",
+    "category": "flower",
+    "seasons": [
+      "zaid",
+      "kharif",
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard",
+      "window_sill"
+    ],
+    "container_size_inches": 10,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 18,
+    "temp_max_c": 38,
+    "soil_ph_min": 6.5,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 45,
+    "growing_medium": "50% Soil, 40% Well-composted cow manure, 10% Sand",
+    "companion_plants": [
+      "Rose"
+    ],
+    "common_pests": [
+      "Bud worm",
+      "Red spider mites"
+    ],
+    "organic_remedies": [
+      "Neem spray",
+      "Prune infested branch tips"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Spring Pruning & Potting",
+        "days_range": [
+          1,
+          15
+        ],
+        "care_instructions": "Prune hard in February/March to stimulate fresh green flowering shoots.",
+        "fertilizer_schedule": "Cow dung manure 200g + mustard cake.",
+        "watering_frequency": "Moderate."
+      },
+      {
+        "stage_name": "Fresh Shoot Flush",
+        "days_range": [
+          16,
+          30
+        ],
+        "care_instructions": "Glossy green leaves develop rapidly in full sun.",
+        "fertilizer_schedule": "Vermicompost top-dress.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Bud Clusters",
+        "days_range": [
+          31,
+          45
+        ],
+        "care_instructions": "White pearly buds form in tight terminal clusters.",
+        "fertilizer_schedule": "Fermented mustard cake tea.",
+        "watering_frequency": "Maintain steady moisture."
+      },
+      {
+        "stage_name": "Intensely Fragrant Evening Blooms",
+        "days_range": [
+          46,
+          90
+        ],
+        "care_instructions": "Flowers open at dusk releasing heavenly fragrance. Pluck in early morning.",
+        "fertilizer_schedule": "Bi-weekly liquid compost.",
+        "watering_frequency": "Daily in summer."
+      }
+    ]
+  },
+  {
+    "id": "rose",
+    "name": "Desi Fragrant Rose",
+    "hindi_name": "Desi Gulab",
+    "botanical_name": "Rosa indica",
+    "category": "flower",
+    "seasons": [
+      "rabi",
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "medium",
+    "difficulty": "moderate",
+    "temp_min_c": 12,
+    "temp_max_c": 32,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 6.8,
+    "days_to_harvest": 55,
+    "growing_medium": "40% Garden soil, 40% Decomposed cow manure, 20% Cocopeat + 2 tbsp bone meal",
+    "companion_plants": [
+      "Garlic",
+      "Marigold"
+    ],
+    "common_pests": [
+      "Aphids",
+      "Black spot fungus",
+      "Dieback"
+    ],
+    "organic_remedies": [
+      "Prune 45-degree angle below infection and seal with turmeric paste",
+      "Neem oil"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Autumn Pruning & Soil Dressing",
+        "days_range": [
+          1,
+          15
+        ],
+        "care_instructions": "Prune dead wood in October at 45 degree angle. Apply turmeric paste to cut ends.",
+        "fertilizer_schedule": "Heavy feeding: 250g cow manure + 1 tbsp bone meal.",
+        "watering_frequency": "Water deeply twice weekly."
+      },
+      {
+        "stage_name": "Cane Sprouting & Foliage",
+        "days_range": [
+          16,
+          35
+        ],
+        "care_instructions": "Copper-red young shoots expand into dark green leaves. Keep leaves dry.",
+        "fertilizer_schedule": "Epsom salt (1 tsp/L) spray once.",
+        "watering_frequency": "Every 2 days morning only."
+      },
+      {
+        "stage_name": "Swelling Buds",
+        "days_range": [
+          36,
+          50
+        ],
+        "care_instructions": "Remove suckers arising from below bud union. Check for green aphids.",
+        "fertilizer_schedule": "Mustard cake liquid feed every 10 days.",
+        "watering_frequency": "Uniform moisture."
+      },
+      {
+        "stage_name": "Aromatic Petal Harvest",
+        "days_range": [
+          51,
+          90
+        ],
+        "care_instructions": "Desi pink/red roses yield intoxicating perfume. Great for gulkand and rose water.",
+        "fertilizer_schedule": "Bi-weekly compost top dressing.",
+        "watering_frequency": "Regular watering."
+      }
+    ]
+  },
+  {
+    "id": "aparajita",
+    "name": "Butterfly Pea / Aparajita",
+    "hindi_name": "Shankhpushpi / Aparajita",
+    "botanical_name": "Clitoria ternatea",
+    "category": "flower",
+    "seasons": [
+      "kharif",
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 10,
+    "water_need": "low",
+    "difficulty": "easy",
+    "temp_min_c": 18,
+    "temp_max_c": 40,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 40,
+    "growing_medium": "50% Soil, 30% Compost, 20% Sand (fast climber)",
+    "companion_plants": [
+      "Tulsi"
+    ],
+    "common_pests": [
+      "Caterpillars"
+    ],
+    "organic_remedies": [
+      "Hand-picking",
+      "Neem oil spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Direct Sowing & Sprouting",
+        "days_range": [
+          1,
+          7
+        ],
+        "care_instructions": "Soak dark seeds for 4 hours. Sprouts within a week.",
+        "fertilizer_schedule": "Compost mix.",
+        "watering_frequency": "Keep moist."
+      },
+      {
+        "stage_name": "Twining Vine & Trellis",
+        "days_range": [
+          8,
+          25
+        ],
+        "care_instructions": "Fast climber on balcony railings. Fixes nitrogen in soil naturally.",
+        "fertilizer_schedule": "Vermicompost at day 20.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Vibrant Blue Bell Flowers",
+        "days_range": [
+          26,
+          45
+        ],
+        "care_instructions": "Striking deep cobalt blue flowers open daily. Sacred to Lord Shiva.",
+        "fertilizer_schedule": "Banana peel liquid fertilizer.",
+        "watering_frequency": "Regular moderate watering."
+      },
+      {
+        "stage_name": "Flower Tea Harvest & Seed Pods",
+        "days_range": [
+          46,
+          85
+        ],
+        "care_instructions": "Pluck flowers fresh to brew antioxidant-rich blue tea. Snip brown seed pods for next year.",
+        "fertilizer_schedule": "Monthly compost.",
+        "watering_frequency": "Every 2 days."
+      }
+    ]
+  },
+  {
+    "id": "vinca",
+    "name": "Madagascar Periwinkle",
+    "hindi_name": "Sadabahar",
+    "botanical_name": "Catharanthus roseus",
+    "category": "flower",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard",
+      "window_sill"
+    ],
+    "container_size_inches": 8,
+    "water_need": "low",
+    "difficulty": "easy",
+    "temp_min_c": 15,
+    "temp_max_c": 42,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 35,
+    "growing_medium": "60% Soil, 20% Compost, 20% Sand (practically indestructible)",
+    "companion_plants": [
+      "Marigold"
+    ],
+    "common_pests": [
+      "Root rot if overwatered (rarely any pests)"
+    ],
+    "organic_remedies": [
+      "Reduce watering, ensure pot drainage holes"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Self-Seeding / Cutting",
+        "days_range": [
+          1,
+          10
+        ],
+        "care_instructions": "Extremely hardy Indian perennial. Self-seeds abundantly in cracks and pots.",
+        "fertilizer_schedule": "Minimal.",
+        "watering_frequency": "Light."
+      },
+      {
+        "stage_name": "Bushy Glossy Growth",
+        "days_range": [
+          11,
+          28
+        ],
+        "care_instructions": "Glossy green leaves thrive under blazing heat and drought.",
+        "fertilizer_schedule": "Vermicompost top dressing once a month.",
+        "watering_frequency": "Only when dry."
+      },
+      {
+        "stage_name": "Constant Pink/White Blooming",
+        "days_range": [
+          29,
+          60
+        ],
+        "care_instructions": "Blooms 365 days a year. Flowers have medicinal properties.",
+        "fertilizer_schedule": "None needed.",
+        "watering_frequency": "Twice a week."
+      },
+      {
+        "stage_name": "Perennial Self-Renewal",
+        "days_range": [
+          61,
+          120
+        ],
+        "care_instructions": "Lightly trim leggy stems once a year to keep bushy.",
+        "fertilizer_schedule": "Compost mulch annually.",
+        "watering_frequency": "Moderate."
+      }
+    ]
+  },
+  {
+    "id": "champa",
+    "name": "Frangipani / Plumeria",
+    "hindi_name": "Champa",
+    "botanical_name": "Plumeria rubra",
+    "category": "flower",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "terrace",
+      "backyard",
+      "balcony"
+    ],
+    "container_size_inches": 16,
+    "water_need": "low",
+    "difficulty": "easy",
+    "temp_min_c": 15,
+    "temp_max_c": 44,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 60,
+    "growing_medium": "50% Soil, 30% Sand/grit, 20% Compost (succulent-like stem)",
+    "companion_plants": [
+      "Bougainvillea"
+    ],
+    "common_pests": [
+      "Frangipani rust"
+    ],
+    "organic_remedies": [
+      "Neem oil",
+      "Avoid overhead watering"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Stem Cutting Callusing & Planting",
+        "days_range": [
+          1,
+          20
+        ],
+        "care_instructions": "Allow thick cutting to callus for 5 days before planting in sandy mix.",
+        "fertilizer_schedule": "Bone meal.",
+        "watering_frequency": "Very sparse until roots form."
+      },
+      {
+        "stage_name": "Spring Leaf Spiral",
+        "days_range": [
+          21,
+          45
+        ],
+        "care_instructions": "Stately architectural foliage radiates from thick sculptural branches.",
+        "fertilizer_schedule": "Cow dung manure.",
+        "watering_frequency": "Once a week."
+      },
+      {
+        "stage_name": "Terminal Flower Stalk",
+        "days_range": [
+          46,
+          65
+        ],
+        "care_instructions": "Huge clusters of fragrant white, yellow, or pink flowers emerge at branch tips.",
+        "fertilizer_schedule": "Wood ash / organic potash.",
+        "watering_frequency": "Deep soak weekly."
+      },
+      {
+        "stage_name": "Fragrant Canopy",
+        "days_range": [
+          66,
+          120
+        ],
+        "care_instructions": "Flowers drop naturally and stay fresh and aromatic for days.",
+        "fertilizer_schedule": "Minimal.",
+        "watering_frequency": "Weekly."
+      }
+    ]
+  },
+  {
+    "id": "chrysanthemum",
+    "name": "Chrysanthemum",
+    "hindi_name": "Guldaudi",
+    "botanical_name": "Chrysanthemum morifolium",
+    "category": "flower",
+    "seasons": [
+      "rabi"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard",
+      "window_sill"
+    ],
+    "container_size_inches": 10,
+    "water_need": "medium",
+    "difficulty": "moderate",
+    "temp_min_c": 12,
+    "temp_max_c": 26,
+    "soil_ph_min": 6.5,
+    "soil_ph_max": 7.2,
+    "days_to_harvest": 65,
+    "growing_medium": "40% Soil, 40% Vermicompost, 20% Sand/Cocopeat",
+    "companion_plants": [
+      "Marigold"
+    ],
+    "common_pests": [
+      "Aphids",
+      "Powdery mildew"
+    ],
+    "organic_remedies": [
+      "Neem spray",
+      "Milk-water spray for mildew"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Sucker / Cutting Rooting",
+        "days_range": [
+          1,
+          15
+        ],
+        "care_instructions": "Root tip cuttings in July-August for winter spectacular bloom.",
+        "fertilizer_schedule": "Vermicompost.",
+        "watering_frequency": "Moderate."
+      },
+      {
+        "stage_name": "Pinching for 50+ Buds",
+        "days_range": [
+          16,
+          45
+        ],
+        "care_instructions": "Pinch shoot tips 3 times sequentially to transform plant into a dome of branches.",
+        "fertilizer_schedule": "Liquid mustard cake tea weekly.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Winter Bud Swelling",
+        "days_range": [
+          46,
+          65
+        ],
+        "care_instructions": "Every branch tip fills with tight flower buds as days shorten in autumn.",
+        "fertilizer_schedule": "Stop liquid fertilizer when buds show color.",
+        "watering_frequency": "Even watering."
+      },
+      {
+        "stage_name": "Spectacular Winter Dome Bloom",
+        "days_range": [
+          66,
+          100
+        ],
+        "care_instructions": "Spectacular vibrant display lasting 4-6 weeks in Indian winter.",
+        "fertilizer_schedule": "None during peak bloom.",
+        "watering_frequency": "Water soil directly."
+      }
+    ]
+  },
+  {
+    "id": "zinnia",
+    "name": "Zinnia",
+    "hindi_name": "Zinnia",
+    "botanical_name": "Zinnia elegans",
+    "category": "flower",
+    "seasons": [
+      "zaid",
+      "kharif"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard",
+      "window_sill"
+    ],
+    "container_size_inches": 8,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 18,
+    "temp_max_c": 36,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 45,
+    "growing_medium": "50% Soil, 30% Compost, 20% Cocopeat",
+    "companion_plants": [
+      "Tomato",
+      "Chilli"
+    ],
+    "common_pests": [
+      "Powdery mildew if foliage wet"
+    ],
+    "organic_remedies": [
+      "Water only at soil level",
+      "Baking soda spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Direct Sowing",
+        "days_range": [
+          1,
+          7
+        ],
+        "care_instructions": "Sow seeds directly in sunny pots. Sprouts in 4-6 days.",
+        "fertilizer_schedule": "Compost mix.",
+        "watering_frequency": "Moist soil."
+      },
+      {
+        "stage_name": "Upright Stem Growth",
+        "days_range": [
+          8,
+          25
+        ],
+        "care_instructions": "Loves hot Indian summer sun. Pinch center shoot once for branching.",
+        "fertilizer_schedule": "Vermicompost at day 18.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Bud Formation",
+        "days_range": [
+          26,
+          40
+        ],
+        "care_instructions": "Multi-layered flower buds expand. Attracts butterflies and bees.",
+        "fertilizer_schedule": "Banana peel liquid fertilizer.",
+        "watering_frequency": "Steady hydration."
+      },
+      {
+        "stage_name": "Dahlia-like Vibrant Flowers",
+        "days_range": [
+          41,
+          75
+        ],
+        "care_instructions": "Cut flowers for vases. Deadheading triggers endless fresh flowers.",
+        "fertilizer_schedule": "Monthly compost.",
+        "watering_frequency": "Regular watering."
+      }
+    ]
+  },
+  {
+    "id": "tuberose",
+    "name": "Tuberose",
+    "hindi_name": "Rajnigandha",
+    "botanical_name": "Polianthes tuberosa",
+    "category": "flower",
+    "seasons": [
+      "kharif",
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 10,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 18,
+    "temp_max_c": 38,
+    "soil_ph_min": 6.5,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 80,
+    "growing_medium": "50% Garden loam, 30% Compost, 20% Sand (bulbous root)",
+    "companion_plants": [
+      "Marigold"
+    ],
+    "common_pests": [
+      "Thrips",
+      "Aphids"
+    ],
+    "organic_remedies": [
+      "Neem oil spray"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Bulb Planting",
+        "days_range": [
+          1,
+          15
+        ],
+        "care_instructions": "Plant bulbs 2 inches deep in March-April. Keep pointed tip up.",
+        "fertilizer_schedule": "Bone meal + vermicompost.",
+        "watering_frequency": "Moderate."
+      },
+      {
+        "stage_name": "Grass-like Foliage",
+        "days_range": [
+          16,
+          45
+        ],
+        "care_instructions": "Glossy green strappy leaves form dense clump.",
+        "fertilizer_schedule": "Cow manure 150g monthly.",
+        "watering_frequency": "Every 2-3 days."
+      },
+      {
+        "stage_name": "Tall Flower Spike Emergence",
+        "days_range": [
+          46,
+          75
+        ],
+        "care_instructions": "Tall 3-foot flower spike shoots up from center of foliage.",
+        "fertilizer_schedule": "Liquid organic potash.",
+        "watering_frequency": "Keep evenly moist."
+      },
+      {
+        "stage_name": "Waxy White Nocturnal Bloom",
+        "days_range": [
+          76,
+          110
+        ],
+        "care_instructions": "Pure white florets open sequentially releasing intense nocturnal perfume.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Moderate."
+      }
+    ]
+  },
+  {
+    "id": "holy_basil",
+    "name": "Holy Basil / Krishna Tulsi",
+    "hindi_name": "Tulsi",
+    "botanical_name": "Ocimum sanctum",
+    "category": "herb",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard",
+      "window_sill"
+    ],
+    "container_size_inches": 10,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 15,
+    "temp_max_c": 40,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 30,
+    "growing_medium": "50% Garden soil, 30% Vermicompost, 20% Sand + 1 tsp neem cake",
+    "companion_plants": [
+      "Tomato",
+      "Chilli"
+    ],
+    "common_pests": [
+      "Aphids",
+      "Lace bug"
+    ],
+    "organic_remedies": [
+      "Turmeric water spray",
+      "Neem oil spray (mild 3ml/L)"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Direct Sowing & Sprouting",
+        "days_range": [
+          1,
+          10
+        ],
+        "care_instructions": "Scatter tiny black seeds on soil surface. Press gently, do not bury deep. Keep in morning sun.",
+        "fertilizer_schedule": "Rich potting soil.",
+        "watering_frequency": "Gentle daily mist."
+      },
+      {
+        "stage_name": "Vegetative Bushing & Pinching",
+        "days_range": [
+          11,
+          30
+        ],
+        "care_instructions": "Pinch the center stem when 15 cm tall to make the plant dense and bushy.",
+        "fertilizer_schedule": "Handful of vermicompost monthly.",
+        "watering_frequency": "Water when top 1 inch is dry; do not waterlog."
+      },
+      {
+        "stage_name": "Continuous Sacred Leaf Plucking",
+        "days_range": [
+          31,
+          65
+        ],
+        "care_instructions": "Harvest mature leaves in morning. Remove seed heads (manjari) regularly to keep plant vigorous.",
+        "fertilizer_schedule": "Occasional liquid seaweed or vermiwash spray.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Winter Protection & Rejuvenation",
+        "days_range": [
+          66,
+          120
+        ],
+        "care_instructions": "Protect from harsh winter frost by shifting under shelter. Prune lightly in spring.",
+        "fertilizer_schedule": "Compost top-dress in spring.",
+        "watering_frequency": "Reduce in winter."
+      }
+    ]
+  },
+  {
+    "id": "mint",
+    "name": "Spearmint",
+    "hindi_name": "Pudina",
+    "botanical_name": "Mentha spicata",
+    "category": "herb",
+    "seasons": [
+      "zaid",
+      "kharif",
+      "all_season"
+    ],
+    "sunlight_requirement": "partial_sun",
+    "space_type": [
+      "balcony",
+      "window_sill",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 8,
+    "water_need": "high",
+    "difficulty": "easy",
+    "temp_min_c": 14,
+    "temp_max_c": 38,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.0,
+    "days_to_harvest": 20,
+    "growing_medium": "40% Garden soil, 40% Vermicompost, 20% Cocopeat (loves moisture)",
+    "companion_plants": [
+      "Cabbage",
+      "Tomato"
+    ],
+    "common_pests": [
+      "Aphids",
+      "Spider mites in dry conditions"
+    ],
+    "organic_remedies": [
+      "Water spray",
+      "Neem leaf water"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Kitchen Cutting Water Rooting",
+        "days_range": [
+          1,
+          7
+        ],
+        "care_instructions": "Place grocery store mint stems in a glass of water. White roots emerge in 4-6 days.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Change water every 2 days."
+      },
+      {
+        "stage_name": "Potting & Runner Expansion",
+        "days_range": [
+          8,
+          20
+        ],
+        "care_instructions": "Plant rooted stems horizontally in shallow wide planter. Runners spread rapidly.",
+        "fertilizer_schedule": "Vermicompost incorporated in soil.",
+        "watering_frequency": "Keep soil constantly damp."
+      },
+      {
+        "stage_name": "Daily Aromatic Plucking",
+        "days_range": [
+          21,
+          50
+        ],
+        "care_instructions": "Snip top leaves for chutneys and summer coolers. Snipping spurs thicker growth.",
+        "fertilizer_schedule": "Liquid vermiwash every 12 days.",
+        "watering_frequency": "Daily watering in summer."
+      },
+      {
+        "stage_name": "Pot Refresh & Root Division",
+        "days_range": [
+          51,
+          90
+        ],
+        "care_instructions": "Divide rootbound runners every 6 months into fresh soil for endless lush yield.",
+        "fertilizer_schedule": "Compost refresh.",
+        "watering_frequency": "Daily."
+      }
+    ]
+  },
+  {
+    "id": "curry_leaf",
+    "name": "Curry Leaf Tree",
+    "hindi_name": "Kadi Patta / Meetha Neem",
+    "botanical_name": "Murraya koenigii",
+    "category": "herb",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 16,
+    "temp_max_c": 40,
+    "soil_ph_min": 6.2,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 40,
+    "growing_medium": "40% Garden soil, 40% Decomposed cow dung, 20% Sand",
+    "companion_plants": [
+      "Chilli"
+    ],
+    "common_pests": [
+      "Citrus caterpillar",
+      "Scale insects"
+    ],
+    "organic_remedies": [
+      "Sour buttermilk spray (1:10) every 15 days",
+      "Neem oil"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Sapling Establishment",
+        "days_range": [
+          1,
+          20
+        ],
+        "care_instructions": "Plant root sucker or nursery sapling in 12-inch pot. Keep in bright warm spot.",
+        "fertilizer_schedule": "Cow dung manure base.",
+        "watering_frequency": "Water when surface dries."
+      },
+      {
+        "stage_name": "Stem Branching & Buttermilk Feed",
+        "days_range": [
+          21,
+          50
+        ],
+        "care_instructions": "Prune apical shoot tip to force multi-branching. Spray diluted sour buttermilk.",
+        "fertilizer_schedule": "Sour buttermilk 100ml in 1L water every 15 days (adds beneficial microbes & acidity).",
+        "watering_frequency": "Every 2-3 days."
+      },
+      {
+        "stage_name": "Aromatic Leaflet Harvesting",
+        "days_range": [
+          51,
+          90
+        ],
+        "care_instructions": "Snip entire leaf stalks rather than plucking individual leaflets to stimulate new shoots.",
+        "fertilizer_schedule": "Vermicompost 100g monthly.",
+        "watering_frequency": "Regular watering."
+      },
+      {
+        "stage_name": "Winter Dormancy & Spring Revival",
+        "days_range": [
+          91,
+          150
+        ],
+        "care_instructions": "Slows down in winter. Prune lightly in February and feed manure for vigorous summer flushes.",
+        "fertilizer_schedule": "Spring manure boost.",
+        "watering_frequency": "Reduce in winter."
+      }
+    ]
+  },
+  {
+    "id": "lemongrass",
+    "name": "Indian Lemongrass",
+    "hindi_name": "Hari Chai / Lemongrass",
+    "botanical_name": "Cymbopogon citratus",
+    "category": "herb",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "medium",
+    "difficulty": "easy",
+    "temp_min_c": 15,
+    "temp_max_c": 42,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 35,
+    "growing_medium": "50% Soil, 30% Compost, 20% Sand (naturally pest-repellent)",
+    "companion_plants": [
+      "Rose",
+      "Tomato"
+    ],
+    "common_pests": [
+      "Practically pest-free (repels mosquitoes)"
+    ],
+    "organic_remedies": [
+      "Ensure good drainage"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Stalk Rooting & Planting",
+        "days_range": [
+          1,
+          12
+        ],
+        "care_instructions": "Root a fresh stalk in water until roots appear, then plant in 12-inch pot.",
+        "fertilizer_schedule": "Basic compost.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Clump Tiller Multiplications",
+        "days_range": [
+          13,
+          35
+        ],
+        "care_instructions": "Tiller stalks multiply rapidly into a large ornamental aromatic clump.",
+        "fertilizer_schedule": "Vermicompost monthly.",
+        "watering_frequency": "Moderate."
+      },
+      {
+        "stage_name": "Tea Stalk Harvest",
+        "days_range": [
+          36,
+          70
+        ],
+        "care_instructions": "Cut outer stalks at soil level with sharp blade for brewing herbal tea.",
+        "fertilizer_schedule": "Compost mulch.",
+        "watering_frequency": "Every 2 days."
+      },
+      {
+        "stage_name": "Perennial Clump Division",
+        "days_range": [
+          71,
+          120
+        ],
+        "care_instructions": "Divide clump every year into 3-4 new pots.",
+        "fertilizer_schedule": "Compost refresh.",
+        "watering_frequency": "Regular."
+      }
+    ]
+  },
+  {
+    "id": "ajwain_leaf",
+    "name": "Indian Borage / Ajwain Leaf",
+    "hindi_name": "Ajwain Patta / Mexican Mint",
+    "botanical_name": "Plectranthus amboinicus",
+    "category": "herb",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "partial_sun",
+    "space_type": [
+      "balcony",
+      "window_sill",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 8,
+    "water_need": "low",
+    "difficulty": "easy",
+    "temp_min_c": 16,
+    "temp_max_c": 40,
+    "soil_ph_min": 6.0,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 20,
+    "growing_medium": "50% Garden soil, 30% Compost, 20% Sand (succulent velvet leaves)",
+    "companion_plants": [
+      "Mint",
+      "Tulsi"
+    ],
+    "common_pests": [
+      "Virtually pest-free"
+    ],
+    "organic_remedies": [
+      "Avoid overwatering to prevent root rot"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Stem Cutting Rooting",
+        "days_range": [
+          1,
+          7
+        ],
+        "care_instructions": "Insert any 3-inch stem cutting into soil. Roots in under a week.",
+        "fertilizer_schedule": "Basic soil.",
+        "watering_frequency": "Sparingly."
+      },
+      {
+        "stage_name": "Velvety Branching",
+        "days_range": [
+          8,
+          22
+        ],
+        "care_instructions": "Fleshy aromatic leaves expand. Pinch tips to create a mounded shape.",
+        "fertilizer_schedule": "Occasional compost.",
+        "watering_frequency": "Water when dry."
+      },
+      {
+        "stage_name": "Pakoda & Kadha Leaf Plucking",
+        "days_range": [
+          23,
+          60
+        ],
+        "care_instructions": "Pluck thick aromatic leaves for herbal tea, pakodas, or cold/cough home remedies.",
+        "fertilizer_schedule": "Monthly light compost.",
+        "watering_frequency": "Twice a week."
+      },
+      {
+        "stage_name": "Perennial Propagation",
+        "days_range": [
+          61,
+          100
+        ],
+        "care_instructions": "Cuttings make wonderful gift plants. Thrives in semi-shade.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Low."
+      }
+    ]
+  },
+  {
+    "id": "brahmi",
+    "name": "Waterhyssop / Brahmi",
+    "hindi_name": "Brahmi",
+    "botanical_name": "Bacopa monnieri",
+    "category": "herb",
+    "seasons": [
+      "all_season"
+    ],
+    "sunlight_requirement": "partial_sun",
+    "space_type": [
+      "balcony",
+      "window_sill",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 8,
+    "water_need": "high",
+    "difficulty": "easy",
+    "temp_min_c": 15,
+    "temp_max_c": 38,
+    "soil_ph_min": 6.5,
+    "soil_ph_max": 7.5,
+    "days_to_harvest": 25,
+    "growing_medium": "50% Soil, 50% Vermicompost (muddy, moisture-retaining saucer)",
+    "companion_plants": [
+      "Mint"
+    ],
+    "common_pests": [
+      "Snails / slugs"
+    ],
+    "organic_remedies": [
+      "Manual removal",
+      "Wood ash barrier"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Creeping Runner Planting",
+        "days_range": [
+          1,
+          8
+        ],
+        "care_instructions": "Plant runners in shallow saucer or pot. Loves boggy marsh-like soil.",
+        "fertilizer_schedule": "Vermicompost.",
+        "watering_frequency": "Keep water in pot tray."
+      },
+      {
+        "stage_name": "Mat-forming Sprawl",
+        "days_range": [
+          9,
+          25
+        ],
+        "care_instructions": "Sprawls into a lush green carpet with tiny pale white/blue blossoms.",
+        "fertilizer_schedule": "Liquid vermiwash.",
+        "watering_frequency": "Daily soak."
+      },
+      {
+        "stage_name": "Memory Herb Harvest",
+        "days_range": [
+          26,
+          60
+        ],
+        "care_instructions": "Snip succulent sprigs for ayurvedic memory-boosting teas and hair oils.",
+        "fertilizer_schedule": "Monthly compost.",
+        "watering_frequency": "Daily."
+      },
+      {
+        "stage_name": "Continuous Spreading",
+        "days_range": [
+          61,
+          90
+        ],
+        "care_instructions": "Never let soil dry out. Perfect for bathroom window sill or shaded balcony.",
+        "fertilizer_schedule": "Compost top-dress.",
+        "watering_frequency": "Constant dampness."
+      }
+    ]
+  },
+  {
+    "id": "ashwagandha",
+    "name": "Indian Ginseng",
+    "hindi_name": "Ashwagandha",
+    "botanical_name": "Withania somnifera",
+    "category": "herb",
+    "seasons": [
+      "kharif",
+      "all_season"
+    ],
+    "sunlight_requirement": "full_sun",
+    "space_type": [
+      "balcony",
+      "terrace",
+      "backyard"
+    ],
+    "container_size_inches": 12,
+    "water_need": "low",
+    "difficulty": "easy",
+    "temp_min_c": 18,
+    "temp_max_c": 40,
+    "soil_ph_min": 6.5,
+    "soil_ph_max": 8.0,
+    "days_to_harvest": 150,
+    "growing_medium": "60% Sandy loam, 30% Compost, 10% Sand (dryland medicinal staple)",
+    "companion_plants": [
+      "Tulsi"
+    ],
+    "common_pests": [
+      "Spider mites"
+    ],
+    "organic_remedies": [
+      "Neem spray",
+      "Ensure dry well-ventilated location"
+    ],
+    "lifecycle_stages": [
+      {
+        "stage_name": "Seed Sowing",
+        "days_range": [
+          1,
+          14
+        ],
+        "care_instructions": "Sow seeds 1 cm deep in warm sandy soil. Sprouts in 10-14 days.",
+        "fertilizer_schedule": "Light compost.",
+        "watering_frequency": "Moderate."
+      },
+      {
+        "stage_name": "Shrub Growth & Branching",
+        "days_range": [
+          15,
+          60
+        ],
+        "care_instructions": "Grows into a 2-foot hardy medicinal shrub with pale green leaves.",
+        "fertilizer_schedule": "Vermicompost at day 30.",
+        "watering_frequency": "Drought-tolerant; water every 3 days."
+      },
+      {
+        "stage_name": "Green Bell Flowers & Red Berries",
+        "days_range": [
+          61,
+          120
+        ],
+        "care_instructions": "Inconspicuous yellow-green flowers form red berries enclosed in papery calyxes.",
+        "fertilizer_schedule": "Wood ash sprinkle.",
+        "watering_frequency": "Low watering."
+      },
+      {
+        "stage_name": "Root Harvest (Winter)",
+        "days_range": [
+          121,
+          180
+        ],
+        "care_instructions": "Harvest main taproot in winter when leaves begin to yellow and dry.",
+        "fertilizer_schedule": "None.",
+        "watering_frequency": "Stop watering 10 days before root harvest."
+      }
+    ]
+  }
+]

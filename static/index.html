@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KrishiRakshak | Indian Crop Advisory</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0fdf4', 100: '#dcfce7', 200: '#bbf7d0', 300: '#86efac',
+              400: '#4ade80', 500: '#22c55e', 600: '#16a34a', 700: '#15803d',
+              800: '#166534', 900: '#14532d',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    .map-container { height: 320px; width: 100%; border-radius: 0.75rem; z-index: 10; }
+    .map-full { height: 560px; width: 100%; border-radius: 0.75rem; z-index: 10; }
+    .leaflet-popup-content-wrapper { border-radius: 0.5rem; font-family: inherit; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col antialiased">
+
+  <!-- Navigation Bar -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 rounded-xl bg-brand-700 flex items-center justify-center text-white shadow-sm">
+          <i data-lucide="sprout" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h1 class="text-xl font-bold tracking-tight text-slate-900 leading-tight">KrishiRakshak</h1>
+          <p class="text-xs text-slate-500">Smart Crop Advisory & Planning</p>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="flex items-center space-x-1 sm:space-x-2">
+        <button onclick="switchTab('recommend')" id="tab-recommend" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition bg-brand-50 text-brand-800">
+          Advisory
+        </button>
+        <button onclick="switchTab('map')" id="tab-map" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-900 transition">
+          Map View
+        </button>
+        <button onclick="switchTab('about')" id="tab-about" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-900 transition">
+          About
+        </button>
+      </nav>
+
+      <!-- Active Season Indicator -->
+      <div class="hidden md:flex items-center space-x-2 text-xs px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
+        <span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
+        <span>Active Season: <strong id="header-season" class="capitalize">Loading...</strong></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-1 w-full">
+
+    <!-- TAB 1: RECOMMEND / ADVISORY VIEW -->
+    <div id="view-recommend" class="tab-view block">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+        <!-- Left Column: Region & Setup (5 cols) -->
+        <div class="lg:col-span-5 space-y-4">
+          
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+              <h2 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+                <i data-lucide="map-pin" class="w-4 h-4 text-brand-600"></i> Select Your Location
+              </h2>
+              <button onclick="useGPS()" id="btn-gps" class="text-xs flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-brand-50 text-brand-700 hover:bg-brand-100 font-medium transition border border-brand-200">
+                <i data-lucide="crosshair" class="w-3.5 h-3.5"></i> Use My Location
+              </button>
+            </div>
+
+            <!-- State and District Selection -->
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label for="state-select" class="block text-xs font-semibold text-slate-600 mb-1">State</label>
+                <select id="state-select" onchange="onStateSelect()" class="w-full text-xs sm:text-sm rounded-lg border border-slate-300 bg-slate-50 p-2 focus:ring-2 focus:ring-brand-500 focus:bg-white outline-hidden">
+                  <option value="">Loading...</option>
+                </select>
+              </div>
+              <div>
+                <label for="district-select" class="block text-xs font-semibold text-slate-600 mb-1">District</label>
+                <select id="district-select" onchange="onDistrictSelect()" class="w-full text-xs sm:text-sm rounded-lg border border-slate-300 bg-slate-50 p-2 focus:ring-2 focus:ring-brand-500 focus:bg-white outline-hidden">
+                  <option value="">Select State</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Season Selector -->
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1.5">Season</label>
+              <div class="grid grid-cols-4 gap-1.5 bg-slate-100 p-1 rounded-xl text-xs font-semibold text-center">
+                <button type="button" onclick="chooseSeason('kharif')" id="btn-kharif" class="s-btn py-2 rounded-lg transition">Kharif<br><span class="text-[10px] font-normal opacity-75">Monsoon</span></button>
+                <button type="button" onclick="chooseSeason('rabi')" id="btn-rabi" class="s-btn py-2 rounded-lg transition">Rabi<br><span class="text-[10px] font-normal opacity-75">Winter</span></button>
+                <button type="button" onclick="chooseSeason('zaid')" id="btn-zaid" class="s-btn py-2 rounded-lg transition">Zaid<br><span class="text-[10px] font-normal opacity-75">Summer</span></button>
+                <button type="button" onclick="chooseSeason('whole year')" id="btn-whole-year" class="s-btn py-2 rounded-lg transition">Annual<br><span class="text-[10px] font-normal opacity-75">Full Year</span></button>
+              </div>
+            </div>
+
+            <!-- Irrigation Availability -->
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1.5">Irrigation Setup</label>
+              <div class="grid grid-cols-2 gap-2 text-xs">
+                <label class="flex items-center space-x-2 p-2.5 rounded-xl border border-slate-200 bg-slate-50 cursor-pointer hover:bg-slate-100 transition">
+                  <input type="radio" name="irrigation" value="irrigated" checked onchange="onIrrigationToggle()" class="text-brand-600 focus:ring-brand-500">
+                  <div>
+                    <div class="font-semibold text-slate-800">Irrigated</div>
+                    <div class="text-[10px] text-slate-500">Canal / Well / Drip</div>
+                  </div>
+                </label>
+                <label class="flex items-center space-x-2 p-2.5 rounded-xl border border-slate-200 bg-slate-50 cursor-pointer hover:bg-slate-100 transition">
+                  <input type="radio" name="irrigation" value="rainfed" onchange="onIrrigationToggle()" class="text-brand-600 focus:ring-brand-500">
+                  <div>
+                    <div class="font-semibold text-slate-800">Rainfed</div>
+                    <div class="text-[10px] text-slate-500">Natural Rainfall</div>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Action Button -->
+            <button onclick="getRecommendations()" id="btn-submit" class="w-full py-3 px-4 rounded-xl font-bold text-sm text-white bg-brand-600 hover:bg-brand-700 shadow-sm transition active:scale-[0.99] flex items-center justify-center gap-2">
+              <i data-lucide="check-circle" class="w-4 h-4"></i>
+              <span id="btn-submit-text">Check Best Crops</span>
+            </button>
+          </div>
+
+          <!-- Embedded Map -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs space-y-2">
+            <div class="flex items-center justify-between text-xs text-slate-600">
+              <span class="font-semibold flex items-center gap-1.5"><i data-lucide="map" class="w-3.5 h-3.5 text-brand-600"></i> Click Location on Map</span>
+              <span class="text-[11px] text-slate-400">Clicking auto-selects district</span>
+            </div>
+            <div id="map-preview" class="map-container"></div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Local Summary & Recommendations (7 cols) -->
+        <div class="lg:col-span-7 space-y-4">
+
+          <!-- Local Growing Conditions -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs">
+            <h3 class="text-xs font-bold text-slate-700 uppercase tracking-wider mb-3 flex items-center gap-1.5">
+              <i data-lucide="sun-medium" class="w-4 h-4 text-amber-500"></i> Local Growing Conditions
+            </h3>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
+              <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-100">
+                <span class="text-slate-400 text-[11px] block">Temperature</span>
+                <span id="info-temp" class="text-base font-bold text-slate-800">--°C</span>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-100">
+                <span class="text-slate-400 text-[11px] block">Seasonal Rain</span>
+                <span id="info-rain" class="text-base font-bold text-slate-800">-- mm</span>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-100">
+                <span class="text-slate-400 text-[11px] block">Soil pH</span>
+                <span id="info-ph" class="text-base font-bold text-slate-800">--</span>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-100">
+                <span class="text-slate-400 text-[11px] block">Soil Texture</span>
+                <span id="info-soil" class="text-base font-bold text-slate-800 truncate">--</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top Recommendations List -->
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <h2 class="text-sm font-bold text-slate-900 flex items-center gap-1.5">
+                <i data-lucide="award" class="w-4 h-4 text-brand-600"></i> Top Recommended Crops
+              </h2>
+              <span id="rec-badge" class="text-xs text-slate-500 font-medium">Ranked 1 to 5</span>
+            </div>
+
+            <div id="results-stack" class="space-y-3">
+              <div class="bg-white rounded-2xl border border-dashed border-slate-200 p-10 text-center space-y-2">
+                <div class="w-10 h-10 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center mx-auto">
+                  <i data-lucide="leaf" class="w-5 h-5"></i>
+                </div>
+                <h4 class="text-xs font-semibold text-slate-700">Select your district or click on the map</h4>
+                <p class="text-xs text-slate-400 max-w-sm mx-auto">
+                  KrishiRakshak will analyze your region and display the 5 most productive crops for this season.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TAB 2: FULL MAP VIEW -->
+    <div id="view-map" class="tab-view hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs space-y-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-base font-bold text-slate-800">Interactive India Field Map</h2>
+            <p class="text-xs text-slate-500">Click anywhere on the map to place a pin and inspect crop recommendations for that region.</p>
+          </div>
+          <button onclick="switchTab('recommend'); getRecommendations();" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-brand-600 text-white hover:bg-brand-700 transition">
+            View Recommendations
+          </button>
+        </div>
+        <div id="map-full" class="map-full"></div>
+      </div>
+    </div>
+
+    <!-- TAB 3: ABOUT VIEW -->
+    <div id="view-about" class="tab-view hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs max-w-3xl mx-auto space-y-5 text-sm text-slate-600 leading-relaxed">
+        <div class="flex items-center space-x-3 border-b border-slate-100 pb-4">
+          <div class="w-10 h-10 rounded-xl bg-brand-700 flex items-center justify-center text-white">
+            <i data-lucide="info" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h2 class="text-base font-bold text-slate-900">About KrishiRakshak</h2>
+            <p class="text-xs text-slate-500">Farmer-First Agricultural Planning Platform</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-slate-800 mb-1">How it Works</h3>
+          <p>
+            KrishiRakshak helps farmers and agricultural planners choose crops best suited to their region and season. 
+            Recommendations combine decades of historical district yield trends across India with live seasonal temperature, rainfall, and soil characteristics.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-slate-800 mb-1">Key Factors Evaluated</h3>
+          <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm pl-1">
+            <li><strong>Region & Season Fit:</strong> Matches proven cultivation patterns for Kharif (monsoon), Rabi (winter), and Zaid (summer).</li>
+            <li><strong>Expected Yield:</strong> Estimates harvest potential based on regional performance records.</li>
+            <li><strong>Water & Irrigation:</strong> Adapts crop choices for irrigated fields vs. rainfed dryland conditions to reduce drought risk.</li>
+            <li><strong>Soil Compatibility:</strong> Assesses soil pH and texture to ensure crop health and nutrient uptake.</li>
+          </ul>
+        </div>
+
+        <div class="bg-brand-50 border border-brand-200 rounded-xl p-4 text-xs text-brand-900">
+          <strong>Tip for Farmers:</strong> While this platform provides screening guidance, farmers are advised to cross-reference with their official local <em>Soil Health Card</em> for specific chemical fertilizer doses.
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-400">
+    KrishiRakshak &copy; 2026 — Clean Indian Agricultural Advisory Platform
+  </footer>
+
+  <script>
+    let mapPreview, mapFull, markerPreview, markerFull;
+    let states = {};
+    let curSeason = 'rabi';
+    let curIrrigation = 'irrigated';
+    let curCoords = { lat: 26.85, lon: 80.95 };
+    let curState = 'Uttar Pradesh';
+    let curDistrict = 'LUCKNOW';
+
+    document.addEventListener('DOMContentLoaded', async () => {
+      lucide.createIcons();
+      initMaps();
+      await loadRegions();
+    });
+
+    function initMaps() {
+      const tileUrl = 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
+      const attr = '&copy; OpenStreetMap, &copy; CARTO';
+
+      // Preview Map
+      mapPreview = L.map('map-preview', { zoomControl: false }).setView([curCoords.lat, curCoords.lon], 6);
+      L.tileLayer(tileUrl, { maxZoom: 18, attribution: attr }).addTo(mapPreview);
+      markerPreview = L.marker([curCoords.lat, curCoords.lon], { draggable: true }).addTo(mapPreview);
+
+      mapPreview.on('click', (e) => onCoordSelect(e.latlng.lat, e.latlng.lng));
+      markerPreview.on('dragend', (e) => {
+        const p = e.target.getLatLng();
+        onCoordSelect(p.lat, p.lng);
+      });
+
+      // Full Map
+      mapFull = L.map('map-full').setView([22.5, 80.0], 5);
+      L.tileLayer(tileUrl, { maxZoom: 18, attribution: attr }).addTo(mapFull);
+      markerFull = L.marker([curCoords.lat, curCoords.lon], { draggable: true }).addTo(mapFull);
+
+      mapFull.on('click', (e) => {
+        onCoordSelect(e.latlng.lat, e.latlng.lng);
+        markerFull.setLatLng(e.latlng);
+      });
+      markerFull.on('dragend', (e) => {
+        const p = e.target.getLatLng();
+        onCoordSelect(p.lat, p.lng);
+      });
+    }
+
+    function switchTab(tab) {
+      document.querySelectorAll('.tab-view').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('bg-brand-50', 'text-brand-800');
+        btn.classList.add('text-slate-600');
+      });
+
+      const view = document.getElementById('view-' + tab);
+      const btn = document.getElementById('tab-' + tab);
+      if (view) view.classList.remove('hidden');
+      if (btn) {
+        btn.classList.add('bg-brand-50', 'text-brand-800');
+        btn.classList.remove('text-slate-600');
+      }
+
+      if (tab === 'map') {
+        setTimeout(() => mapFull.invalidateSize(), 150);
+      } else if (tab === 'recommend') {
+        setTimeout(() => mapPreview.invalidateSize(), 150);
+      }
+    }
+
+    async function loadRegions() {
+      try {
+        const r = await fetch('/api/regions');
+        const d = await r.json();
+        if (d.status === 'success') {
+          states = d.states;
+          curSeason = d.current_season || 'rabi';
+          document.getElementById('header-season').textContent = curSeason;
+          chooseSeason(curSeason);
+
+          const sSelect = document.getElementById('state-select');
+          sSelect.innerHTML = '<option value="">-- Choose State --</option>';
+          Object.keys(states).sort().forEach(s => {
+            const opt = document.createElement('option');
+            opt.value = s;
+            opt.textContent = s;
+            sSelect.appendChild(opt);
+          });
+
+          if (states['Uttar Pradesh']) {
+            sSelect.value = 'Uttar Pradesh';
+            onStateSelect('LUCKNOW');
+          }
+        }
+      } catch (e) {
+        console.error(e);
+      }
+    }
+
+    function onStateSelect(defaultDistrict = null) {
+      const sSelect = document.getElementById('state-select');
+      const dSelect = document.getElementById('district-select');
+      curState = sSelect.value;
+      dSelect.innerHTML = '<option value="">-- Choose District --</option>';
+
+      if (curState && states[curState]) {
+        states[curState].forEach(dist => {
+          const opt = document.createElement('option');
+          opt.value = dist;
+          opt.textContent = dist;
+          dSelect.appendChild(opt);
+        });
+
+        if (defaultDistrict && states[curState].includes(defaultDistrict)) {
+          dSelect.value = defaultDistrict;
+          curDistrict = defaultDistrict;
+        } else if (states[curState].length > 0) {
+          dSelect.value = states[curState][0];
+          curDistrict = states[curState][0];
+        }
+      }
+    }
+
+    async function onDistrictSelect() {
+      const dSelect = document.getElementById('district-select');
+      curDistrict = dSelect.value;
+      if (curState && curDistrict) {
+        try {
+          const res = await fetch('/api/geocode/forward', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ state: curState, district: curDistrict })
+          });
+          const d = await res.json();
+          if (d.status === 'success') {
+            curCoords = { lat: d.lat, lon: d.lon };
+            markerPreview.setLatLng([d.lat, d.lon]);
+            mapPreview.setView([d.lat, d.lon], 7, { animate: true });
+            markerFull.setLatLng([d.lat, d.lon]);
+          }
+        } catch (e) {}
+      }
+    }
+
+    async function onCoordSelect(lat, lon) {
+      curCoords = { lat, lon };
+      markerPreview.setLatLng([lat, lon]);
+      markerFull.setLatLng([lat, lon]);
+
+      try {
+        const res = await fetch('/api/geocode/reverse', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ lat, lon })
+        });
+        const d = await res.json();
+        if (d.status === 'success' && d.data) {
+          const { state, district } = d.data;
+          if (state && states[state]) {
+            document.getElementById('state-select').value = state;
+            onStateSelect(district);
+          }
+        }
+      } catch (e) {}
+    }
+
+    function chooseSeason(season) {
+      curSeason = season;
+      document.querySelectorAll('.s-btn').forEach(b => {
+        b.classList.remove('bg-white', 'text-brand-800', 'shadow-xs');
+        b.classList.add('text-slate-600');
+      });
+      const active = document.getElementById('btn-' + season.replace(' ', '-'));
+      if (active) {
+        active.classList.add('bg-white', 'text-brand-800', 'shadow-xs');
+        active.classList.remove('text-slate-600');
+      }
+    }
+
+    function onIrrigationToggle() {
+      const checked = document.querySelector('input[name="irrigation"]:checked');
+      if (checked) curIrrigation = checked.value;
+    }
+
+    function useGPS() {
+      if (!navigator.geolocation) return;
+      const btn = document.getElementById('btn-gps');
+      btn.innerHTML = '<i data-lucide="loader-2" class="w-3.5 h-3.5 animate-spin"></i> Locating...';
+      lucide.createIcons();
+
+      navigator.geolocation.getCurrentPosition(
+        async (pos) => {
+          const { latitude, longitude } = pos.coords;
+          mapPreview.setView([latitude, longitude], 8);
+          await onCoordSelect(latitude, longitude);
+          btn.innerHTML = '<i data-lucide="crosshair" class="w-3.5 h-3.5"></i> Use My Location';
+          lucide.createIcons();
+          getRecommendations();
+        },
+        () => {
+          btn.innerHTML = '<i data-lucide="crosshair" class="w-3.5 h-3.5"></i> Use My Location';
+          lucide.createIcons();
+        },
+        { timeout: 8000 }
+      );
+    }
+
+    async function getRecommendations() {
+      const state = document.getElementById('state-select').value || curState;
+      const district = document.getElementById('district-select').value || curDistrict;
+      if (!state || !district) return;
+
+      const btn = document.getElementById('btn-submit');
+      const btnText = document.getElementById('btn-submit-text');
+      btn.disabled = true;
+      btnText.textContent = 'Analyzing...';
+
+      try {
+        const res = await fetch('/api/recommend', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            state: state,
+            district: district,
+            season: curSeason,
+            irrigation: curIrrigation,
+            lat: curCoords.lat,
+            lon: curCoords.lon
+          })
+        });
+
+        const data = await res.json();
+        if (data.status === 'success') {
+          // Update weather/soil info
+          if (data.weather) {
+            document.getElementById('info-temp').textContent = `${data.weather.avg_temp}°C`;
+            document.getElementById('info-rain').textContent = `${data.weather.total_rain_44d} mm`;
+          }
+          if (data.soil) {
+            document.getElementById('info-ph').textContent = `${data.soil.ph}`;
+            document.getElementById('info-soil').textContent = `${data.soil.texture}`;
+          }
+          renderCrops(data.recommendations);
+        }
+      } catch (e) {
+        console.error(e);
+      } finally {
+        btn.disabled = false;
+        btnText.textContent = 'Check Best Crops';
+      }
+    }
+
+    function renderCrops(crops) {
+      const container = document.getElementById('results-stack');
+      if (!crops || crops.length === 0) {
+        container.innerHTML = `
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-5 text-center text-amber-800 text-xs">
+            No suitable historical crops matched this combination. Try switching the season or selecting Irrigated.
+          </div>
+        `;
+        return;
+      }
+
+      const waterBadges = {
+        'Low': 'bg-emerald-50 text-emerald-700 border-emerald-200',
+        'Medium': 'bg-blue-50 text-blue-700 border-blue-200',
+        'High': 'bg-amber-50 text-amber-700 border-amber-200',
+        'Very High': 'bg-rose-50 text-rose-700 border-rose-200'
+      };
+
+      container.innerHTML = crops.map((c, i) => {
+        const wb = waterBadges[c.water_need] || 'bg-slate-50 text-slate-600 border-slate-200';
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs hover:border-brand-300 transition space-y-2.5">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-3">
+                <span class="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 font-bold text-xs flex items-center justify-center">
+                  #${i + 1}
+                </span>
+                <div>
+                  <h4 class="text-sm font-bold text-slate-900">${c.name}</h4>
+                  <div class="flex items-center space-x-2 text-[11px] text-slate-500 mt-0.5">
+                    <span class="px-2 py-0.5 rounded-full border text-[10px] font-medium ${wb}">
+                      ${c.water_need} Water Need
+                    </span>
+                    <span>•</span>
+                    <span>Expected Yield: <strong>${c.yield_t_ha} t/ha</strong></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="text-right">
+                <div class="text-xl font-black text-brand-700">${c.score}%</div>
+                <div class="text-[10px] font-semibold text-slate-400 uppercase tracking-wide">Suitability</div>
+              </div>
+            </div>
+
+            <div class="w-full bg-slate-100 h-1.5 rounded-full overflow-hidden">
+              <div class="bg-brand-600 h-1.5 rounded-full" style="width: ${c.score}%"></div>
+            </div>
+
+            <p class="text-slate-600 text-xs leading-normal pt-1 border-t border-slate-100">
+              ${c.explanation}
+            </p>
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+  </script>
+</body>
+</html>

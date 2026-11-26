@@ -6,11 +6,9 @@ __pycache__/
 .coverage
 .env
 .env.*
+*.env
+*.env.*
 !.env.example
-ml/data/*
-!ml/data/.gitkeep
-ml/models/*.joblib
-ml/reports/*.json
-ml/reports/*.csv
+!frontend/.env.example
 *.log
 build/
